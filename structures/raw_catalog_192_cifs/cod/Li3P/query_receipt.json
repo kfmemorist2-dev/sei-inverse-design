@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Li3 P",
+    "format": "json"
+  },
+  "sha256": "ba47fe1223f662797868656fe6a7acb2fa916625182dcec8e171069926717963",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Li3+P&format=json",
+  "retrieved_utc": "2026-11-06T12:52:45.010368+00:00"
+}

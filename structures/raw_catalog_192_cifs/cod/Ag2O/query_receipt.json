@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Ag2 O",
+    "format": "json"
+  },
+  "sha256": "21b1320c5d2a4927b198047c77345973e343f037ece6d8d9594bd0f7eb1a9ad4",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=Ag2+O&format=json",
+  "retrieved_utc": "2026-11-06T12:56:41.609278+00:00"
+}

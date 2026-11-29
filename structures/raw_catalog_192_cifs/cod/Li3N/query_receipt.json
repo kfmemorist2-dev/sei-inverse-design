@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Li3 N",
+    "format": "json"
+  },
+  "sha256": "75b534bfbe870708011cf912c438a0cccd4722f7c73f0d7a3fa14801b9bcd3c3",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/Li3N_query.json",
+  "retrieval_time_unknown": true
+}

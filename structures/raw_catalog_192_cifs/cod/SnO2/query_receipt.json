@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "O2 Sn",
+    "format": "json"
+  },
+  "sha256": "b4d5ae8717e8f49ed2338ca6438a3ed327e61c864a0f190c0b829a18eb30f1bf",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=O2+Sn&format=json",
+  "retrieved_utc": "2026-11-06T12:53:43.499526+00:00"
+}

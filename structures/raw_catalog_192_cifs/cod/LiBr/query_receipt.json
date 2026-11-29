@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Br Li",
+    "format": "json"
+  },
+  "sha256": "284027f8da77b593209bc43f77bf17a78b8c6f4c46aba88d2a7b9bea9f59e0a3",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=Br+Li&format=json",
+  "retrieved_utc": "2026-11-06T12:56:14.348960+00:00"
+}

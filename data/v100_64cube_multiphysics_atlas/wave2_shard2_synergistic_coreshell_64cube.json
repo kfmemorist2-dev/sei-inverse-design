@@ -1,0 +1,138 @@
+{
+  "wave": 2,
+  "shard": 2,
+  "gpu": {
+    "device": "cuda:2",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 112.09733557701111,
+  "results": [
+    {
+      "blueprint": "hourglass_4x4_beta12p5_SG31Li3PO4_sheath6p25",
+      "grid": 64,
+      "top_outlet_occlusion": 0.0,
+      "phase_fractions": [
+        0.8125,
+        0.125,
+        0.0625
+      ],
+      "metrics_64cube_LiF111": {
+        "grid_inner": 64,
+        "E_xyz_GPa": [
+          116.80182148692212,
+          116.80354530051413,
+          141.76823162620957
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.03641338491211,
+          38.94587880867666,
+          44.98364752923479
+        ],
+        "E_z_GPa": 141.76823162620957,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2545715899212841,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.629802122005594,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0373286874068954,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.625240599654605,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.266714402815311
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.390047781058392,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.266916761528985
+          }
+        }
+      },
+      "E_z_64cube_LiF_VRH_GPa": 121.19047547628053
+    },
+    {
+      "blueprint": "hourglass_4x4_beta12p5_SG31Li3PO4_sheath6p25",
+      "grid": 64,
+      "top_outlet_occlusion": 0.25,
+      "phase_fractions": [
+        0.8125,
+        0.125,
+        0.0625
+      ],
+      "metrics_64cube_LiF111": {
+        "grid_inner": 64,
+        "E_xyz_GPa": [
+          116.82008836173837,
+          116.82635162349288,
+          141.72433332148168
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.0431534686386,
+          38.95769785866884,
+          45.01046204895195
+        ],
+        "E_z_GPa": 141.72433332148168,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2516809481817208,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.61463247666379,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0415273028367174,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.4785450032420515,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.910915575611914
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.976942496134327,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.756927159375425
+          }
+        }
+      },
+      "E_z_64cube_LiF_VRH_GPa": 121.13615064038834
+    },
+    {
+      "blueprint": "hourglass_4x4_beta12p5_SG31Li3PO4_sheath6p25",
+      "grid": 64,
+      "top_outlet_occlusion": 0.5,
+      "phase_fractions": [
+        0.8125,
+        0.125,
+        0.0625
+      ],
+      "metrics_64cube_LiF111": {
+        "grid_inner": 64,
+        "E_xyz_GPa": [
+          116.84199865979637,
+          116.85023309621364,
+          141.68157959379286
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.04934070170619,
+          38.96929848846102,
+          45.03653698798375
+        ],
+        "E_z_GPa": 141.68157959379286,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2479860767190363,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.590251887926235,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.045192779731996,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.399934850914338,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.491758819718983
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.284455411425113,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.31778978334189
+          }
+        }
+      },
+      "E_z_64cube_LiF_VRH_GPa": 121.07832464262704
+    }
+  ]
+}

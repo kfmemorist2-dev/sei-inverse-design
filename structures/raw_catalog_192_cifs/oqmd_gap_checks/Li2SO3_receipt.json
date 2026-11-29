@@ -1,0 +1,8 @@
+{
+  "formula": "Li2SO3",
+  "url": "https://oqmd.org/oqmdapi/formationenergy?composition=Li2SO3&limit=20&fields=name%2Centry_id%2Cunit_cell%2Csites%2Cspacegroup%2Cnatoms%2Cdelta_e%2Cstability&format=json",
+  "status_code": 502,
+  "bytes": 332,
+  "sha256": "8128514a9917b6dcdf20f7ee24d6b00a27b2a6aa0f971acb988f358f25ac4005",
+  "retrieved_utc": "2026-11-06T14:48:28.153455+00:00"
+}

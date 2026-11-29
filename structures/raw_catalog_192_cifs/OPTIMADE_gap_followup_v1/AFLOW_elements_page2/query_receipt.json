@@ -1,0 +1,11 @@
+{
+  "url": "https://aflow.org/API/optimade/v1/structures?filter=elements+HAS+ALL+%22Li%22,+%22O%22,+%22S%22+AND+nelements%3D3&page_limit=100&page_number=2",
+  "status_code": 200,
+  "bytes": 1424,
+  "sha256": "1ed0f7713ec3f73000a8a9c6788bf37a3bd9582a842098c09faa5765a187f4de",
+  "retrieved_utc": "2026-11-07T04:51:24.662886+00:00",
+  "valid_structure_response": true,
+  "returned_records": 0,
+  "more_data_available": false,
+  "reason_for_followup": "Provider returned more_data_available=false but a nonempty links.next; verify the next page explicitly"
+}

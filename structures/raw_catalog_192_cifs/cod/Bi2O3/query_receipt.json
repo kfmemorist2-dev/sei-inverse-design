@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Bi2 O3",
+    "format": "json"
+  },
+  "sha256": "23ba3836b523c4451cac056c1d75d5db54c34469dfd7ea8fc8750a0b54f7a0fa",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Bi2+O3&format=json",
+  "retrieved_utc": "2026-11-06T12:54:44.419342+00:00"
+}

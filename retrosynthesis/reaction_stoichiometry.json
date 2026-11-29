@@ -1,0 +1,53 @@
+{
+  "basis": "Li metal coupled inventory for nitrate edges; no redox reservoir for the thermal edge",
+  "species": {
+    "LiNO3_liquid_formal": {"atoms": {"Li": 1, "N": 1, "O": 3}, "charge": 0},
+    "Li_metal_bulk": {"atoms": {"Li": 1}, "charge": 0},
+    "LiNO2_solid": {"atoms": {"Li": 1, "N": 1, "O": 2}, "charge": 0},
+    "Li3N_unspecified": {"atoms": {"Li": 3, "N": 1}, "charge": 0},
+    "Li2O_antifluorite": {"atoms": {"Li": 2, "O": 1}, "charge": 0},
+    "LiPF6_liquid_formal": {"atoms": {"Li": 1, "P": 1, "F": 6}, "charge": 0},
+    "Li2CO3_solid_polymorph_unspecified": {"atoms": {"Li": 2, "C": 1, "O": 3}, "charge": 0},
+    "LiPO2F2_phase_unspecified": {"atoms": {"Li": 1, "P": 1, "O": 2, "F": 2}, "charge": 0},
+    "LiF_solid_polymorph_unspecified": {"atoms": {"Li": 1, "F": 1}, "charge": 0},
+    "CO2_gas": {"atoms": {"C": 1, "O": 2}, "charge": 0}
+  },
+  "reactions": [
+    {
+      "id": "nitrate_to_nitrite",
+      "kind": "literature_overall",
+      "site": "CNT positive electrode in the cited experiment",
+      "source": "https://doi.org/10.1073/pnas.2416817122",
+      "evidence_scope": "Formal cell-level bookkeeping of the first reduction branch. Nitrate/nitrite redox measured at the CNT positive electrode; not licensed as a lithium-anode elementary or deterministic edge.",
+      "reactants": {"LiNO3_liquid_formal": 1, "Li_metal_bulk": 2},
+      "products": {"LiNO2_solid": 1, "Li2O_antifluorite": 1}
+    },
+    {
+      "id": "nitrite_to_unspecified_nitride",
+      "kind": "literature_overall",
+      "site": "Li interface",
+      "source": "https://doi.org/10.3390/batteries10040135",
+      "evidence_scope": "Formal deep reduction endpoint described in literature; phase and yield unresolved",
+      "reactants": {"LiNO2_solid": 1, "Li_metal_bulk": 6},
+      "products": {"Li3N_unspecified": 1, "Li2O_antifluorite": 2}
+    },
+    {
+      "id": "nitrate_to_unspecified_nitride_net",
+      "kind": "literature_overall",
+      "site": "Li interface",
+      "source": "https://doi.org/10.1039/D3SC03514J",
+      "evidence_scope": "Formal net endpoint; no yield, elementary-step or polymorph assignment",
+      "reactants": {"LiNO3_liquid_formal": 1, "Li_metal_bulk": 8},
+      "products": {"Li3N_unspecified": 1, "Li2O_antifluorite": 3}
+    },
+    {
+      "id": "lipf6_carbonate_thermal",
+      "kind": "literature_overall",
+      "site": "electrolyte and solid carbonate contact in a thermal experiment",
+      "source": "https://doi.org/10.1021/acs.jpcc.7b08433",
+      "evidence_scope": "Balanced overall bookkeeping of three reported products in DMC; no deposition fraction",
+      "reactants": {"LiPF6_liquid_formal": 1, "Li2CO3_solid_polymorph_unspecified": 2},
+      "products": {"LiPO2F2_phase_unspecified": 1, "LiF_solid_polymorph_unspecified": 4, "CO2_gas": 2}
+    }
+  ]
+}

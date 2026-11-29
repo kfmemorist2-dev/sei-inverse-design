@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "F2 Zn",
+    "format": "json"
+  },
+  "sha256": "4229e88ff03e09c81f4b8fb48cd77b79f499c8a86056a9a7bcc85e7c945c1b7a",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=F2+Zn&format=json",
+  "retrieved_utc": "2026-11-06T12:53:23.333364+00:00"
+}

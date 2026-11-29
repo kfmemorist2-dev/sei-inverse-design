@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Li2 O",
+    "format": "json"
+  },
+  "sha256": "08a9f5c0cd35ce38215849a291648743a55d72e33d3b9943aa55269c398c5b84",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/Li2O_query.json",
+  "retrieval_time_unknown": true
+}

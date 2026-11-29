@@ -1,0 +1,299 @@
+#------------------------------------------------------------------------------
+#$Date: 2016-03-05 12:17:48 +0200 (Sat, 05 Mar 2016) $
+#$Revision: 177861 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/7/03/80/7038070.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_7038070
+loop_
+_publ_author_name
+'Fils\/o, M \/O'
+'Eikeland, E.'
+'Zhang, J.'
+'Madsen, S. R.'
+'Iversen, B. B.'
+_publ_section_title
+;
+ Atomic and electronic structure transformations in SnS2 at high
+ pressures: a joint single crystal X-ray diffraction and DFT study.
+;
+_journal_issue                   9
+_journal_name_full
+'Dalton transactions (Cambridge, England : 2003)'
+_journal_page_first              3798
+_journal_page_last               3805
+_journal_paper_doi               10.1039/c5dt04532k
+_journal_volume                  45
+_journal_year                    2016
+_chemical_formula_moiety         'S2 Sn'
+_chemical_formula_sum            'S2 Sn'
+_chemical_formula_weight         182.81
+_chemical_name_common            Tindisulfide
+_space_group_crystal_system      trigonal
+_space_group_IT_number           164
+_space_group_name_Hall           '-P 3 2"'
+_space_group_name_H-M_alt        'P -3 m 1'
+_symmetry_space_group_name_Hall  '-P 3 2"'
+_symmetry_space_group_name_H-M   'P -3 m 1'
+_atom_sites_solution_primary     direct
+_atom_sites_solution_secondary   difmap
+_audit_creation_date             2015-04-29
+_audit_creation_method
+;
+Olex2 1.2
+(compiled 2015.01.26 svn.r3150 for OlexSys, GUI svn.r4998)
+;
+_audit_update_record
+;
+2015-11-11 # Formatted by publCIF
+;
+_cell_angle_alpha                90.00
+_cell_angle_beta                 90.00
+_cell_angle_gamma                120.00
+_cell_formula_units_Z            1
+_cell_length_a                   3.6067(3)
+_cell_length_b                   3.6067(3)
+_cell_length_c                   5.544(2)
+_cell_measurement_reflns_used    331
+_cell_measurement_temperature    296(2)
+_cell_measurement_theta_max      26.856
+_cell_measurement_theta_min      5.151
+_cell_volume                     62.46(2)
+_computing_cell_refinement       'SAINT v7.68A (Bruker, 2009)'
+_computing_data_reduction        'SAINT v7.68A (Bruker, 2009)'
+_computing_molecular_graphics    'Olex2 (Dolomanov et al., 2009)'
+_computing_publication_material  'Olex2 (Dolomanov et al., 2009)'
+_computing_structure_refinement  'ShelXL (Sheldrick, 2008)'
+_computing_structure_solution    'ShelXS (Sheldrick, 2008)'
+_diffrn_ambient_temperature      296.15
+_diffrn_measured_fraction_theta_full 0.328
+_diffrn_measured_fraction_theta_max 0.328
+_diffrn_measurement_device_type  'Bruker APEX-II CCD'
+_diffrn_measurement_method       '\f and \w scans'
+_diffrn_radiation_monochromator  graphite
+_diffrn_radiation_type           AgK\a
+_diffrn_radiation_wavelength     0.56086
+_diffrn_reflns_av_R_equivalents  0.0169
+_diffrn_reflns_av_unetI/netI     0.0114
+_diffrn_reflns_limit_h_max       5
+_diffrn_reflns_limit_h_min       -5
+_diffrn_reflns_limit_k_max       5
+_diffrn_reflns_limit_k_min       -5
+_diffrn_reflns_limit_l_max       2
+_diffrn_reflns_limit_l_min       -2
+_diffrn_reflns_number            330
+_diffrn_reflns_theta_full        26.86
+_diffrn_reflns_theta_max         26.86
+_diffrn_reflns_theta_min         5.15
+_diffrn_source                   'fine-focus sealed tube'
+_diffrn_standards_number         0
+_exptl_absorpt_coefficient_mu    6.027
+_exptl_absorpt_correction_T_max  0.7454
+_exptl_absorpt_correction_T_min  0.6927
+_exptl_absorpt_correction_type   multi-scan
+_exptl_absorpt_process_details
+;
+SADABS-2008/1 (Bruker,2008) was used for absorption correction.
+wR2(int) was 0.0754 before and 0.0290 after correction.
+The Ratio of minimum to maximum transmission is 0.9293.
+The \l/2 correction factor is 0.0015.
+;
+_exptl_crystal_colour            orange
+_exptl_crystal_density_diffrn    4.860
+_exptl_crystal_density_method    'not measured'
+_exptl_crystal_description       platelet
+_exptl_crystal_F_000             82
+_exptl_crystal_size_max          0.09
+_exptl_crystal_size_mid          0.08
+_exptl_crystal_size_min          0.02
+_refine_diff_density_max         1.869
+_refine_diff_density_min         -1.200
+_refine_diff_density_rms         0.169
+_refine_ls_extinction_coef       0.27(4)
+_refine_ls_extinction_expression Fc^*^=kFc[1+0.001xFc^2^\l^3^/sin(2\q)]^-1/4^
+_refine_ls_extinction_method     SHELXL
+_refine_ls_goodness_of_fit_ref   1.223
+_refine_ls_hydrogen_treatment    undef
+_refine_ls_matrix_type           full
+_refine_ls_number_parameters     5
+_refine_ls_number_reflns         43
+_refine_ls_number_restraints     0
+_refine_ls_restrained_S_all      1.223
+_refine_ls_R_factor_all          0.0198
+_refine_ls_R_factor_gt           0.0198
+_refine_ls_shift/su_max          0.000
+_refine_ls_shift/su_mean         0.000
+_refine_ls_structure_factor_coef Fsqd
+_refine_ls_weighting_details
+'calc w=1/[\s^2^(Fo^2^)+(0.0073P)^2^+0.5405P] where P=(Fo^2^+2Fc^2^)/3'
+_refine_ls_weighting_scheme      calc
+_refine_ls_wR_factor_gt          0.0407
+_refine_ls_wR_factor_ref         0.0407
+_reflns_number_gt                43
+_reflns_number_total             43
+_reflns_threshold_expression     >2sigma(I)
+_iucr_refine_instructions_details
+;
+TITL SnS2_maaling_4_int2_0m in P-3m1 #164
+REM reset to P-3m1 #164
+CELL 0.56086 3.6067 3.6067 5.5441 90 90 120
+ZERR 1 0.0003 0.0003 0.0024 0 0 0
+LATT 1
+SYMM -Y,+X-Y,+Z
+SYMM +Y-X,-X,+Z
+SYMM -Y+X,-Y,-Z
+SYMM -X,-X+Y,-Z
+SYMM +Y,+X,-Z
+SFAC S Sn
+UNIT 2 1
+ 
+L.S. 10
+PLAN  20
+TEMP 23
+BOND
+fmap 2 53
+acta
+REM <olex2.extras>
+REM <HklSrc "%.\\SnS2_maaling_4_int2_0m.hkl">
+REM </olex2.extras>
+ 
+WGHT    0.007300    0.540500
+EXTI    0.270964
+FVAR       1.94720
+SN3   2    0.000000    0.000000    1.000000    10.08333    0.00735
+S0AA  1    0.333333    0.666667    0.736911    10.16667    0.00908
+HKLF 4
+ 
+REM  SnS2_maaling_4_int2_0m in P-3m1 #164
+REM R1 =  0.0198 for     43 Fo > 4sig(Fo)  and  0.0198 for all     43 data
+REM      5 parameters refined using      0 restraints
+ 
+END  
+     
+WGHT      0.0073      0.5411 
+REM Highest difference peak  1.869,  deepest hole -1.200,  1-sigma level  0.169
+Q1    1   0.0000  0.0000  1.2351  10.16667  0.05    1.87
+Q2    1   0.0000  1.0000  0.5000  10.08333  0.05    0.62
+Q3    1   0.3333  0.6667  0.9916  10.16667  0.05    0.49
+Q4    1   0.1532  0.3065  0.7583  10.50000  0.05    0.32
+Q5    1   0.3333  0.6667  0.5196  10.16667  0.05    0.27
+Q6    1   0.0000 -0.1878  1.0000  10.50000  0.05    0.25
+Q7    1  -0.1494 -0.2988  0.7565  10.50000  0.05    0.23
+Q8    1   0.5054  0.7527  0.7707  10.50000  0.05    0.18
+Q9    1   0.7404  0.4809  0.7608  10.50000  0.05    0.13
+Q10   1   0.0000  0.5000  0.5000  10.25000  0.05    0.11
+Q11   1   0.0662  0.6133  0.9523  11.00000  0.05    0.10
+Q12   1   0.3420 -0.1010  0.9910  11.00000  0.05    0.10
+Q13   1   0.0057  0.3980  0.7875  11.00000  0.05    0.10
+Q14   1   0.5801  1.1602  0.6099  10.50000  0.05    0.06
+
+REM The information below was added by Olex2.
+REM
+REM R1 = 0.0198 for 43 Fo > 4sig(Fo) and 0.0198 for all 330 data
+REM n/a parameters refined using n/a restraints
+REM Highest difference peak 1.87, deepest hole -1.20
+REM Mean Shift 0, Max Shift 0.000.
+
+REM +++ Tabular Listing of Refinement Information +++
+REM R1_all = 0.0198
+REM R1_gt = 0.0198
+REM wR_ref = 0.0407
+REM GOOF = 1.223
+REM Shift_max = 0.000
+REM Shift_mean = 0
+REM Reflections_all = 330
+REM Reflections_gt = 43
+REM Parameters = n/a
+REM Hole = -1.20
+REM Peak = 1.87
+REM Flack = n/a
+;
+_cod_data_source_file            c5dt04532k11.cif
+_cod_data_source_block           sns2_maaling_4_int2_0m
+_cod_depositor_comments
+'Adding full bibliography for 7038069--7038082.cif.'
+_cod_original_cell_volume        62.46(3)
+_cod_database_code               7038070
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x, y, z'
+2 '-y, x-y, z'
+3 '-x+y, -x, z'
+4 'x-y, -y, -z'
+5 '-x, -x+y, -z'
+6 'y, x, -z'
+7 '-x, -y, -z'
+8 'y, -x+y, -z'
+9 'x-y, x, -z'
+10 '-x+y, y, z'
+11 'x, x-y, z'
+12 '-y, -x, z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_adp_type
+_atom_site_occupancy
+_atom_site_calc_flag
+_atom_site_site_symmetry_order
+_atom_site_refinement_flags_posn
+_atom_site_refinement_flags_adp
+_atom_site_refinement_flags_occupancy
+Sn3 Sn 0.0000 0.0000 1.0000 0.0074(4) Uiso 1 d 12 S T P
+S0AA S 0.3333 0.6667 0.7369(14) 0.0091(5) Uiso 1 d 6 S T P
+loop_
+_atom_type_symbol
+_atom_type_description
+_atom_type_scat_dispersion_real
+_atom_type_scat_dispersion_imag
+_atom_type_scat_source
+S S 0.0826 0.0763 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+Sn Sn -1.1587 0.9299 'International Tables Vol C Tables 4.2.6.8 and 6.1.1.4'
+loop_
+_geom_angle_atom_site_label_1
+_geom_angle_atom_site_label_2
+_geom_angle_atom_site_label_3
+_geom_angle
+_geom_angle_site_symmetry_1
+_geom_angle_site_symmetry_3
+S0AA Sn3 S0AA 180.0 1_545 7_567
+S0AA Sn3 S0AA 180.000(1) 1_445 7_667
+S0AA Sn3 S0AA 89.6(2) 1_445 7_557
+S0AA Sn3 S0AA 90.4(2) 1_545 .
+S0AA Sn3 S0AA 90.4(2) 7_567 7_557
+S0AA Sn3 S0AA 89.6(2) 7_567 .
+S0AA Sn3 S0AA 90.4(2) 7_567 7_667
+S0AA Sn3 S0AA 90.4(2) 1_545 1_445
+S0AA Sn3 S0AA 89.6(2) 1_545 7_557
+S0AA Sn3 S0AA 89.6(2) 7_567 1_445
+S0AA Sn3 S0AA 180.000(1) . 7_557
+S0AA Sn3 S0AA 90.4(2) . 1_445
+S0AA Sn3 S0AA 90.4(2) 7_667 7_557
+S0AA Sn3 S0AA 89.6(2) 1_545 7_667
+S0AA Sn3 S0AA 89.6(2) . 7_667
+Sn3 S0AA Sn3 90.4(2) 1_565 .
+Sn3 S0AA Sn3 90.4(2) . 1_665
+Sn3 S0AA Sn3 90.4(2) 1_565 1_665
+loop_
+_geom_bond_atom_site_label_1
+_geom_bond_atom_site_label_2
+_geom_bond_distance
+_geom_bond_site_symmetry_2
+Sn3 S0AA 2.542(4) 1_545
+Sn3 S0AA 2.542(4) 7_557
+Sn3 S0AA 2.542(4) 7_667
+Sn3 S0AA 2.542(4) 7_567
+Sn3 S0AA 2.542(4) .
+Sn3 S0AA 2.542(4) 1_445
+S0AA Sn3 2.542(4) 1_565
+S0AA Sn3 2.542(4) 1_665

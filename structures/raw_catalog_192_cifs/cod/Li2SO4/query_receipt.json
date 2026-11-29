@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Li2 O4 S",
+    "format": "json"
+  },
+  "sha256": "4c37f7c5cbcf9a3f97bb4726593548383a3198ec871fd97d4f8505a7ee0103e8",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=Li2+O4+S&format=json",
+  "retrieved_utc": "2026-11-06T12:56:17.852240+00:00"
+}

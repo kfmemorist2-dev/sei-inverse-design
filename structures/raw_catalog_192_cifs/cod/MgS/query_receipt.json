@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Mg S",
+    "format": "json"
+  },
+  "sha256": "4730f907ca9a0bd68d3fe7e0b21246dd40290733a6adba1de7475025076c4ff4",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Mg+S&format=json",
+  "retrieved_utc": "2026-11-06T12:54:03.895258+00:00"
+}

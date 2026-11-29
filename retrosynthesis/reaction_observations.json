@@ -1,0 +1,79 @@
+{
+  "schema": "retro_reaction_observations_v0",
+  "scope": "Source-specific product evidence and process precedents. Each product is an observation or assignment; the list has no implied coefficients or common yield.",
+  "solver_enabled": false,
+  "records": [
+    {
+      "id": "nitrogen_scaffold_then_electrochemical_lif",
+      "family": "route_A",
+      "source": "https://doi.org/10.1002/adfm.202520538",
+      "condition": "Metallurgically pre-seeded scaffold followed by cycling at lithium metal",
+      "products": [{"name": "Li3N", "polymorph": "unassigned_for_this_target"}, {"name": "LiF"}],
+      "open_parameters": ["beta_fraction", "beta_survival_after_fluorination", "inner_retention", "through_thickness_connectivity"]
+    },
+    {
+      "id": "vacancy_rich_beta_reference",
+      "family": "nitride_feed",
+      "source": "https://www.nature.com/articles/s41565-024-01813-z",
+      "condition": "Ball-milled bulk solid electrolyte reference",
+      "products": [{"name": "Li3N", "polymorph": "beta", "defect": "vacancy_rich"}],
+      "open_parameters": ["film_density", "transfer_yield", "film_connectivity"]
+    },
+    {
+      "id": "nitrate_carbonate_lithium_anode",
+      "family": "LiNO3",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33166432/",
+      "condition": "LiNO3-containing carbonate electrolyte with LiPF6 at lithium metal",
+      "products": [{"name": "Li2O"}, {"name": "Li3N", "polymorph": "unassigned_for_this_target"}, {"name": "LiNxOy", "stoichiometry": "unresolved"}, {"name": "LiF", "source_precursor": "LiPF6"}],
+      "track_separately": ["LiNO2", "residual LiNO3", "gas if detected"]
+    },
+    {
+      "id": "nitrate_nitrite_cnt_positive_electrode",
+      "family": "LiNO3",
+      "source": "https://www.pnas.org/doi/10.1073/pnas.2416817122",
+      "condition": "LiNO3-DMSO battery, nitrate/nitrite reaction observed at a CNT positive electrode",
+      "products": [{"name": "LiNO2"}],
+      "open_parameters": ["transferability_to_lithium_metal_SEI"]
+    },
+    {
+      "id": "fec_chemical_reduction",
+      "family": "FEC",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.chemmater.6b02282",
+      "condition": "Lithium naphthalenide chemical reduction of FEC",
+      "products": [{"name": "LiF"}, {"name": "VC", "role": "proposed_intermediate"}, {"name": "polymerized VC", "stoichiometry": "unresolved"}, {"name": "HCO2Li"}, {"name": "Li2C2O4"}, {"name": "Li2CO3"}, {"name": "CO", "phase": "gas"}, {"name": "CO2", "phase": "gas"}],
+      "open_parameters": ["product_yields_in_route_A", "inner_and_outer_retention"]
+    },
+    {
+      "id": "vc_chemical_reduction",
+      "family": "VC",
+      "source": "https://pubs.acs.org/doi/10.1021/acs.chemmater.6b02282",
+      "condition": "Lithium naphthalenide chemical reduction of VC",
+      "products": [{"name": "polymerized VC", "stoichiometry": "unresolved"}, {"name": "HCO2Li"}, {"name": "Li2C2O4"}, {"name": "Li2CO3"}, {"name": "CO", "phase": "gas"}],
+      "open_parameters": ["polymer_structure_and_wet_state"]
+    },
+    {
+      "id": "fsi_ionic_liquid_lithium",
+      "family": "LiFSI",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4909938/",
+      "condition": "FSI ionic-liquid system at lithium metal, including reported assignments",
+      "products": [{"name": "LiF"}, {"name": "LiSO2F"}, {"name": "NSO-", "role": "assigned_fragment"}, {"name": "Li2S"}],
+      "open_parameters": ["coefficient_and_phase_resolved_product_distribution", "transferability_to_route_A"]
+    },
+    {
+      "id": "pf6_chemical_reduction",
+      "family": "LiPF6",
+      "source": "https://www.osti.gov/servlets/purl/1499269",
+      "condition": "Lithium naphthalenide chemical reduction of LiPF6",
+      "products": [{"name": "LiF"}, {"name": "lithium fluorophosphates", "stoichiometry": "unresolved"}],
+      "open_parameters": ["phase_resolved_product_distribution", "inner_retention"]
+    },
+    {
+      "id": "pf6_carbonate_thermal_products",
+      "family": "LiPF6",
+      "source": "https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.7b08433",
+      "condition": "LiPF6 and Li2CO3 together in DMC under thermal stability test conditions",
+      "products": [{"name": "LiF"}, {"name": "LiPO2F2"}, {"name": "CO2", "phase": "gas"}],
+      "open_parameters": ["extent_at_route_A_conditions", "inner_retention"]
+    }
+  ]
+}

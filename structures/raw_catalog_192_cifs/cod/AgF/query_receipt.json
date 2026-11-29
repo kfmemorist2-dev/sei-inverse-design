@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Ag F",
+    "format": "json"
+  },
+  "sha256": "a5ece7e438786483431302e724e41dca438f75960a20011bb215bd1778526d1a",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/AgF_query.json",
+  "retrieval_time_unknown": true
+}

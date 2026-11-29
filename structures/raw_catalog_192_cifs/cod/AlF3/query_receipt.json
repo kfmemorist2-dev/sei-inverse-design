@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Al F3",
+    "format": "json"
+  },
+  "sha256": "a496ac9084ad4933369463d8d953e028b50b75a932338f7fc0c38054bd7accc3",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Al+F3&format=json",
+  "retrieved_utc": "2026-11-06T12:54:04.429594+00:00"
+}

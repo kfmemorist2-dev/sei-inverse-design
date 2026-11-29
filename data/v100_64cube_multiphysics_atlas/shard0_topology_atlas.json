@@ -1,0 +1,2679 @@
+{
+  "shard": 0,
+  "gpu": {
+    "device": "cuda:0",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 249.39237070083618,
+  "count": 72,
+  "results": [
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.92425928676722,
+          117.922717922135,
+          142.87512669384068
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.55146169666086,
+          38.52930013189207,
+          45.58270476520771
+        ],
+        "E_z_GPa": 142.87512669384068,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1938904069170633,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.195985678235447,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0462907476994658,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.586642994819062,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.65506071660748
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.577021856824805,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.655123832873794
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 120.01259603312556
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0703125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.9392071138577,
+          117.93764373249103,
+          142.86145253229634
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.55510276308987,
+          38.533822150144125,
+          45.594282938651425
+        ],
+        "E_z_GPa": 142.86145253229634,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1941769434078222,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.2007930321414015,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0463335287131637,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 13.324777009647757,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 14.229958969676868
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.375131900387096,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 14.22556478252362
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.95396251893419,
+          117.95268247843782,
+          142.84769057493617
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.558993783599426,
+          38.538398389268075,
+          45.6055943494681
+        ],
+        "E_z_GPa": 142.84769057493617,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1942029376082346,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.202881190560918,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0466090707198168,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 18.832152316554883,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 21.20702482929794
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 12.988728970193172,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 21.239439924467973
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.31235366483776,
+          117.30848815768705,
+          143.85463538463242
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.66560513174098,
+          38.61480617952612,
+          45.11905177012848
+        ],
+        "E_z_GPa": 143.85463538463242,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1849385419163856,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.138607217956236,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0388706159677812,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.061679962754381,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.993209153632048
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.495096734482403,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.99323167037743
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 121.81334364682573
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.33121728162207,
+          117.3275985436978,
+          143.8361471573292
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.67009971015655,
+          38.62245002950705,
+          45.137546694435095
+        ],
+        "E_z_GPa": 143.8361471573292,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.185773713483191,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1430059174914025,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0392237125974448,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 11.105885780705577,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.450435823915816
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.8177534913066,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.457599077417786
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.35052171074702,
+          117.34747624118067,
+          143.81661961836866
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.67525650940115,
+          38.629807034439146,
+          45.15428415541702
+        ],
+        "E_z_GPa": 143.81661961836866,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1858934637437535,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.144512517137317,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0416915206165795,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 15.79749026623547,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 15.918995908130714
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 10.832085064126893,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 15.940922730158379
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.70984712932565,
+          116.70511681637508,
+          144.82576385854594
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.77974182885816,
+          38.714957268251474,
+          44.69675947663336
+        ],
+        "E_z_GPa": 144.82576385854594,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.194244972608429,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.201856381822121,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.038424658482528,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.790453343542143,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.814453003419635
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.22388162134444,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.814596930555435
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 123.58738261144055
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.7285861894081,
+          116.72447146647524,
+          144.80420461847086
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.785001115704354,
+          38.7231895331717,
+          44.715662642879124
+        ],
+        "E_z_GPa": 144.80420461847086,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1940524306718283,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.196972591005187,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0439978732527526,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.76324545489064,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 7.612406197992245
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.47396668137118,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.622361002738997
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.74563472395846,
+          116.7424076437046,
+          144.78160941996654
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.79051656818,
+          38.731723675394946,
+          44.73395983660564
+        ],
+        "E_z_GPa": 144.78160941996654,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1932798619747067,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1907402800419264,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0463751453439092,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 15.25946272928476,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.582209910291038
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 10.292707000596874,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.598606078872885
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.171875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.09458392763223,
+          116.0888461719177,
+          145.80985053627253
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.89098938427403,
+          38.806188309469505,
+          44.26007698076526
+        ],
+        "E_z_GPa": 145.80985053627253,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1779373717286705,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.086021036691175,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0359776279813264,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.540364994352116,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.920230889480596
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.421468242701483,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.920234217574056
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 125.40328684848961
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.12890625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.11738764067852,
+          116.11298066496347,
+          145.78254589779394
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.89747168343782,
+          38.81776218615039,
+          44.28681736905631
+        ],
+        "E_z_GPa": 145.78254589779394,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1786357565138894,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.092966183723518,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0412427485139313,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.93717436737534,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.247036430682057
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.303523973203957,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.259422384412629
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "coarse_pillars_2x2",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0859375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.1388625589933,
+          116.13554002816204,
+          145.75200909009033
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.904732503771875,
+          38.829930921882735,
+          44.31146715939535
+        ],
+        "E_z_GPa": 145.75200909009033,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.177604706313402,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.081501515732061,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0434620142039286,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.759811007183787,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 9.805469447876805
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.686952695407765,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 9.817468296769565
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.87877428169281,
+          117.87923278305674,
+          142.87564508728394
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.53695862131998,
+          38.54922959140877,
+          45.623698355426185
+        ],
+        "E_z_GPa": 142.87564508728394,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1936760763029195,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.195429193631273,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0433066100683583,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.75495685773943,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.801987048022008
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.1543343314014995,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.762270749391957
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 120.0147681455575
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0703125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.89763833388,
+          117.89804704443672,
+          142.86359666953564
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.541640972014775,
+          38.55183732702443,
+          45.631966329630224
+        ],
+        "E_z_GPa": 142.86359666953564,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.194045524068566,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.200689777800637,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0440174198905765,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.133889235526294,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 14.719823264766106
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.770217985947278,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 14.580390862927121
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.91407588564027,
+          117.91471771264249,
+          142.85241810446993
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.546127410831886,
+          38.55483487961026,
+          45.64090230095373
+        ],
+        "E_z_GPa": 142.85241810446993,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1949412829804777,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.211868629214281,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0452626396435998,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 16.015299799478775,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 20.119240548582965
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 11.35980933008764,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.98037967115578
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.20682217539023,
+          117.20622821133645,
+          143.85371940001886
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.634722405927604,
+          38.64600564801289,
+          45.17868087236166
+        ],
+        "E_z_GPa": 143.85371940001886,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.185362783628286,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.138283897093559,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0355352537368812,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.401000613428923,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.13049592173517
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.159186338594632,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.095722625511524
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 121.80954867728708
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.23332435592822,
+          117.23294427643766,
+          143.83684997512282
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.64133330019765,
+          38.650456793265995,
+          45.19159436383292
+        ],
+        "E_z_GPa": 143.83684997512282,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1861695919748703,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.146560269543242,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0372487254906646,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.32920958353243,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.1513073228639
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.443871747319711,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 11.02548140501712
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.25755288620913,
+          117.25767376935784,
+          143.82125665849313
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.64790652910257,
+          38.655300332622716,
+          45.2050739835702
+        ],
+        "E_z_GPa": 143.82125665849313,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1873650877327018,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.157892006307111,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0414853711510388,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 13.463491675483976,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 15.120215004244617
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.491850000814956,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 15.001188425352572
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.56193583755268,
+          116.56353703858949,
+          144.82269806844909
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.73387617663728,
+          38.772865911388365,
+          44.812201898116435
+        ],
+        "E_z_GPa": 144.82269806844909,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.191823567434864,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.184129514788672,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0448759455940124,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.086672900609189,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.427406333126358
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.844911896174192,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.405034345106878
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 123.57914057494314
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.59010430638165,
+          116.59165731426728,
+          144.8033961234159
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.741918699750805,
+          38.77710061954553,
+          44.823859469711095
+        ],
+        "E_z_GPa": 144.8033961234159,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1910530466776794,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.17461555772588,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0446179259521753,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.910767543595504,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.4586179485369914
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.0252865472403325,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.377380474618468
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.61604914525266,
+          116.61845567335317,
+          144.7856141041532
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.749442546412176,
+          38.78206137886013,
+          44.836717540386324
+        ],
+        "E_z_GPa": 144.7856141041532,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1913321862440027,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.176898700011673,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0452082311375674,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.943717071454392,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.161481294441712
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.970814964666646,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.113011307842797
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.1875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.89267376363567,
+          115.89616099267916,
+          145.8169928916107
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.824406145209586,
+          38.89366513385857,
+          44.436901090088625
+        ],
+        "E_z_GPa": 145.8169928916107,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1701816339850932,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.027575809582666,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0439105766808976,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.931286039343797,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.461241643859545
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.106999068244468,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.430963513747103
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 125.42956071117047
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.140625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.93553570419174,
+          115.93896550491809,
+          145.78999959988448
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.8364117693239,
+          38.89810871291678,
+          44.45038697849988
+        ],
+        "E_z_GPa": 145.78999959988448,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.171379910887413,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.041148446323075,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0439522722458103,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.29429270963817,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.287223845533842
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.9937119790114695,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.195527934821366
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.97208481351242,
+          115.97620242097614,
+          145.76428560912726
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.84803882265418,
+          38.90368009043211,
+          44.46519123500612
+        ],
+        "E_z_GPa": 145.76428560912726,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.172930502200762,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.055728637665776,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0447799399638373,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.740702556907648,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.190559968907072
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.548974483090489,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.091995658404722
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.97603910355753,
+          117.97283365022389,
+          142.84458087254734
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.56875391502321,
+          38.532884293433554,
+          45.589032953631964
+        ],
+        "E_z_GPa": 142.84458087254734,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2228072041811084,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.4063435131940345,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0442993189519527,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.257050682971895,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 5.327918599891293
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.458674188541348,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.327918779565793
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 119.91483687018938
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.98517219871681,
+          117.98218668433393,
+          142.83661046793915
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.57072393577855,
+          38.53580138083502,
+          45.59725170966853
+        ],
+        "E_z_GPa": 142.83661046793915,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2225614378661285,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.405353124999321,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0448834152070963,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.646177041519406,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 7.228076793601571
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.073271733180693,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.167885579195338
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.03125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.9939871375716,
+          117.99105267201969,
+          142.82843554883664
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.572750145593986,
+          38.53863860800027,
+          45.60482740273846
+        ],
+        "E_z_GPa": 142.82843554883664,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2175660611248798,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.367448943255806,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0457618226179046,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 17.60443184368887,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.619425312832714
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 12.4119472241207,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.570216814767937
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.38293461743261,
+          117.37866108902024,
+          143.8208880350801
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.686348641955696,
+          38.634152808641154,
+          45.16255259671938
+        ],
+        "E_z_GPa": 143.8208880350801,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2168510839504276,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.351547529087825,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.042201579342417,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.154743937762209,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 5.327923062828705
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.356367390207366,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.327923117039821
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 121.70763646281695
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.39205420327961,
+          117.38779655704745,
+          143.8120759642515
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.688598726974185,
+          38.6373636869304,
+          45.170342771953386
+        ],
+        "E_z_GPa": 143.8120759642515,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2160848855045876,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.351703086700913,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0428107488114207,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.516093520907052,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 7.234211903591343
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.942996246971024,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.175683592428609
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.03125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.39940420133398,
+          117.39537205192622,
+          143.80276410788923
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.69072509076594,
+          38.64068394845743,
+          45.17823654159736
+        ],
+        "E_z_GPa": 143.80276410788923,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2145738176619039,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.344131492095603,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0434792995532585,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 17.415639030668512,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.630053742793432
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 12.222445112829714,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.58435212103821
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.0625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.7837774824461,
+          116.77870138834294,
+          144.80628250841633
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.79971768803545,
+          38.73029395296807,
+          44.735910800135244
+        ],
+        "E_z_GPa": 144.80628250841633,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.218635392778677,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.37027316625332,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.040342514237025,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.052363841672676,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 5.327923281808629
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.254031709631511,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.327923298175103
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 123.52772711234107
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.79282610969655,
+          116.78774914652688,
+          144.79572316895303
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.802396684824025,
+          38.73411563389015,
+          44.744240020978005
+        ],
+        "E_z_GPa": 144.79572316895303,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2183961306353612,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.359597506594418,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0409040346274476,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.38627219808383,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 7.240270549188499
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.813086428825425,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.183851531592512
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.03125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.79919923786147,
+          116.7945458907878,
+          144.78490957811877
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.80476485342607,
+          38.73831071782807,
+          44.75308268968616
+        ],
+        "E_z_GPa": 144.78490957811877,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2129295960933242,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.338538109490984,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0415195036232017,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 17.22569939277865,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.639294457252076
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 12.032175106335654,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.597722399555131
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.1875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.1681022316902,
+          116.16245390207276,
+          145.8176181012174
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.90696349500486,
+          38.81742670848502,
+          44.29753630059325
+        ],
+        "E_z_GPa": 145.8176181012174,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.170103655740347,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.026919048684533,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0383711831801685,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.495712192158632,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.327923324173534
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.885497650895444,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.327923326487729
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 125.43218309441522
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.140625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.19054594784734,
+          116.18612590097385,
+          145.79443531968954
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.91237516576523,
+          38.82753347129152,
+          44.32214160292522
+        ],
+        "E_z_GPa": 145.79443531968954,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.17167144279226,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.044200317113279,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.040095839971622,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.661362186024783,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.399708851956892
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.657755711610571,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.267440024632144
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.21011266728439,
+          116.20651401686693,
+          145.76985410937772
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.91853521035824,
+          38.83770237316379,
+          44.3449904151305
+        ],
+        "E_z_GPa": 145.76985410937772,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1728698408374543,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.052883826796172,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.042380023779586,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.188726267144096,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.748767221130327
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.319042300663838,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.603468646161323
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.25,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.90916031318862,
+          117.91101478057935,
+          142.79293025179706
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.55252432900084,
+          38.565585752870206,
+          45.65102523424586
+        ],
+        "E_z_GPa": 142.79293025179706,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2475361040035176,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.5833645124822056,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0501360295313484,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.762068612783327,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 27.863476075748206
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.110727638118104,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 26.60877737218561
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 119.74494796253248
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.1875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.95206254105824,
+          117.95483971854216,
+          142.78810453459883
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.56014365015375,
+          38.567622696855736,
+          45.666058999437716
+        ],
+        "E_z_GPa": 142.78810453459883,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2445418335233582,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.560600984465595,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.052351766639829,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 11.081566792482061,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 38.79049270430018
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.033630143451097,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 37.446230306273556
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.98835511167067,
+          117.99351190654711,
+          142.78483368770503
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.56690380124645,
+          38.570694274800466,
+          45.68153361227251
+        ],
+        "E_z_GPa": 142.78483368770503,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2395941521418692,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.525157933187243,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0556744587382996,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 14.10006454989268,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 50.56241995189596
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 11.290530815459128,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 48.86428105272096
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.34375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.24668290354742,
+          117.24789667959297,
+          143.80854340633348
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.646507639313356,
+          38.67138258219818,
+          45.233556356144724
+        ],
+        "E_z_GPa": 143.80854340633348,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2029240741960538,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.266875619136611,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0429225780763927,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.533727426672394,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.953820933207803
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.131506470682196,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.863004308677985
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 121.6676099147512
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.2578125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.29605501685236,
+          117.29802002584384,
+          143.7986321775282
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.65586928029153,
+          38.67352826674616,
+          45.24992378881236
+        ],
+        "E_z_GPa": 143.7986321775282,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2036511003928485,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.270549992712989,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.046863514234486,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.622005068991538,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 13.854997865415404
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.900269091792963,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 13.638115794533595
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.171875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.34095782960918,
+          117.34388108993585,
+          143.78847113309024
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.665073758176874,
+          38.67752021886478,
+          45.266975632459506
+        ],
+        "E_z_GPa": 143.78847113309024,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2032182686389006,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.267341465929367,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0499542686862782,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.770928165048982,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 19.892920657287473
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.36730831401533,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 19.361547817857605
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.46875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.5969171914623,
+          116.59952052488069,
+          144.7305445603466
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.757180634393244,
+          38.79856965488033,
+          44.8479766500172
+        ],
+        "E_z_GPa": 144.7305445603466,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2031683981723167,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.260942279733989,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.041876293317268,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.139438950156082,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.96510497135592
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.8811401160556676,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.869382829688622
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 123.28771039515098
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.3515625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.67556478450783,
+          116.68119814352218,
+          144.7245811017138
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.76928879065313,
+          38.79754751211656,
+          44.86881279914776
+        ],
+        "E_z_GPa": 144.7245811017138,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2028328467575202,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.2608963525894605,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0470834857906328,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.032456172816611,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 13.441551922621976
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.509342496136284,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 13.322292304939266
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.234375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.74048279761355,
+          116.74728774714822,
+          144.7175491700085
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.780364068765664,
+          38.801174197510335,
+          44.890818353997226
+        ],
+        "E_z_GPa": 144.7175491700085,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2023178832136492,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.25748457182022,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0512198090976066,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.01690877837541,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 19.860814858950267
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.881650864610946,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 19.239098512984217
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.53125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.91861459035741,
+          115.92044566400862,
+          145.70514167592776
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.85325122182278,
+          38.900362275672784,
+          44.42122379001643
+        ],
+        "E_z_GPa": 145.70514167592776,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1920497569263686,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.180445603505356,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0396650855602871,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.672657583733381,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.298913344473904
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.467764511027598,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.222956403679518
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 125.07170809114825
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.3984375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.00980720363269,
+          116.01634413073876,
+          145.6969183481237
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.86741813502812,
+          38.89922548203925,
+          44.44512260295106
+        ],
+        "E_z_GPa": 145.6969183481237,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1932764698717409,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.190038103658145,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.046273264131332,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.4513250506359885,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.112690986337432
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.999529944087462,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.024844703820985
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.265625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.08160178769734,
+          116.08821424021141,
+          145.68561124126788
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.88067298782857,
+          38.90316854415844,
+          44.46992052544168
+        ],
+        "E_z_GPa": 145.68561124126788,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1942374559006967,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1957155286819985,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0507412863509293,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.223025365046162,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 15.224808001434962
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.189564672051582,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 14.72600945420769
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.87877428169281,
+          117.87923278305674,
+          142.87564508728394
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.53695862131998,
+          38.54922959140877,
+          45.623698355426185
+        ],
+        "E_z_GPa": 142.87564508728394,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1936760763029195,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.195429193631273,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0433066100683583,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.75495685773943,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.801987048022008
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.1543343314014995,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.762270749391957
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 120.0147681455575
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0703125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.89763833388,
+          117.89804704443672,
+          142.86359666953564
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.541640972014775,
+          38.55183732702443,
+          45.631966329630224
+        ],
+        "E_z_GPa": 142.86359666953564,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.194045524068566,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.200689777800637,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0440174198905765,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.133889235526294,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 14.719823264766106
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.770217985947278,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 14.580390862927121
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.91407588564027,
+          117.91471771264249,
+          142.85241810446993
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.546127410831886,
+          38.55483487961026,
+          45.64090230095373
+        ],
+        "E_z_GPa": 142.85241810446993,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1949412829804777,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.211868629214281,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0452626396435998,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 16.015299799478775,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 20.119240548582965
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 11.35980933008764,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.98037967115578
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.33877175303459,
+          117.33972345127873,
+          143.76053828323288
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.68043636597878,
+          38.66858146348374,
+          45.21683971575225
+        ],
+        "E_z_GPa": 143.76053828323288,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.192899855231476,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.191602705213229,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0477092588065011,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.751649161201946,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.671906501828282
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.152054932872292,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.670148956376003
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 121.51879616991937
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0703125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.35582854236497,
+          117.35685208638874,
+          143.74908940506515
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.6849194076677,
+          38.671534550244736,
+          45.225105110944924
+        ],
+        "E_z_GPa": 143.74908940506515,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1932004485846184,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.193240548004001,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0497064249780133,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 11.719719883711484,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.272319770272757
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.357415222855298,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 11.280341112578995
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.37139701829311,
+          117.37243141641763,
+          143.7381635843235
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.6892278624224,
+          38.6749219893379,
+          45.23392056725037
+        ],
+        "E_z_GPa": 143.7381635843235,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1929946829341596,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.194398953249723,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0520910451177716,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 15.193428733815733,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 12.109743968610543
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 10.534800447421409,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 12.142858031832487
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.76249197253307,
+          116.76379046862371,
+          144.66800388373045
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.81183899290213,
+          38.7706854389184,
+          44.78143076196067
+        ],
+        "E_z_GPa": 144.66800388373045,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1905775889286223,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.170005113818743,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.059685792546731,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.738352890393761,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.66119068488678
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.1391606652053445,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.660458146284862
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 123.08337255197652
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0703125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.77936230404185,
+          116.78028437379768,
+          144.65624508114385
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.8164237344475,
+          38.774777898121414,
+          44.79038093347659
+        ],
+        "E_z_GPa": 144.65624508114385,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1902976665213802,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.168296685258367,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0601887063028121,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 11.683873168134408,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 10.94288885757711
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.322467867006477,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 10.947431593196756
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.046875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.79315717313128,
+          116.79425262548608,
+          144.64555173816603
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.82100900319657,
+          38.77877722893604,
+          44.7994598795459
+        ],
+        "E_z_GPa": 144.64555173816603,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1906882874874627,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.17255747174607,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0612665368364407,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 15.130884210063908,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.352163553961926
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 10.473384115591937,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.369589061589977
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.109375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.14218894429908,
+          116.14178544613927,
+          145.6108655954912
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.92551210396679,
+          38.87557151735034,
+          44.36065021580902
+        ],
+        "E_z_GPa": 145.6108655954912,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.200582114664213,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.241065938001069,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0548883689426973,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.999877801850012,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 9.296478139579811
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.5947807269277385,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 9.30060592330015
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 124.76402471595055
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0859375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.16109121648287,
+          116.16032427468006,
+          145.59655946379164
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.931120965357046,
+          38.88042195358878,
+          44.37161406790207
+        ],
+        "E_z_GPa": 145.59655946379164,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1963211732062218,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.210796888900307,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.055126802988572,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 10.579948870515844,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 9.521570671777145
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.540548007953824,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 9.527180910564617
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0595703125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.17772322588542,
+          116.17744487894304,
+          145.584027678227
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.93670985955222,
+          38.885182173754565,
+          44.38164555332539
+        ],
+        "E_z_GPa": 145.584027678227,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1943654564785318,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.195603702641956,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0557907890564149,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 13.339606336148139,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 9.808994865823031
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.24273004417369,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 9.824384892963371
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.072265625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.98758578686326,
+          117.98845678017103,
+          142.58441170505296
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.56545676272294,
+          38.57857507750945,
+          45.71152778277037
+        ],
+        "E_z_GPa": 142.58441170505296,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1492220445091956,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.9048805533650603,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0803079923740415,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 17.690856067149113,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 28.397512749328392
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 13.04666017430906,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 28.399308526611964
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 119.02990394245873
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.0478515625,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          118.0007469333085,
+          117.99779021358022,
+          142.58830061618931
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.5692093445742,
+          38.579824070241166,
+          45.71632260825737
+        ],
+        "E_z_GPa": 142.58830061618931,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1505563414593571,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.927557207154882,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0793458504526525,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 20.8259930598561,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 28.39567979034554
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 14.968758733367332,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 28.398201059270047
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.09375,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0361328125,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          118.00774421116846,
+          118.00088061455844,
+          142.59604399003788
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.57208532112058,
+          38.58161628207297,
+          45.717992927573164
+        ],
+        "E_z_GPa": 142.59604399003788,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1531667153042964,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.945727284274384,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0779592916101475,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 26.864321485913955,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 28.392171904327963
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 18.348270407629794,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 28.396223884820703
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.107421875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.38573563513098,
+          117.387752827613,
+          143.47634122548172
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.67840986345865,
+          38.69626768228237,
+          45.325890712569176
+        ],
+        "E_z_GPa": 143.47634122548172,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.14828531492199,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.899939046707406,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0806646868597574,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 13.651864650404114,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.153879955896294
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 10.000227084873032,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.154605059319994
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 120.53184550949875
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.076171875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.40409915011553,
+          117.40024649105958,
+          143.48112061754233
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.68400740358627,
+          38.698030111614806,
+          45.33382684825371
+        ],
+        "E_z_GPa": 143.48112061754233,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.150054912048596,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.925251459244117,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0793580456773255,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 15.422584325038493,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.153181490380355
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 11.07911808724017,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.154171318332434
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.125,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.0537109375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          117.4148038882166,
+          117.40487636077422,
+          143.49244999891715
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.68780641163293,
+          38.70082449628385,
+          45.335955406844604
+        ],
+        "E_z_GPa": 143.49244999891715,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1528578590814091,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.946915605379568,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0776137362994522,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 20.37392728115037,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.15145268032098
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 13.8477962283882,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 19.15318806537091
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.154296875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.77529981071682,
+          116.77731160196188,
+          144.37359370574222
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.78919662748184,
+          38.8115534529835,
+          44.93800076336359
+        ],
+        "E_z_GPa": 144.37359370574222,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.147142069758688,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.885892065776152,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0825165369365342,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 11.14931298626003,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 13.417774638277876
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 8.131573203022212,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 13.418098511616982
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 122.04952988017874
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.1083984375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.79824063231719,
+          116.79264857309165,
+          144.37749889442733
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.796972856452946,
+          38.81365683441431,
+          44.946846863138084
+        ],
+        "E_z_GPa": 144.37749889442733,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1476941521114348,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.9007103735358206,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0803759775133275,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 12.63881162720451,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 13.417231787835021
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.008551325078022,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 13.417706879724554
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.15625,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.076171875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.81094137317326,
+          116.79998308236907,
+          144.39216296722674
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.801718525923505,
+          38.817310253225315,
+          44.949329729327594
+        ],
+        "E_z_GPa": 144.39216296722674,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1503514730927333,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.9273671317370926,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.078516715841618,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 16.175044159531836,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 13.416491116099792
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 10.996189808877459,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 13.417289008699662
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.0,
+      "outlet_open_area_fraction": 0.1904296875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.15452395492913,
+          116.15668020391243,
+          145.27892955657185
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.898822775931734,
+          38.922881518877006,
+          44.542728970626385
+        ],
+        "E_z_GPa": 145.27892955657185,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1457597859693875,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.8733314929374516,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0833586632727954,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 9.935472669149815,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 11.014253362596538
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.22931118654833,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 11.014437705835515
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": 123.59098519466588
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.25,
+      "outlet_open_area_fraction": 0.1357421875,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.18241053093922,
+          116.17601551684332,
+          145.2848024372228
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.90835757016436,
+          38.925138963367786,
+          44.55723416254765
+        ],
+        "E_z_GPa": 145.2848024372228,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.146501712875263,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.8903034827449634,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0808576288773595,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 11.099395806292627,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.014012729339514
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 7.922212416198788,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 11.014282748600044
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    },
+    {
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.1875,
+      "top_outlet_occlusion": 0.5,
+      "outlet_open_area_fraction": 0.09375,
+      "LiF_111_metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.19890196118415,
+          116.18465186840209,
+          145.3021724551159
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.91407754267253,
+          38.929751812555594,
+          44.56110434686574
+        ],
+        "E_z_GPa": 145.3021724551159,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1490569178077463,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.9168781776812147,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.078569348446158,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 14.198347707185867,
+            "passes_10ohm_cm2": false,
+            "Li_inlet_peak_to_mean": 11.013508120203293
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 9.653708024141654,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 11.013998785863905
+          }
+        }
+      },
+      "LiF_VRH_polycrystal_E_z_GPa": null
+    }
+  ]
+}

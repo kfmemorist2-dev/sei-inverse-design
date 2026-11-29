@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Cu2 S",
+    "format": "json"
+  },
+  "sha256": "56c29e0194cf8204d8fb293cb2af17a12b1fb9b4d210f7581fd3fbf17e5c4b7f",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Cu2+S&format=json",
+  "retrieved_utc": "2026-11-06T12:54:42.210298+00:00"
+}

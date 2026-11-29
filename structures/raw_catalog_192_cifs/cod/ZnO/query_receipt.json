@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "O Zn",
+    "format": "json"
+  },
+  "sha256": "646746a84cc1a36c798da9eea24c9a3e316e9dc91aab00cc6eb39a0ca48abbe4",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=O+Zn&format=json",
+  "retrieved_utc": "2026-11-06T12:56:41.210642+00:00"
+}

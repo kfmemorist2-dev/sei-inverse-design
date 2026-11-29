@@ -1,0 +1,267 @@
+{
+  "wave": 2,
+  "shard": 1,
+  "gpu": {
+    "device": "cuda:1",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 79.03781032562256,
+  "results": [
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 6.1708679407596065,
+      "Li_inlet_peak_to_mean": 6.634600751215526
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 6.1671604329932,
+      "Li_inlet_peak_to_mean": 6.624031372093643
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 6.165234506970718,
+      "Li_inlet_peak_to_mean": 6.623785938964673
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 6.164523460758688,
+      "Li_inlet_peak_to_mean": 6.623778439490292
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 7.4598603954628,
+      "Li_inlet_peak_to_mean": 9.03643795058027
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 7.454928212589186,
+      "Li_inlet_peak_to_mean": 9.022147664965392
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 7.452368445456344,
+      "Li_inlet_peak_to_mean": 9.021914274207539
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 7.451424388678096,
+      "Li_inlet_peak_to_mean": 9.021952202372173
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 9.538848477675554,
+      "Li_inlet_peak_to_mean": 12.339030023066048
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 9.52394836875855,
+      "Li_inlet_peak_to_mean": 12.305408846122647
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 9.516011592843153,
+      "Li_inlet_peak_to_mean": 12.297386372460036
+    },
+    {
+      "topology": "standard_pillars_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 9.512864637602345,
+      "Li_inlet_peak_to_mean": 12.29422311372976
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 5.2210643544496,
+      "Li_inlet_peak_to_mean": 12.211171950508417
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 5.188299240419218,
+      "Li_inlet_peak_to_mean": 12.213115046215943
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 5.17725571370371,
+      "Li_inlet_peak_to_mean": 12.213553602036137
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 5.174148318907184,
+      "Li_inlet_peak_to_mean": 12.213601498756113
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 5.976925666860328,
+      "Li_inlet_peak_to_mean": 15.150404675936064
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 5.918751786366476,
+      "Li_inlet_peak_to_mean": 15.078449920200097
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 5.898764965828707,
+      "Li_inlet_peak_to_mean": 15.051999438238541
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 5.893039610507882,
+      "Li_inlet_peak_to_mean": 15.045390458417623
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 7.487221255111855,
+      "Li_inlet_peak_to_mean": 21.599429865643142
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 7.413637312383486,
+      "Li_inlet_peak_to_mean": 21.537438234267945
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 7.387790786413494,
+      "Li_inlet_peak_to_mean": 21.511924434863893
+    },
+    {
+      "topology": "flared_funnel_8",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 7.379952718805643,
+      "Li_inlet_peak_to_mean": 21.50279254027469
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 4.495392890449608,
+      "Li_inlet_peak_to_mean": 4.664828617492718
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 4.464168548264715,
+      "Li_inlet_peak_to_mean": 4.530835888600987
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 4.451895217287901,
+      "Li_inlet_peak_to_mean": 4.4992091352858266
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.0,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 4.447936295372303,
+      "Li_inlet_peak_to_mean": 4.496890859776801
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 5.123974285573043,
+      "Li_inlet_peak_to_mean": 6.335259143600571
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 5.080920071698744,
+      "Li_inlet_peak_to_mean": 6.163704056150044
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 5.0640068625987595,
+      "Li_inlet_peak_to_mean": 6.127766934181327
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.25,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 5.05853793540868,
+      "Li_inlet_peak_to_mean": 6.124754458348965
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 0.05,
+      "ASR_at_outer_2e6_ohm_cm2": 6.515231852391846,
+      "Li_inlet_peak_to_mean": 9.208879869048173
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 0.2,
+      "ASR_at_outer_2e6_ohm_cm2": 6.44983745489879,
+      "Li_inlet_peak_to_mean": 8.944107227770276
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 1.0,
+      "ASR_at_outer_2e6_ohm_cm2": 6.424149880027705,
+      "Li_inlet_peak_to_mean": 8.883927393753702
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "top_outlet_occlusion": 0.5,
+      "beta_sigma_ab_over_c_ratio": 5.0,
+      "ASR_at_outer_2e6_ohm_cm2": 6.415787753875766,
+      "Li_inlet_peak_to_mean": 8.87659254411112
+    }
+  ]
+}

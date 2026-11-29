@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "S Zn",
+    "format": "json"
+  },
+  "sha256": "954cb8c5bb3ba14ec5bebe43c218b3238f6926ce2c2e1f8ab293a6b76e560820",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=S+Zn&format=json",
+  "retrieved_utc": "2026-11-06T12:53:23.525931+00:00"
+}

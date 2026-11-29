@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Li2 S",
+    "format": "json"
+  },
+  "sha256": "e164a7826a3fdee25417809c864c9281fdb766924a2393e213e4e61d2b650c9f",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/Li2S_query.json",
+  "retrieval_time_unknown": true
+}

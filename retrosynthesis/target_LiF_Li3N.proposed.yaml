@@ -1,0 +1,32 @@
+{
+  "target_id": "LiF_beta_Li3N_first_demonstrator",
+  "cap_status": "provisional_for_v0",
+  "inner": {
+    "thickness_nm": 80,
+    "volume_basis": "dense inner layer, equal to total retained inner solid volume in V0",
+    "phase_fraction": {
+      "LiF_rocksalt": {"nominal": 0.875, "absolute_tolerance": 0.08},
+      "Li3N_beta_ideal": {"nominal": 0.125, "absolute_tolerance": 0.0125}
+    },
+    "byproduct_fraction_caps": {
+      "Li2O": 0.05,
+      "LiNO2": 0.03,
+      "LiNxOy": 0.05,
+      "Li2CO3": 0.05
+    },
+    "total_non_target_fraction_cap": 0.08,
+    "beta_absolute_tolerance_sensitivity": [0.00625, 0.0125, 0.025],
+    "areal_loadings": {
+      "unit": "nmol/cm2",
+      "derived_values": "v0_result.json#/areal_loading_nmol_cm2",
+      "unresolved_families": ["LiNO2", "LiNxOy", "Li2CO3"]
+    },
+    "metal_spanning_component_allowed": false,
+    "beta_spans_from_Li_to_outer_interface": true
+  },
+  "outer": {
+    "continuous_compliant_phase_required": true,
+    "fixed_phase": null,
+    "candidate_families": ["FEC/VC-derived polymer", "polyDOL", "preformed LiPAA"]
+  }
+}

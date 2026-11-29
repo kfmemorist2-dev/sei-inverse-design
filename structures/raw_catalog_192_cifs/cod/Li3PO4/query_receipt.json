@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Li3 O4 P",
+    "format": "json"
+  },
+  "sha256": "65a66fe0e5bfb906b83b97ee7fcca2b9e71e591d9056235cf83b2305db32e514",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/Li3PO4_query.json",
+  "retrieval_time_unknown": true
+}

@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "C Li2 O3",
+    "format": "json"
+  },
+  "sha256": "68eecda6e56f3e7c477303ea890535e76ebf685f69e79a4a1157a71453e2721d",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/Li2CO3_query.json",
+  "retrieval_time_unknown": true
+}

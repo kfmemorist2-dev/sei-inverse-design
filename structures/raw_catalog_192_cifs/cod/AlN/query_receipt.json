@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Al N",
+    "format": "json"
+  },
+  "sha256": "82da12d281ffcd62de0e33ed0375e6579799317d012b06982f87cd1cf2ec85c8",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Al+N&format=json",
+  "retrieved_utc": "2026-11-06T12:54:15.199808+00:00"
+}

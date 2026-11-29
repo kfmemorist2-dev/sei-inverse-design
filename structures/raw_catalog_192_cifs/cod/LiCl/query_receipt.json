@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Cl Li",
+    "format": "json"
+  },
+  "sha256": "b0cdaba670ba8b75115b3a4e2c4810c2370afd76927eba949bac4a72d6f8faf7",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=Cl+Li&format=json",
+  "retrieved_utc": "2026-11-06T12:56:15.940110+00:00"
+}

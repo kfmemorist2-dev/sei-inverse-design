@@ -1,0 +1,870 @@
+{
+  "parent_provenance": {
+    "Li2S": {
+      "reference_CIF_sha256": "ff1d7eeb11f6d91c3adb7af92c8b6cfc938f9c9f412e26bd4187a021de7470b0",
+      "source_archive": {
+        "phase": "Li2S",
+        "file": "Li2S_20261105T092739Z.zip",
+        "bytes": 746115,
+        "sha256": "069f79f872a09878515968b914aa199b9df8f938c7adec981666b6c7c726deac",
+        "files": 119
+      },
+      "source_relaxed_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+      "primitive_to_reference_supercell_matrix": [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "original_reference_frame_reconstructed_before_applying_Miller_indices": true
+    },
+    "LiF": {
+      "reference_CIF_sha256": "83ddbcca1112389a5c1acb0d0f9fb49ebd6c97784592b314e1a34cda604d7180",
+      "source_archive": {
+        "phase": "LiF",
+        "file": "LiF_20261105T092739Z.zip",
+        "bytes": 2718311,
+        "sha256": "8d98806e2cd60b4bd3455850b85af222293bfb5075a326b66d7bcd687bf63126",
+        "files": 192
+      },
+      "source_relaxed_CONTCAR_sha256": "b20db892444c8dcf29d2427701fac180a2faa37482b3cb06c7d41f71b3f5f1d5",
+      "primitive_to_reference_supercell_matrix": [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "original_reference_frame_reconstructed_before_applying_Miller_indices": true
+    },
+    "Ag2S": {
+      "reference_CIF_sha256": "22af2060d98526f0ebd63402d185bc08292d01e8e1077ab688a10b68141c7971",
+      "source_archive": {
+        "phase": "Ag2S",
+        "file": "Ag2S_20261105T092739Z.zip",
+        "bytes": 3648459,
+        "sha256": "b7d7cbce84a09a57f59db2da2cfa9a7e6ac1740d1bd5a622e21c41e60d8440ad",
+        "files": 120
+      },
+      "source_relaxed_CONTCAR_sha256": "f2b0622b6b32ca0fcaec536cf5b4ca53a0fbb287fa8669b286cd6543547424d8",
+      "primitive_to_reference_supercell_matrix": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "original_reference_frame_reconstructed_before_applying_Miller_indices": true
+    }
+  },
+  "settings": {
+    "search_tiers": [
+      {
+        "name": "strict250",
+        "area": 250,
+        "length": 0.03,
+        "angle": 0.01
+      },
+      {
+        "name": "expanded500",
+        "area": 500,
+        "length": 0.05,
+        "angle": 0.03
+      },
+      {
+        "name": "strained750",
+        "area": 750,
+        "length": 0.08,
+        "angle": 0.03
+      }
+    ],
+    "nominal_slab_thickness_A": 10,
+    "vacuum_A": 15,
+    "initial_gap_A": 2,
+    "max_candidates_per_tier": 2
+  },
+  "pairs": [
+    {
+      "pair": "LiF_Ag2S",
+      "search_tier": {
+        "name": "strict250",
+        "area": 250,
+        "length": 0.03,
+        "angle": 0.01
+      },
+      "paper_orientations": {
+        "a": "LiF",
+        "a_hkl": [
+          1,
+          0,
+          1
+        ],
+        "b": "Ag2S",
+        "b_hkl": [
+          0,
+          0,
+          1
+        ]
+      },
+      "ZSL_lattice_matches": 11,
+      "termination_choices": 3,
+      "candidates": [
+        {
+          "file": "LiF_Ag2S\\strict250\\candidate_0.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_LiF_Pmmm_2"
+          ],
+          "structure_sha256": "1b72fe26982244b64c2011cf21cedb12008c9b26be27b7c6357ecf3af1e111d4",
+          "geometry": {
+            "atoms": 144,
+            "area_A2": 70.00600684642484,
+            "minimum_periodic_distance_A": 2.031044931492543,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 48,
+                  "F": 48
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.0,
+            "formal_normal_dipole_eA": 2.842170943040401e-14,
+            "formal_dipole_density_e_A": 4.0598958161910195e-16,
+            "geometric_screen_passed": true,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              -0.010625528639298887,
+              -2.2136648797088747e-17,
+              0.0012550132246087358
+            ],
+            [
+              -2.2136648797088747e-17,
+              0.02842108074310712,
+              4.965032421445759e-18
+            ],
+            [
+              0.0012550132246087358,
+              4.965032421445759e-18,
+              -0.00014823339594766116
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.028421080743107122,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        },
+        {
+          "file": "LiF_Ag2S\\strict250\\candidate_1.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_LiF_Pmmm_2"
+          ],
+          "structure_sha256": "9ea11e7e46da3d1ffa841b3a6e309a5f0ac139e5d3c6413870888b5bd55258c7",
+          "geometry": {
+            "atoms": 288,
+            "area_A2": 140.01201369284968,
+            "minimum_periodic_distance_A": 2.0310449314925423,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 64,
+                  "S": 32
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 96,
+                  "F": 96
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.0,
+            "formal_normal_dipole_eA": -8.526512829121202e-14,
+            "formal_dipole_density_e_A": -6.089843724286529e-16,
+            "geometric_screen_passed": true,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              -0.010625528639299442,
+              -2.2136648797088688e-17,
+              0.0012550132246091337
+            ],
+            [
+              -2.2136648797088688e-17,
+              0.02842108074310712,
+              4.965032421445724e-18
+            ],
+            [
+              0.0012550132246091337,
+              4.965032421445724e-18,
+              -0.0001482333959478277
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.02842108074310712,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        }
+      ],
+      "status": "geometry_only",
+      "search_exhausted": false,
+      "original_author_interface_recovered": false
+    },
+    {
+      "pair": "LiF_Ag2S",
+      "search_tier": {
+        "name": "expanded500",
+        "area": 500,
+        "length": 0.05,
+        "angle": 0.03
+      },
+      "paper_orientations": {
+        "a": "LiF",
+        "a_hkl": [
+          1,
+          0,
+          1
+        ],
+        "b": "Ag2S",
+        "b_hkl": [
+          0,
+          0,
+          1
+        ]
+      },
+      "ZSL_lattice_matches": 586,
+      "termination_choices": 3,
+      "candidates": [
+        {
+          "file": "LiF_Ag2S\\expanded500\\candidate_0.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_LiF_Pmmm_2"
+          ],
+          "structure_sha256": "1b72fe26982244b64c2011cf21cedb12008c9b26be27b7c6357ecf3af1e111d4",
+          "geometry": {
+            "atoms": 144,
+            "area_A2": 70.00600684642484,
+            "minimum_periodic_distance_A": 2.031044931492543,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 48,
+                  "F": 48
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.0,
+            "formal_normal_dipole_eA": 2.842170943040401e-14,
+            "formal_dipole_density_e_A": 4.0598958161910195e-16,
+            "geometric_screen_passed": true,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              -0.010625528639298887,
+              -2.2136648797088747e-17,
+              0.0012550132246087358
+            ],
+            [
+              -2.2136648797088747e-17,
+              0.02842108074310712,
+              4.965032421445759e-18
+            ],
+            [
+              0.0012550132246087358,
+              4.965032421445759e-18,
+              -0.00014823339594766116
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.028421080743107122,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        },
+        {
+          "file": "LiF_Ag2S\\expanded500\\candidate_1.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_LiF_Pmmm_2"
+          ],
+          "structure_sha256": "55abaa12f474d0904e201166b8e15f50de96a04f499b81d6ce2d60ecf1bdc32a",
+          "geometry": {
+            "atoms": 272,
+            "area_A2": 128.34434588511223,
+            "minimum_periodic_distance_A": 2.0310449314925347,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 64,
+                  "S": 32
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 88,
+                  "F": 88
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 14.999999999999993,
+            "formal_normal_dipole_eA": -7.105427357601002e-15,
+            "formal_dipole_density_e_A": -5.536221567533207e-17,
+            "geometric_screen_passed": true,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              -0.03743081203460602,
+              -0.01487682594957558,
+              0.004421066067012207
+            ],
+            [
+              -0.01487682594957558,
+              -0.02937497496316982,
+              0.0017571467680082655
+            ],
+            [
+              0.004421066067012207,
+              0.0017571467680082655,
+              -0.0005221854431268769
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.049246127686353065,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        }
+      ],
+      "status": "geometry_only",
+      "search_exhausted": false,
+      "original_author_interface_recovered": false
+    },
+    {
+      "pair": "LiF_Ag2S",
+      "search_tier": {
+        "name": "strained750",
+        "area": 750,
+        "length": 0.08,
+        "angle": 0.03
+      },
+      "paper_orientations": {
+        "a": "LiF",
+        "a_hkl": [
+          1,
+          0,
+          1
+        ],
+        "b": "Ag2S",
+        "b_hkl": [
+          0,
+          0,
+          1
+        ]
+      },
+      "ZSL_lattice_matches": 8020,
+      "termination_choices": 3,
+      "candidates": [
+        {
+          "file": "LiF_Ag2S\\strained750\\candidate_0.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_LiF_Pmmm_2"
+          ],
+          "structure_sha256": "1b72fe26982244b64c2011cf21cedb12008c9b26be27b7c6357ecf3af1e111d4",
+          "geometry": {
+            "atoms": 144,
+            "area_A2": 70.00600684642484,
+            "minimum_periodic_distance_A": 2.031044931492543,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 48,
+                  "F": 48
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.0,
+            "formal_normal_dipole_eA": 2.842170943040401e-14,
+            "formal_dipole_density_e_A": 4.0598958161910195e-16,
+            "geometric_screen_passed": true,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              -0.010625528639298887,
+              -2.2136648797088747e-17,
+              0.0012550132246087358
+            ],
+            [
+              -2.2136648797088747e-17,
+              0.02842108074310712,
+              4.965032421445759e-18
+            ],
+            [
+              0.0012550132246087358,
+              4.965032421445759e-18,
+              -0.00014823339594766116
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.028421080743107122,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        },
+        {
+          "file": "LiF_Ag2S\\strained750\\candidate_1.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_LiF_Pmmm_2"
+          ],
+          "structure_sha256": "d90b5e144078c2a95d1a61c8ee6684fdd2da075803664e1e422f4bd3883310d2",
+          "geometry": {
+            "atoms": 200,
+            "area_A2": 93.34134246189979,
+            "minimum_periodic_distance_A": 2.031044931492542,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 48,
+                  "S": 24
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 64,
+                  "F": 64
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.000000000000007,
+            "formal_normal_dipole_eA": 8.881784197001252e-14,
+            "formal_dipole_density_e_A": 9.515380819197702e-16,
+            "geometric_screen_passed": true,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              -0.06423609542991299,
+              2.451189112617004e-16,
+              0.007587118909416867
+            ],
+            [
+              2.451189112617004e-16,
+              -0.03029237267279339,
+              -5.368870517494485e-17
+            ],
+            [
+              0.007587118909416867,
+              -5.368870517494485e-17,
+              -0.0008961374903061481
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.06513223292021916,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        }
+      ],
+      "status": "geometry_only",
+      "search_exhausted": false,
+      "original_author_interface_recovered": false
+    },
+    {
+      "pair": "Li2S_Ag2S",
+      "search_tier": {
+        "name": "strict250",
+        "area": 250,
+        "length": 0.03,
+        "angle": 0.01
+      },
+      "paper_orientations": {
+        "a": "Li2S",
+        "a_hkl": [
+          1,
+          0,
+          0
+        ],
+        "b": "Ag2S",
+        "b_hkl": [
+          0,
+          1,
+          0
+        ]
+      },
+      "ZSL_lattice_matches": 0,
+      "termination_choices": 1,
+      "candidates": [],
+      "status": "no_match_in_explicit_search_window",
+      "search_exhausted": false,
+      "original_author_interface_recovered": false
+    },
+    {
+      "pair": "Li2S_Ag2S",
+      "search_tier": {
+        "name": "expanded500",
+        "area": 500,
+        "length": 0.05,
+        "angle": 0.03
+      },
+      "paper_orientations": {
+        "a": "Li2S",
+        "a_hkl": [
+          1,
+          0,
+          0
+        ],
+        "b": "Ag2S",
+        "b_hkl": [
+          0,
+          1,
+          0
+        ]
+      },
+      "ZSL_lattice_matches": 416,
+      "termination_choices": 1,
+      "candidates": [
+        {
+          "file": "Li2S_Ag2S\\expanded500\\candidate_0.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_S_P4/mmm_1"
+          ],
+          "structure_sha256": "e91c964d060cd356d79ec6664a49b3aace0912adc236789ce8efd532951b57c8",
+          "geometry": {
+            "atoms": 204,
+            "area_A2": 146.17943984463727,
+            "minimum_periodic_distance_A": 2.4381580064229404,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 64,
+                  "S": 32
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 72,
+                  "S": 36
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.000000000000007,
+            "formal_normal_dipole_eA": -165.81247994785093,
+            "formal_dipole_density_e_A": -1.1343078077469724,
+            "geometric_screen_passed": false,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              0.037193308531770386,
+              1.0156190201629119e-18,
+              0.008980315123061314
+            ],
+            [
+              1.0156190201629119e-18,
+              0.0,
+              6.282892993346697e-19
+            ],
+            [
+              0.008980315123061314,
+              6.282892993346697e-19,
+              0.03505383397361406
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.045167375626722725,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        },
+        {
+          "file": "Li2S_Ag2S\\expanded500\\candidate_1.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_S_P4/mmm_1"
+          ],
+          "structure_sha256": "91d4704cc3b264d77d456d9dc5202f9fa8fd7c62f6dc0f472dd9c25ba055963e",
+          "geometry": {
+            "atoms": 204,
+            "area_A2": 146.17943984463727,
+            "minimum_periodic_distance_A": 2.4381580064229404,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 64,
+                  "S": 32
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 72,
+                  "S": 36
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 15.000000000000007,
+            "formal_normal_dipole_eA": -165.81247994785082,
+            "formal_dipole_density_e_A": -1.1343078077469717,
+            "geometric_screen_passed": false,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              0.03719330853177061,
+              1.015619020162911e-18,
+              0.008980315123061241
+            ],
+            [
+              1.015619020162911e-18,
+              0.0,
+              6.282892993346541e-19
+            ],
+            [
+              0.008980315123061241,
+              6.282892993346541e-19,
+              0.03505383397361406
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.045167375626722774,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        }
+      ],
+      "status": "geometry_only",
+      "search_exhausted": false,
+      "original_author_interface_recovered": false
+    },
+    {
+      "pair": "Li2S_Ag2S",
+      "search_tier": {
+        "name": "strained750",
+        "area": 750,
+        "length": 0.08,
+        "angle": 0.03
+      },
+      "paper_orientations": {
+        "a": "Li2S",
+        "a_hkl": [
+          1,
+          0,
+          0
+        ],
+        "b": "Ag2S",
+        "b_hkl": [
+          0,
+          1,
+          0
+        ]
+      },
+      "ZSL_lattice_matches": 5189,
+      "termination_choices": 1,
+      "candidates": [
+        {
+          "file": "Li2S_Ag2S\\strained750\\candidate_0.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_S_P4/mmm_1"
+          ],
+          "structure_sha256": "9b36e58caf63223ea2c300ba7f3f9d9b1fcafc52d000d6f962a2c0c9a7445d52",
+          "geometry": {
+            "atoms": 96,
+            "area_A2": 64.9686399309499,
+            "minimum_periodic_distance_A": 2.348245787752004,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 14.999999999999993,
+            "formal_normal_dipole_eA": -77.2067382443464,
+            "formal_dipole_density_e_A": -1.1883693167411755,
+            "geometric_screen_passed": false,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              0.028713508897557305,
+              3.185189180387995e-19,
+              -0.033033227823623265
+            ],
+            [
+              3.185189180387995e-19,
+              0.0,
+              -1.6072446539511534e-18
+            ],
+            [
+              -0.033033227823623265,
+              -1.6072446539511534e-18,
+              -0.06851763218963336
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.07867848412756281,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        },
+        {
+          "file": "Li2S_Ag2S\\strained750\\candidate_1.json",
+          "termination": [
+            "1_Ag_Cmmm_1",
+            "1_S_P4/mmm_1"
+          ],
+          "structure_sha256": "154451bf0175c29f58ace2917e39e06121aa6ac7cc1d5502b261da0821c2b23d",
+          "geometry": {
+            "atoms": 96,
+            "area_A2": 64.9686399309499,
+            "minimum_periodic_distance_A": 2.348245787752004,
+            "formal_charge_e": 0,
+            "component_partition": {
+              "film": {
+                "counts": {
+                  "Ag": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              },
+              "substrate": {
+                "counts": {
+                  "Li": 32,
+                  "S": 16
+                },
+                "formal_charge_e": 0
+              }
+            },
+            "vacuum_gap_A": 14.999999999999993,
+            "formal_normal_dipole_eA": -77.20673824434641,
+            "formal_dipole_density_e_A": -1.1883693167411757,
+            "geometric_screen_passed": false,
+            "electronic_polarization_verified": false,
+            "DFT_labels_created": 0,
+            "ground_state_interface_search_complete": false
+          },
+          "coherent_strain": [
+            [
+              0.028713508897557305,
+              3.185189180387972e-19,
+              -0.03303322782362354
+            ],
+            [
+              3.185189180387972e-19,
+              0.0,
+              -1.6072446539511532e-18
+            ],
+            [
+              -0.03303322782362354,
+              -1.6072446539511532e-18,
+              -0.06851763218963342
+            ]
+          ],
+          "maximum_absolute_principal_Green_strain": 0.07867848412756302,
+          "strain_energy_validated": false,
+          "DFT_job_submitted": false
+        }
+      ],
+      "status": "geometry_only",
+      "search_exhausted": false,
+      "original_author_interface_recovered": false
+    }
+  ],
+  "source_protocol_sha256": "db6b999c4f149ab57e860971c5a1f9a48a14856f5a26d2e7a524695d74c3fe3d",
+  "scope": "Paper Miller directions, independently relaxed parent cells; geometry only, not author atomic interface or validated properties"
+}

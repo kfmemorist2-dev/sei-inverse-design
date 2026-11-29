@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三维 SEI · 成氟后通道堵塞</title>
+<style>
+:root { color-scheme:light dark; --font-size-base:16px; --background:Canvas; --border:GrayText; --viz-series-1:#1974b5; --viz-series-2:#2f8b78; --blocked:#db7e27; }
+body { margin:24px auto; max-width:780px; padding:0 16px; font:1rem/1.5 system-ui,sans-serif; color:CanvasText; background:Canvas; }
+h2 { margin:0; font-weight:600; }
+.viz-controls,.viz-row { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; }
+.form-label { display:grid; gap:4px; }
+select { font:inherit; padding:4px; }
+.text-small { font-size:.875rem; }
+.phase-blocked { background:var(--blocked); }
+</style>
+<body><section id="sei-spatial-target">
+  <h2>三维 SEI · 成氟后通道堵塞</h2>
+  <div class="viz-controls">
+    <label class="form-label">内层结构
+      <select class="form-select" data-shape>
+        <option value="columns">柱状贯通</option>
+        <option value="in_plane_ribbons">条带贯通</option>
+      </select>
+    </label>
+    <label class="form-label">原通道出口被替换
+      <select data-blocked><option>0%</option><option>25%</option><option>50%</option><option>75%</option><option>100%</option></select>
+    </label>
+    <label class="form-label">外层离子导率
+      <select data-outer><option value="0.000002">2 × 10⁻⁶ S/cm</option><option value="0.000001">1 × 10⁻⁶ S/cm</option></select>
+    </label>
+    <label class="form-label">旋转 <span data-angle>35°</span>
+      <input class="form-range" type="range" min="0" max="180" value="35" data-rotation>
+    </label>
+  </div>
+  <svg data-view role="img" aria-label="80 纳米 LiF 基体及贯通的 β-Li₃N 体素，顶部为柔顺外层，锂面位于底部">
+    <g data-drawing></g>
+  </svg>
+  <div class="viz-row" aria-live="polite">
+    <span data-topology></span>
+    <span data-stiffness></span>
+    <span data-threshold></span>
+  </div>
+  <div class="viz-row text-small" aria-label="图例">
+    <span><i class="phase-beta"></i> β‑Li₃N 通道</span>
+    <span><i class="phase-lif"></i> LiF 基体，透明显示</span>
+    <span><i class="phase-blocked"></i> 被 LiF 替换的原出口</span>
+    <span><i class="phase-outer"></i> 20 nm 外层，设计约束</span>
+  </div>
+  <script type="application/json" data-model>[{"topology":"columns","outlet_beta_relocated_fraction":0.0,"beta_fraction":0.125,"mask_sha256":"7c1809d8e6c16798e51d324a359946641a0fef2b33b8e1aee5f18384529cd78b","beta_flat_indices":[0,15,22,29,36,43,50,57,64,79,86,93,100,107,114,121,128,143,150,157,164,171,178,185,192,207,214,221,228,235,242,249,256,271,278,285,292,299,306,313,320,335,342,349,356,363,370,377,384,399,406,413,420,427,434,441,448,463,470,477,484,491,498,505],"beta_spanning_fraction":1.0,"connected_outlet_area_fraction":0.125,"spanning_components":8,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":10.020283388849226,"inlet_peak_to_mean":8.350788925943323,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":6.96897247935081,"inlet_peak_to_mean":8.27964516515012,"scenario_ASR_pass":true},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":9.398506190727064,"inlet_peak_to_mean":8.399835864085716,"scenario_ASR_pass":true},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":6.6623058465182305,"inlet_peak_to_mean":8.31520761231488,"scenario_ASR_pass":true},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":9.22260060974055,"inlet_peak_to_mean":8.414877671764424,"scenario_ASR_pass":true},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":6.578214106412838,"inlet_peak_to_mean":8.32600614090347,"scenario_ASR_pass":true}]},{"topology":"columns","outlet_beta_relocated_fraction":0.25,"beta_fraction":0.125,"mask_sha256":"7c1809d8e6c16798e51d324a359946641a0fef2b33b8e1aee5f18384529cd78b","beta_flat_indices":[0,15,22,29,36,43,50,57,64,79,86,93,100,107,114,121,128,143,150,157,164,171,178,185,192,207,214,221,228,235,242,249,256,271,278,285,292,299,306,313,320,335,342,349,356,363,370,377,384,399,406,413,420,427,434,441,450,451,463,470,477,484,491,498],"beta_spanning_fraction":0.75,"connected_outlet_area_fraction":0.09375,"spanning_components":6,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":12.242130954850067,"inlet_peak_to_mean":11.486228747929943,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":8.400252220164006,"inlet_peak_to_mean":11.303979109237911,"scenario_ASR_pass":true},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":11.385156499501957,"inlet_peak_to_mean":11.660358618097348,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":7.976041527153906,"inlet_peak_to_mean":11.417180877643943,"scenario_ASR_pass":true},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":11.14316650983762,"inlet_peak_to_mean":11.71055103927479,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":7.859650929360427,"inlet_peak_to_mean":11.446798029590171,"scenario_ASR_pass":true}]},{"topology":"columns","outlet_beta_relocated_fraction":0.5,"beta_fraction":0.125,"mask_sha256":"7c1809d8e6c16798e51d324a359946641a0fef2b33b8e1aee5f18384529cd78b","beta_flat_indices":[0,15,22,29,36,43,50,57,64,79,86,93,100,107,114,121,128,143,150,157,164,171,178,185,192,207,214,221,228,235,242,249,256,271,278,285,292,299,306,313,320,335,342,349,356,363,370,377,384,399,406,413,420,427,434,441,450,451,452,453,463,477,491,498],"beta_spanning_fraction":0.5,"connected_outlet_area_fraction":0.0625,"spanning_components":4,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":16.02796909526307,"inlet_peak_to_mean":16.8017987807561,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":10.932349705677698,"inlet_peak_to_mean":16.609310524400115,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":14.635320368434822,"inlet_peak_to_mean":16.98184500646853,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":10.241729465719676,"inlet_peak_to_mean":16.72077552262578,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":14.245820983401238,"inlet_peak_to_mean":17.030316686749046,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":10.054111140294538,"inlet_peak_to_mean":16.74646697303199,"scenario_ASR_pass":false},{"grid":64,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":9.972698312808184,"inlet_peak_to_mean":16.753977034935332,"scenario_ASR_pass":true}]},{"topology":"columns","outlet_beta_relocated_fraction":0.75,"beta_fraction":0.125,"mask_sha256":"7c1809d8e6c16798e51d324a359946641a0fef2b33b8e1aee5f18384529cd78b","beta_flat_indices":[0,15,22,29,36,43,50,57,64,79,86,93,100,107,114,121,128,143,150,157,164,171,178,185,192,207,214,221,228,235,242,249,256,271,278,285,292,299,306,313,320,335,342,349,356,363,370,377,384,399,406,413,420,427,434,441,450,451,452,453,454,457,477,498],"beta_spanning_fraction":0.25,"connected_outlet_area_fraction":0.03125,"spanning_components":2,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":27.448448523113225,"inlet_peak_to_mean":31.767625337053573,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":18.55832220485204,"inlet_peak_to_mean":31.81312458484473,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":24.53664468980495,"inlet_peak_to_mean":31.77044533501413,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":17.100497235445502,"inlet_peak_to_mean":31.786728653570517,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":23.728537158748217,"inlet_peak_to_mean":31.75676270984708,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":16.70632513451093,"inlet_peak_to_mean":31.763556844472525,"scenario_ASR_pass":false}]},{"topology":"columns","outlet_beta_relocated_fraction":1.0,"beta_fraction":0.125,"mask_sha256":"7c1809d8e6c16798e51d324a359946641a0fef2b33b8e1aee5f18384529cd78b","beta_flat_indices":[0,15,22,29,36,43,50,57,64,79,86,93,100,107,114,121,128,143,150,157,164,171,178,185,192,207,214,221,228,235,242,249,256,271,278,285,292,299,306,313,320,335,342,349,356,363,370,377,384,399,406,413,420,427,434,441,450,451,452,453,454,457,458,459],"beta_spanning_fraction":0.0,"connected_outlet_area_fraction":0.0,"spanning_components":0,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":1744.6795317783506,"inlet_peak_to_mean":9.324858419248601,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":1743.5723508215406,"inlet_peak_to_mean":9.325673990128186,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":1646.8933032265184,"inlet_peak_to_mean":9.645734053949154,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":1645.7806830076452,"inlet_peak_to_mean":9.646753638252886,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":1615.9094656088143,"inlet_peak_to_mean":9.780028332165077,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":1614.794945462589,"inlet_peak_to_mean":9.781127645922611,"scenario_ASR_pass":false}]},{"topology":"in_plane_ribbons","outlet_beta_relocated_fraction":0.0,"beta_fraction":0.125,"mask_sha256":"ef059426e4427f434683695151719e7caa1dfd059042d3ab00f3b0fda7b10abf","beta_flat_indices":[0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152,160,168,176,184,192,200,208,216,224,232,240,248,256,264,272,280,288,296,304,312,320,328,336,344,352,360,368,376,384,392,400,408,416,424,432,440,448,456,464,472,480,488,496,504],"beta_spanning_fraction":1.0,"connected_outlet_area_fraction":0.125,"spanning_components":1,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":13.304545131622579,"inlet_peak_to_mean":7.993090713759295,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":8.61602749989445,"inlet_peak_to_mean":7.99506028967598,"scenario_ASR_pass":true},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":12.89330510874616,"inlet_peak_to_mean":7.992935655549279,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":8.420707735719239,"inlet_peak_to_mean":7.994805740161251,"scenario_ASR_pass":true},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":12.776384563413558,"inlet_peak_to_mean":7.992787289910499,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":8.368234733583591,"inlet_peak_to_mean":7.994627915931694,"scenario_ASR_pass":true}]},{"topology":"in_plane_ribbons","outlet_beta_relocated_fraction":0.25,"beta_fraction":0.125,"mask_sha256":"ef059426e4427f434683695151719e7caa1dfd059042d3ab00f3b0fda7b10abf","beta_flat_indices":[0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152,160,168,176,184,192,200,208,216,224,232,240,248,256,264,272,280,288,296,304,312,320,328,336,344,352,360,368,376,384,392,400,408,416,424,432,440,450,451,456,464,472,480,488,496],"beta_spanning_fraction":0.96875,"connected_outlet_area_fraction":0.09375,"spanning_components":1,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":15.348548618365381,"inlet_peak_to_mean":7.993976167155998,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":9.794285414320349,"inlet_peak_to_mean":7.996402158244662,"scenario_ASR_pass":true},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":14.681344595596462,"inlet_peak_to_mean":7.993722140588455,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":9.477315143076869,"inlet_peak_to_mean":7.995993649616761,"scenario_ASR_pass":true},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":14.489361027345545,"inlet_peak_to_mean":7.993554869241342,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":9.390938365869046,"inlet_peak_to_mean":7.995780925758498,"scenario_ASR_pass":true}]},{"topology":"in_plane_ribbons","outlet_beta_relocated_fraction":0.5,"beta_fraction":0.125,"mask_sha256":"ef059426e4427f434683695151719e7caa1dfd059042d3ab00f3b0fda7b10abf","beta_flat_indices":[0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152,160,168,176,184,192,200,208,216,224,232,240,248,256,264,272,280,288,296,304,312,320,328,336,344,352,360,368,376,384,392,400,408,416,424,432,440,450,451,452,453,456,472,488,496],"beta_spanning_fraction":0.9375,"connected_outlet_area_fraction":0.0625,"spanning_components":1,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":17.97412420176635,"inlet_peak_to_mean":7.999932243787466,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":11.393847727122214,"inlet_peak_to_mean":8.003881691071475,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":16.724430636286712,"inlet_peak_to_mean":7.998209702204297,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":10.784229959503405,"inlet_peak_to_mean":8.002105267556963,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":16.370316334176238,"inlet_peak_to_mean":7.997589793085853,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":10.618579510321405,"inlet_peak_to_mean":8.001481749083721,"scenario_ASR_pass":false},{"grid":64,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":10.546930158965518,"inlet_peak_to_mean":8.001151390671211,"scenario_ASR_pass":false}]},{"topology":"in_plane_ribbons","outlet_beta_relocated_fraction":0.75,"beta_fraction":0.125,"mask_sha256":"ef059426e4427f434683695151719e7caa1dfd059042d3ab00f3b0fda7b10abf","beta_flat_indices":[0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152,160,168,176,184,192,200,208,216,224,232,240,248,256,264,272,280,288,296,304,312,320,328,336,344,352,360,368,376,384,392,400,408,416,424,432,440,450,451,452,453,454,455,472,496],"beta_spanning_fraction":0.90625,"connected_outlet_area_fraction":0.03125,"spanning_components":1,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":28.476643486099814,"inlet_peak_to_mean":8.052274447818755,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":17.533098916995293,"inlet_peak_to_mean":8.057739422429142,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":25.811702856199453,"inlet_peak_to_mean":8.052229664814085,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":16.212551126789513,"inlet_peak_to_mean":8.057090864137695,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":25.069984006934412,"inlet_peak_to_mean":8.052124027965933,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":15.858456401088098,"inlet_peak_to_mean":8.056817005504925,"scenario_ASR_pass":false}]},{"topology":"in_plane_ribbons","outlet_beta_relocated_fraction":1.0,"beta_fraction":0.125,"mask_sha256":"ef059426e4427f434683695151719e7caa1dfd059042d3ab00f3b0fda7b10abf","beta_flat_indices":[0,8,16,24,32,40,48,56,64,72,80,88,96,104,112,120,128,136,144,152,160,168,176,184,192,200,208,216,224,232,240,248,256,264,272,280,288,296,304,312,320,328,336,344,352,360,368,376,384,392,400,408,416,424,432,440,450,451,452,453,454,455,458,459],"beta_spanning_fraction":0.0,"connected_outlet_area_fraction":0.0,"spanning_components":0,"ionic":[{"grid":16,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":2637.545224800813,"inlet_peak_to_mean":6.756171057865243,"scenario_ASR_pass":false},{"grid":16,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":2636.199471272988,"inlet_peak_to_mean":6.756413944504885,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":2582.400029279976,"inlet_peak_to_mean":6.781797282702947,"scenario_ASR_pass":false},{"grid":32,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":2581.0561346118134,"inlet_peak_to_mean":6.782039347607443,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":1e-06,"ASR_ohm_cm2":2566.7530311909936,"inlet_peak_to_mean":6.788815185774513,"scenario_ASR_pass":false},{"grid":48,"outer_sigma_S_cm":2e-06,"ASR_ohm_cm2":2565.410015064136,"inlet_peak_to_mean":6.789057251540246,"scenario_ASR_pass":false}]}]</script>
+</section>
+<style>
+#sei-spatial-target { display:grid; gap:calc(var(--font-size-base) * .8); }
+#sei-spatial-target [data-view] { display:block; width:100%; height:340px; overflow:hidden; }
+#sei-spatial-target i { display:inline-block; width:.8em; height:.8em; margin-inline-end:.3em; vertical-align:baseline; }
+#sei-spatial-target .phase-beta { background:var(--viz-series-1); }
+#sei-spatial-target .phase-lif { background:var(--border); }
+#sei-spatial-target .phase-outer { background:var(--viz-series-2); }
+@media(max-width:450px) { #sei-spatial-target [data-view] { height:280px; } }
+</style>
+<script>
+(() => {
+  const root = document.getElementById('sei-spatial-target');
+  const cases = JSON.parse(root.querySelector('[data-model]').textContent);
+  const shape = root.querySelector('[data-shape]');
+  const blocked = root.querySelector('[data-blocked]');
+  const outer = root.querySelector('[data-outer]');
+  const rotation = root.querySelector('[data-rotation]');
+  const view = root.querySelector('[data-view]');
+  const drawing = view.querySelector('[data-drawing]');
+  const faces = [
+    [[0,0,0],[0,0,1],[0,1,1],[0,1,0]],
+    [[1,0,0],[1,1,0],[1,1,1],[1,0,1]],
+    [[0,0,0],[1,0,0],[1,0,1],[0,0,1]],
+    [[0,1,0],[0,1,1],[1,1,1],[1,1,0]],
+    [[0,0,0],[0,1,0],[1,1,0],[1,0,0]],
+    [[0,0,1],[1,0,1],[1,1,1],[0,1,1]]
+  ];
+  const offsets = [[-1,0,0],[1,0,0],[0,-1,0],[0,1,0],[0,0,-1],[0,0,1]];
+  function draw() {
+    const family = cases.filter(c => c.topology === shape.value);
+    const item = family[blocked.selectedIndex];
+    const result = item.ionic.find(row => row.grid === 48 && row.outer_sigma_S_cm === Number(outer.value));
+    const a = Number(rotation.value) * Math.PI / 180;
+    const w = view.clientWidth, h = view.clientHeight;
+    if (!w || !h) return;
+    const s = Math.min(w/17.5,h/14.5);
+    const project = ([x,y,z]) => {
+      const u = (x-4)*Math.cos(a) - (y-4)*Math.sin(a);
+      const v = (x-4)*Math.sin(a) + (y-4)*Math.cos(a);
+      return [w/2 + s*u, h*.67 + s*(v*.43-z*.82), v*.82+z*.43];
+    };
+    const points = p => p.map(q => project(q).slice(0,2).join(',')).join(' ');
+    const poly = (p, fill, opacity, stroke='none') =>
+      '<polygon points="'+points(p)+'" fill="'+fill+'" fill-opacity="'+opacity+'" stroke="'+stroke+'" stroke-width="1"></polygon>';
+    const outline = (z, color, alpha) => poly([[0,0,z],[8,0,z],[8,8,z],[0,8,z]],color,alpha,color);
+    const line = (p,q,color) => '<polyline points="'+points([p,q])+'" fill="none" stroke="'+color+'" stroke-width="1"></polyline>';
+    const box = (z0,z1,color) => [[0,0],[8,0],[8,8],[0,8]].map(([x,y]) => line([x,y,z0],[x,y,z1],color)).join('');
+    const selected = new Set(item.beta_flat_indices);
+    const has = (x,y,z) => x>=0 && x<8 && y>=0 && y<8 && z>=0 && z<8 && selected.has(64*z+8*y+x);
+    const visible = [];
+    for (const idx of selected) {
+      const x=idx%8,y=Math.floor(idx/8)%8,z=Math.floor(idx/64);
+      faces.forEach((face,i) => {
+        const [dx,dy,dz]=offsets[i];
+        if (has(x+dx,y+dy,z+dz)) return;
+        const vertices=face.map(([ix,iy,iz]) => [x+ix,y+iy,z+iz]);
+        const depth=vertices.reduce((sum,vertex)=>sum+project(vertex)[2],0)/4;
+        visible.push([depth,poly(vertices,'var(--viz-series-1)', [0.78,0.78,0.64,0.64,0.91,0.91][i],'var(--background)')]);
+      });
+    }
+    const lost = family[0].beta_flat_indices.filter(idx => idx >= 448 && !selected.has(idx));
+    const blockedFaces = lost.map(idx => {
+      const x=idx%8,y=Math.floor(idx/8)%8;
+      return poly([[x,y,8],[x+1,y,8],[x+1,y+1,8],[x,y+1,8]],'var(--blocked)',.92);
+    }).join('');
+    visible.sort((a,b)=>a[0]-b[0]);
+    drawing.innerHTML=outline(0,'var(--border)',.26)+box(0,8,'var(--border)')+
+      visible.map(x=>x[1]).join('')+outline(8,'var(--border)',.025)+blockedFaces+
+      box(8,10,'var(--viz-series-2)')+outline(10,'var(--viz-series-2)',.12);
+    root.querySelector('[data-angle]').textContent=rotation.value+'°';
+    root.querySelector('[data-topology]').textContent='β 相体积分数 12.5%';
+    root.querySelector('[data-stiffness]').textContent='贯通出口面积 '+(item.connected_outlet_area_fraction*100).toFixed(2)+'%';
+    const finer = item.ionic.find(row => row.grid === 64 && row.outer_sigma_S_cm === Number(outer.value));
+    const crosses = finer && finer.scenario_ASR_pass !== result.scenario_ASR_pass;
+    const budget = result.scenario_ASR_pass ? '在 10 Ω·cm² 预算内' : '超出 10 Ω·cm² 预算';
+    const status = crosses ? '细网格 '+finer.ASR_ohm_cm2.toFixed(2)+' Ω·cm²，跨越预算线' : budget;
+    root.querySelector('[data-threshold]').textContent='模型面电阻 '+result.ASR_ohm_cm2.toFixed(2)+' Ω·cm² · '+status;
+  }
+  blocked.addEventListener('change',draw);
+  outer.addEventListener('change',draw);
+  shape.addEventListener('change',draw);
+  rotation.addEventListener('input',draw);
+  new ResizeObserver(draw).observe(view);
+  draw();
+})();
+</script>
+
+</body></html>

@@ -1,0 +1,1791 @@
+{
+  "shard": 2,
+  "gpu": {
+    "device": "cuda:2",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 443.0006399154663,
+  "count": 6,
+  "results": [
+    {
+      "candidate": "standard_pillars_8_beta_0.1250_occ25pct",
+      "topology": "standard_pillars_8",
+      "beta_vol_fraction": 0.125,
+      "grid_convergence_32_48_64": {
+        "grid_32": {
+          "grid_inner": 32,
+          "E_xyz_GPa": [
+            117.23332435592822,
+            117.23294427643766,
+            143.83684997512282
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.64133330019765,
+            38.650456793265995,
+            45.19159436383292
+          ],
+          "E_z_GPa": 143.83684997512282,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1861695919748703,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.146560269543242,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0372487254906646,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 10.32920958353243,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 11.1513073228639
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 7.443871747319711,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 11.02548140501712
+            }
+          }
+        },
+        "grid_48": {
+          "grid_inner": 48,
+          "E_xyz_GPa": [
+            117.21844929895916,
+            117.21926204602704,
+            143.8319423968126
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.636856311782324,
+            38.658652002765734,
+            45.20881755821376
+          ],
+          "E_z_GPa": 143.8319423968126,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1948535873150454,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.205745613598757,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.041606447614875,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 10.385329795279244,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 9.122466781789074
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 7.452368445456344,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 9.021914274205292
+            }
+          }
+        },
+        "grid_64": {
+          "grid_inner": 64,
+          "E_xyz_GPa": [
+            117.2056379601061,
+            117.20646725904615,
+            143.835410597686
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.63362435211133,
+            38.656308930656486,
+            45.20235377894776
+          ],
+          "E_z_GPa": 143.835410597686,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1893085651051485,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.166207619800501,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.040193490975064,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 10.162146108817081,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 10.507985161614574
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 7.373573412475484,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 10.38273125652817
+            }
+          }
+        }
+      },
+      "E_z_64_minus_48_GPa": 0.003468200873413707,
+      "ASR_2e6_64_minus_48_ohm_cm2": 0.07879503298085933,
+      "uncertainty_27corner_pass_rate": 0.5555555555555556,
+      "uncertainty_ASR_min_median_max_ohm_cm2": [
+        4.694901938744183,
+        9.340205087984609,
+        15.83908402790635
+      ],
+      "corners": [
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 10.6728893239067,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 11.716543070518652,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 15.83908402790635,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 9.340205087984609,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 10.385329795279244,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.51203925071424,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 9.094924441802066,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 10.140342447009143,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.267850415952498,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 7.744848988775996,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.78427011618433,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 12.901065748654698,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.411563612520073,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.452368445456344,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 11.572938139118405,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.166170565759815,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.207262141950948,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 11.328555999879567,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.2735686741137675,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.309267266129556,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 11.423351810705535,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.940278757731016,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.977137716405693,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.094647313055942,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.694901938744183,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.732004220876213,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.850162993030782,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "candidate": "fine_pillars_4x4_beta_0.1250_occ25pct",
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.125,
+      "grid_convergence_32_48_64": {
+        "grid_32": {
+          "grid_inner": 32,
+          "E_xyz_GPa": [
+            117.39205420327961,
+            117.38779655704745,
+            143.8120759642515
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.688598726974185,
+            38.6373636869304,
+            45.170342771953386
+          ],
+          "E_z_GPa": 143.8120759642515,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.2160848855045876,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.351703086700913,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0428107488114207,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 12.516093520907052,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 7.234211903591343
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 8.942996246971024,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 7.175683592428609
+            }
+          }
+        },
+        "grid_48": {
+          "grid_inner": 48,
+          "E_xyz_GPa": [
+            117.34516670028808,
+            117.34172824166085,
+            143.8329420519682
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.673988750661266,
+            38.62282938995702,
+            45.14077874990434
+          ],
+          "E_z_GPa": 143.8329420519682,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1950572424935666,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.205932600997676,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0430321041644572,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 9.203806114988845,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 8.16785508790438
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 6.7904728982024976,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 8.064370038495822
+            }
+          }
+        },
+        "grid_64": {
+          "grid_inner": 64,
+          "E_xyz_GPa": [
+            117.3296362976328,
+            117.32647287089573,
+            143.8397346512691
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.66970391983908,
+            38.62093071319899,
+            45.13534087539493
+          ],
+          "E_z_GPa": 143.8397346512691,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.18615990374536,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1457995927800715,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0390722722709813,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 8.930936061912528,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 10.873242271968698
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 6.706792893922492,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 10.713962087294826
+            }
+          }
+        }
+      },
+      "E_z_64_minus_48_GPa": 0.006792599300922575,
+      "ASR_2e6_64_minus_48_ohm_cm2": 0.08368000428000588,
+      "uncertainty_27corner_pass_rate": 0.7037037037037037,
+      "uncertainty_ASR_min_median_max_ohm_cm2": [
+        4.3651875454153615,
+        8.224108849163432,
+        14.360637985171117
+      ],
+      "corners": [
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 9.49999414554463,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 10.47961611020109,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.360637985171117,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 8.224108849163432,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 9.203806114988845,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 13.085876737909965,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 7.98908877970387,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.96881993907921,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 12.85114287788953,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 7.087474749034955,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.067320264642214,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 11.952881711062423,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.811065643163776,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.7904728982024976,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.676408863286042,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.5758343913773585,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.555192798782798,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.441304366180423,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.877095098192683,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.856628455457601,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.744614714408685,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.60056199280827,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.579140767191097,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.46708968383849,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.3651875454153615,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.343637541528438,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.231747135820896,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "candidate": "flared_funnel_8_beta_0.1250_occ25pct",
+      "topology": "flared_funnel_8",
+      "beta_vol_fraction": 0.125,
+      "grid_convergence_32_48_64": {
+        "grid_32": {
+          "grid_inner": 32,
+          "E_xyz_GPa": [
+            117.29605501685236,
+            117.29802002584384,
+            143.7986321775282
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.65586928029153,
+            38.67352826674616,
+            45.24992378881236
+          ],
+          "E_z_GPa": 143.7986321775282,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.2036511003928485,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.270549992712989,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.046863514234486,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 7.622005068991538,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 13.854997865415404
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 5.900269091792963,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 13.638115794533595
+            }
+          }
+        },
+        "grid_48": {
+          "grid_inner": 48,
+          "E_xyz_GPa": [
+            117.27623911289872,
+            117.27995944546446,
+            143.77971022817152
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.65305656081875,
+            38.676071610392675,
+            45.24995944652445
+          ],
+          "E_z_GPa": 143.77971022817152,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.2072426339286313,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.292769267702625,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0471934782669998,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 7.502851308476112,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 15.250372380809692
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 5.898764965828913,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 15.051999438241873
+            }
+          }
+        },
+        "grid_64": {
+          "grid_inner": 64,
+          "E_xyz_GPa": [
+            117.2693743856464,
+            117.27395224051664,
+            143.76421554587768
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.653481328496504,
+            38.67517194289896,
+            45.24507356334807
+          ],
+          "E_z_GPa": 143.76421554587768,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.2115700127718538,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.322998488227217,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0484868892765153,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 7.702433637668816,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 16.753138441096503
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 6.094356283189906,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 16.57207336037837
+            }
+          }
+        }
+      },
+      "E_z_64_minus_48_GPa": 0.015494682293848427,
+      "ASR_2e6_64_minus_48_ohm_cm2": 0.1955913173609929,
+      "uncertainty_27corner_pass_rate": 0.8148148148148148,
+      "uncertainty_ASR_min_median_max_ohm_cm2": [
+        3.9115557591085284,
+        7.225877853616549,
+        12.603910994106432
+      ],
+      "corners": [
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 8.095418957081193,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 9.004450019189543,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 12.603910994106432,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.590459974245121,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.502851308476112,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 11.109689102054658,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.312560932159795,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.225877853616549,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.834478001407376,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.490997763352944,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.39593592581242,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.985048464885212,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.9912965994706076,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.898764965828913,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.493149181271775,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.714374124868325,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.62266292390524,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.218397585711411,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.683154100663893,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.5852422378818325,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.16934165433082,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.187564029133947,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.091139045063148,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 8.678769197092386,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 3.9115557591085284,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 4.815702498160064,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 8.404286141581158,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "candidate": "bridged_3d_cage_8_beta_0.1250_occ25pct",
+      "topology": "bridged_3d_cage_8",
+      "beta_vol_fraction": 0.125,
+      "grid_convergence_32_48_64": {
+        "grid_32": {
+          "grid_inner": 32,
+          "E_xyz_GPa": [
+            117.35582854236497,
+            117.35685208638874,
+            143.74908940506515
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.6849194076677,
+            38.671534550244736,
+            45.225105110944924
+          ],
+          "E_z_GPa": 143.74908940506515,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1932004485846184,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.193240548004001,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0497064249780133,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 11.719719883711484,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 11.272319770272757
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 8.357415222855298,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 11.280341112578995
+            }
+          }
+        },
+        "grid_48": {
+          "grid_inner": 48,
+          "E_xyz_GPa": [
+            117.38556888149601,
+            117.38484235379147,
+            143.71430781938932
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.699735718845176,
+            38.640957217809756,
+            45.153133537455325
+          ],
+          "E_z_GPa": 143.71430781938932,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1986360598349524,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.228781725432889,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0623214001240795,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 13.691027291430482,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 15.324510437817004
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 9.907678466760466,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 15.321262935018463
+            }
+          }
+        },
+        "grid_64": {
+          "grid_inner": 64,
+          "E_xyz_GPa": [
+            117.33991253130554,
+            117.33965645065125,
+            143.75874502840642
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.67978208101222,
+            38.636331290051395,
+            45.15415355927221
+          ],
+          "E_z_GPa": 143.75874502840642,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1934403563789238,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.192814304892659,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0640805537561526,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 11.739583465959516,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 12.275558368689474
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 8.503866680476385,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 12.28285141243991
+            }
+          }
+        }
+      },
+      "E_z_64_minus_48_GPa": 0.04443720901710435,
+      "ASR_2e6_64_minus_48_ohm_cm2": 1.4038117862840807,
+      "uncertainty_27corner_pass_rate": 0.37037037037037035,
+      "uncertainty_ASR_min_median_max_ohm_cm2": [
+        5.911041043670918,
+        11.951993798570165,
+        22.499389844784577
+      ],
+      "corners": [
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 13.88185388189236,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 15.621238464440145,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 22.499389844784577,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 11.951993798570165,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 13.691027291430482,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 20.570896405467064,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 11.596133281117742,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 13.335095066937653,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 20.21555928452303,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 10.100485042411854,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 11.839314477970289,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 18.727005380113,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 8.16930309901571,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 9.907678466760466,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 16.79671531689415,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 7.813135427676188,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 9.551435100473146,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 16.44102493843734,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 8.198501931149481,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 9.935740976262885,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 16.82883191271768,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.2672751782029685,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.003781889936494,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.897749948398658,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.911041043670918,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.647439064982542,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.541898233734145,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "candidate": "bicontinuous_gyroid_beta_0.1250_occ25pct",
+      "topology": "bicontinuous_gyroid",
+      "beta_vol_fraction": 0.125,
+      "grid_convergence_32_48_64": {
+        "grid_32": {
+          "grid_inner": 32,
+          "E_xyz_GPa": [
+            117.40409915011553,
+            117.40024649105958,
+            143.48112061754233
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.68400740358627,
+            38.698030111614806,
+            45.33382684825371
+          ],
+          "E_z_GPa": 143.48112061754233,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.150054912048596,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.925251459244117,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0793580456773255,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 15.422584325038493,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 19.153181490380355
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 11.07911808724017,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 19.154171318332434
+            }
+          }
+        },
+        "grid_48": {
+          "grid_inner": 48,
+          "E_xyz_GPa": [
+            117.38441050108908,
+            117.38063238054177,
+            143.46819376183097
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.67990573298515,
+            38.69609009126908,
+            45.326455220324995
+          ],
+          "E_z_GPa": 143.46819376183097,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1433555264149604,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.8772604587161252,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0793615611726537,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 15.599746243499078,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 19.340372082292337
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 11.196024242017144,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 19.341379452745013
+            }
+          }
+        },
+        "grid_64": {
+          "grid_inner": 64,
+          "E_xyz_GPa": [
+            117.37428773864202,
+            117.37060775483478,
+            143.46220674699165
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.67806047077845,
+            38.69507203875016,
+            45.323501433826344
+          ],
+          "E_z_GPa": 143.46220674699165,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1395552153413844,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.84756759486,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0794405753991074,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 15.581523710104717,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 19.879446516765956
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 11.220882934258409,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 19.880463414424895
+            }
+          }
+        }
+      },
+      "E_z_64_minus_48_GPa": 0.005987014839320182,
+      "ASR_2e6_64_minus_48_ohm_cm2": 0.024858692241265246,
+      "uncertainty_27corner_pass_rate": 0.2222222222222222,
+      "uncertainty_ASR_min_median_max_ohm_cm2": [
+        6.486008453079558,
+        14.658795822224974,
+        26.693944865207424
+      ],
+      "corners": [
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 18.39800944452475,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 20.092610408861773,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 26.693944865207424,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 13.91438461506407,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 15.599746243499078,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 22.207292123062462,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 13.082745061775936,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 14.768435418238715,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 21.37946684429941,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 14.002102389559836,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 15.679456537310953,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 22.230175929797625,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 9.527340226574958,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 11.196024242017144,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 17.751003395134653,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 8.696661719564588,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 10.366027656102077,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 16.924438553423705,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 11.775871540109748,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 13.437885739716252,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 19.956893219610905,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 7.314848834584605,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.966302879047078,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 15.484229034540709,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.486008453079558,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.138140220958462,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.658795822224974,
+          "passes": false
+        }
+      ]
+    },
+    {
+      "candidate": "fine_pillars_4x4_beta_0.1562_occ25pct",
+      "topology": "fine_pillars_4x4",
+      "beta_vol_fraction": 0.15625,
+      "grid_convergence_32_48_64": {
+        "grid_32": {
+          "grid_inner": 32,
+          "E_xyz_GPa": [
+            116.79282610969655,
+            116.78774914652688,
+            144.79572316895303
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.802396684824025,
+            38.73411563389015,
+            44.744240020978005
+          ],
+          "E_z_GPa": 144.79572316895303,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.2183961306353612,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.359597506594418,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0409040346274476,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 12.38627219808383,
+              "passes_10ohm_cm2": false,
+              "Li_inlet_peak_to_mean": 7.240270549188499
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 8.813086428825425,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 7.183851531592512
+            }
+          }
+        },
+        "grid_48": {
+          "grid_inner": 48,
+          "E_xyz_GPa": [
+            116.74902039357164,
+            116.74558033046856,
+            144.81278458737248
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.787984243512724,
+            38.730156467879134,
+            44.73700528323087
+          ],
+          "E_z_GPa": 144.81278458737248,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.197411390204924,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.217379249911722,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.044314247026,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 9.12286388187001,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 8.176620254463527
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 6.709457317928105,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 8.075348566688135
+            }
+          }
+        },
+        "grid_64": {
+          "grid_inner": 64,
+          "E_xyz_GPa": [
+            116.72353839311359,
+            116.7197074255431,
+            144.8114684159542
+          ],
+          "G_yz_xz_xy_GPa": [
+            38.78386575646959,
+            38.7210980568068,
+            44.71116206413387
+          ],
+          "E_z_GPa": 144.8114684159542,
+          "passes_100GPa_gate": true,
+          "beta_tension_p95_GPa_at_1GPa": 1.1898413031460706,
+          "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.167376879418597,
+          "beta_shear_xz_p95_GPa_at_1GPa": 1.0432536501032985,
+          "ionic": {
+            "1.0e-06": {
+              "ASR_ohm_cm2": 8.59117763954912,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 7.957912273449429
+            },
+            "2.0e-06": {
+              "ASR_ohm_cm2": 6.366614319479194,
+              "passes_10ohm_cm2": true,
+              "Li_inlet_peak_to_mean": 7.848937506904503
+            }
+          }
+        }
+      },
+      "E_z_64_minus_48_GPa": 0.0013161714182672313,
+      "ASR_2e6_64_minus_48_ohm_cm2": 0.3428429984489103,
+      "uncertainty_27corner_pass_rate": 0.7037037037037037,
+      "uncertainty_ASR_min_median_max_ohm_cm2": [
+        4.3313797039843625,
+        8.143259386546383,
+        14.023559733400498
+      ],
+      "corners": [
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 9.164025427370555,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 10.143329453176353,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 14.023559733400498,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 8.143259386546383,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 9.12286388187001,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 13.004544367721937,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 7.9553210627580695,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 8.934992327064613,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 1e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 12.816970882342456,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 6.7515821131939475,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 7.730906473752774,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 11.615453752294947,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.730176482227012,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.709457317928105,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.59500640141715,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.542055737648304,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.521347353392362,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 2e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.407138491991795,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 5.5413063634932245,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 6.520127468832062,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 5e-05,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 10.406951477500787,
+          "passes": false
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.519624329367679,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.498045674631724,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0002085,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.385624095238,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.05,
+          "ASR_ohm_cm2": 4.3313797039843625,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.1,
+          "ASR_ohm_cm2": 5.309757141330824,
+          "passes": true
+        },
+        {
+          "outer_sigma_S_cm": 4e-06,
+          "beta_sigma_S_cm": 0.0005,
+          "local_contact_ASR_ohm_cm2": 0.3,
+          "ASR_ohm_cm2": 9.19756881568929,
+          "passes": true
+        }
+      ]
+    }
+  ]
+}

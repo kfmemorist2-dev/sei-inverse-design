@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "F Li",
+    "format": "json"
+  },
+  "sha256": "fef9aea3a9a90b5546205669230c2e5367407765cc9f68bbbdf8e5be57598ba4",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/LiF_query.json",
+  "retrieval_time_unknown": true
+}

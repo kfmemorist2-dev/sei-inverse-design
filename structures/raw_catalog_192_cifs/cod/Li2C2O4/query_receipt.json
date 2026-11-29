@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "C2 Li2 O4",
+    "format": "json"
+  },
+  "sha256": "ce8124bc1b0fbc0cb5cd47338ca0c7d5f5446d79936e443a201d96b192a7bd65",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=C2+Li2+O4&format=json",
+  "retrieved_utc": "2026-11-06T12:53:12.528952+00:00"
+}

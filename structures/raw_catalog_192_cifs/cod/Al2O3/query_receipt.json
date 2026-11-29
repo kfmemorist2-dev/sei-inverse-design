@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Al2 O3",
+    "format": "json"
+  },
+  "sha256": "e0026a1748e5af1f70fc23d23922b443c125e79ab8f3614b695c09580933bb5c",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=Al2+O3&format=json",
+  "retrieved_utc": "2026-11-06T12:54:11.098714+00:00"
+}

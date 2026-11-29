@@ -1,0 +1,1456 @@
+{
+  "wave": 4,
+  "shard": 2,
+  "gpu": {
+    "device": "cuda:2",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 273.2518479824066,
+  "count": 72,
+  "results": [
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 5.1,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 373.1711860454356,
+      "first_cycle_capacity_loss_uAh_cm2": 10.001540504373539,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.383121142123289,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.811504091564238
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.321434692816197,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.76938242942359
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 10.21,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 385.9316027121023,
+      "first_cycle_capacity_loss_uAh_cm2": 10.343538570989569,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.9956867766735,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.049149438592421
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.628508712872563,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.930737555045956
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 15.31,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 398.6920193787689,
+      "first_cycle_capacity_loss_uAh_cm2": 10.6855366376056,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.541016119864346,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.189124763135109
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.901797679688935,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.027256969999783
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 19.69,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 409.629519378769,
+      "first_cycle_capacity_loss_uAh_cm2": 10.978677837562197,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.991353558992005,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.24764275111012
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.12728056538822,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.067928582490193
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 29.9,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 435.1503527121023,
+      "first_cycle_capacity_loss_uAh_cm2": 11.662673970794255,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.021363213078573,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.291493277097047
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.642542791848819,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.098538452425267
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 40.1,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 460.6711860454356,
+      "first_cycle_capacity_loss_uAh_cm2": 12.346670104026316,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.043678358454734,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.298721947558867
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.1537446266777875,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.103596344659051
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 5.21,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 527.893361017289,
+      "first_cycle_capacity_loss_uAh_cm2": 14.148323958649533,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.05167090705558,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.763195276945057
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.698544147787034,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.743166956295548
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 10.42,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 540.9141943506223,
+      "first_cycle_capacity_loss_uAh_cm2": 14.497301577645482,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.77623720341874,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.974453997873635
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.061912026592407,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.892953913032398
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 14.58,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 551.330861017289,
+      "first_cycle_capacity_loss_uAh_cm2": 14.77648367284224,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.25230281736566,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.120212105545262
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.300575693335141,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.997981721442114
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 19.79,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 564.3516943506222,
+      "first_cycle_capacity_loss_uAh_cm2": 15.125461291838189,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.812545778672323,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.245897149037598
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.58137696568663,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.089383211040898
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 30.21,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 590.393361017289,
+      "first_cycle_capacity_loss_uAh_cm2": 15.823416529830089,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.885541858342297,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.360906983346286
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.118632715891307,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.173722778018714
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 39.58,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 613.8308610172888,
+      "first_cycle_capacity_loss_uAh_cm2": 16.451576244022792,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.831184160854722,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.392740715982788
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.591688264380664,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.197194197504013
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 5.42,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 682.8759526558091,
+      "first_cycle_capacity_loss_uAh_cm2": 18.30208696530545,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.671508937684481,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.739879278041268
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.050309632897091,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.729852934938782
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 9.48,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 693.032202655809,
+      "first_cycle_capacity_loss_uAh_cm2": 18.574289508122288,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.36986000568568,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.868074052557759
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.400959677849398,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.823117582403052
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 14.9,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 706.5738693224757,
+      "first_cycle_capacity_loss_uAh_cm2": 18.937226231878075,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.047124213605517,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.0520782890936
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.740473501288018,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.959676875051288
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 20.31,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 720.1155359891424,
+      "first_cycle_capacity_loss_uAh_cm2": 19.30016295563386,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.654625641432348,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.199899121176989
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.0450155837822965,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.070610740228386
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 29.79,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 743.813452655809,
+      "first_cycle_capacity_loss_uAh_cm2": 19.935302222206488,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.658111039525611,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.357152835639516
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.547820353658859,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.189715116855943
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 40.62,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 770.8967859891424,
+      "first_cycle_capacity_loss_uAh_cm2": 20.661175669718062,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 11.765682149690132,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.43420921153217
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 8.102222879360216,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.248510098356864
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 5.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 836.296044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 22.413972657681843,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.050830327688468,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.722445417560262
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.28026837997784,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.720438587171833
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 10.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 848.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 22.748991171917954,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.116656389432766,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.833857546716583
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.816349195377539,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.80162103370443
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 15.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 861.296044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 23.084009686154065,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.795097468893342,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.98435236218138
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.156507259234282,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.91590327509362
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 20.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 873.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 23.419028200390176,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.385329795279262,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.122466781788415
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.452368445456344,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.021914274207539
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 30.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 898.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 24.089065228862403,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 11.477860919230505,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.321564610156788
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.999954651221704,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.176177376002247
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 40.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 923.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 24.759102257334625,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 12.519424409713702,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.429552341107941
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 8.521624674086596,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.260562066608175
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 4.17,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1040.161722034578,
+      "first_cycle_capacity_loss_uAh_cm2": 27.877874774503926,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.209274939336009,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.714989074849884
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.410554166439843,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.715828876836222
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 10.42,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1055.786722034578,
+      "first_cycle_capacity_loss_uAh_cm2": 28.296647917299065,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.028421484938853,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 8.796294358316269
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.327536834025708,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.77614245406747
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 14.58,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1066.2033887012444,
+      "first_cycle_capacity_loss_uAh_cm2": 28.57583001249582,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.679788046481256,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 8.898694373863664
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.6543319271986485,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.855515982752593
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 20.83,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1081.8283887012446,
+      "first_cycle_capacity_loss_uAh_cm2": 28.994603155290964,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 11.475798228966465,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.056071429551105
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 8.053332267153133,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.97905315356488
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 29.17,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1102.661722034578,
+      "first_cycle_capacity_loss_uAh_cm2": 29.55296734568448,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 12.426579256781084,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.233087935303566
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 8.529883730852127,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.119331591171395
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 39.58,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1128.7033887012444,
+      "first_cycle_capacity_loss_uAh_cm2": 30.250922583676378,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 13.545438365350396,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.384701786200246
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 9.090536946807045,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.240452823663357
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 5.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1248.1940664414938,
+      "first_cycle_capacity_loss_uAh_cm2": 33.45344972940472,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.036266903962467,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.71684093971315
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.878294195073752,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.71768945853809
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 10.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1260.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 33.78846824364083,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 10.710868139327083,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 8.758453082975022
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 7.7229410608962175,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.748562104142591
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 15.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1273.1940664414938,
+      "first_cycle_capacity_loss_uAh_cm2": 34.12348675787694,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 11.632649104400944,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 8.854620437227743
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 8.185894975216158,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.824118714318685
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 20.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1285.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 34.45850527211305,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 12.333419603622561,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 8.965186385631952
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 8.53723891017131,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 8.912276282855817
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 30.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1310.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 35.12854230058527,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 13.534413981800578,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.171151064280846
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 9.139152340608169,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.07819971129021
+        }
+      }
+    },
+    {
+      "topology": "standard_pillars_8",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 40.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1335.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 35.798579329057496,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 14.638079222637705,
+          "passes_10ohm_cm2": false,
+          "Li_pk_mean": 9.328745557988192
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 9.692249044499084,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 9.206242684174452
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 5.1,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 373.1711860454356,
+      "first_cycle_capacity_loss_uAh_cm2": 10.001540504373539,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 4.186662718038546,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.929688251580622
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 3.6986708582613015,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.865032973539737
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 10.21,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 385.9316027121023,
+      "first_cycle_capacity_loss_uAh_cm2": 10.343538570989569,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 4.754911608587527,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.212739915404235
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 3.9833753062647252,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.050786843476217
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 15.31,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 398.6920193787689,
+      "first_cycle_capacity_loss_uAh_cm2": 10.6855366376056,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.289178235672894,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.370496919268621
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.251132632552919,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.157500771600106
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 19.69,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 409.629519378769,
+      "first_cycle_capacity_loss_uAh_cm2": 10.978677837562197,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.735334419306098,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.4328250136007545
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.474531750186322,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.200355642225365
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 29.9,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 435.1503527121023,
+      "first_cycle_capacity_loss_uAh_cm2": 11.662673970794255,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.762203718235988,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.477766662899394
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.988230859571537,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.231559483981194
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 35.0,
+      "outer_thickness_nm": 40.1,
+      "flexural_rigidity_aJ": 547999.6666666666,
+      "first_cycle_Li_consumption_nmol_cm2": 460.6711860454356,
+      "first_cycle_capacity_loss_uAh_cm2": 12.346670104026316,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.783989252515818,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.4849584945963565
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.499169347806251,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.236584620693017
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 5.21,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 527.893361017289,
+      "first_cycle_capacity_loss_uAh_cm2": 14.148323958649533,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 4.4438744534149635,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.873220326229975
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 3.872822753006874,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.830943973269589
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 10.42,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 540.9141943506223,
+      "first_cycle_capacity_loss_uAh_cm2": 14.497301577645482,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.050666374026729,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.116692120021305
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.1765892826019675,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.994857568342121
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 14.58,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 551.330861017289,
+      "first_cycle_capacity_loss_uAh_cm2": 14.77648367284224,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.505191801054048,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.289208237600359
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.404392899680053,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.11449319420331
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 19.79,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 564.3516943506222,
+      "first_cycle_capacity_loss_uAh_cm2": 15.125461291838189,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.0526689911977725,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.4306611482316365
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.678791233433964,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.214425934351434
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 30.21,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 590.393361017289,
+      "first_cycle_capacity_loss_uAh_cm2": 15.823416529830089,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.1152158094248295,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.552270201400494
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.210818872149913,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.301829615108959
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 50.0,
+      "outer_thickness_nm": 39.58,
+      "flexural_rigidity_aJ": 1597666.6666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 613.8308610172888,
+      "first_cycle_capacity_loss_uAh_cm2": 16.451576244022792,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.057971431175295,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.584295189230394
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.682431206482837,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.325129813909726
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 5.42,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 682.8759526558091,
+      "first_cycle_capacity_loss_uAh_cm2": 18.30208696530545,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 4.701384403192235,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.851652960343254
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.046826284713902,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.817276148073557
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 9.48,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 693.032202655809,
+      "first_cycle_capacity_loss_uAh_cm2": 18.574289508122288,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.200739774419954,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.986836628850476
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.2967517097384205,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.909319080501975
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 14.9,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 706.5738693224757,
+      "first_cycle_capacity_loss_uAh_cm2": 18.937226231878075,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.81387342795252,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.205764643630235
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.6037930324250045,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.063246908174333
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 20.31,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 720.1155359891424,
+      "first_cycle_capacity_loss_uAh_cm2": 19.30016295563386,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.398397619775997,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.3781968566799865
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.896751075638837,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.1872361322444345
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 29.79,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 743.813452655809,
+      "first_cycle_capacity_loss_uAh_cm2": 19.935302222206488,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.383584154908876,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.550657517769173
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.3903683801890825,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.313604159154319
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 65.0,
+      "outer_thickness_nm": 40.62,
+      "flexural_rigidity_aJ": 3510073.6666666665,
+      "first_cycle_Li_consumption_nmol_cm2": 770.8967859891424,
+      "first_cycle_capacity_loss_uAh_cm2": 20.661175669718062,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.482773028180672,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.630089645097496
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.940567481127059,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.372725972954134
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 5.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 836.296044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 22.413972657681843,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 4.854505782379542,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.837197741576255
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.168139634915915,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.8074646625511885
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 10.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 848.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 22.748991171917954,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.509538858316642,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.947287961637455
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.496316453033803,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.883411641256115
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 15.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 861.296044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 23.084009686154065,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.089395847619148,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.122604963751248
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.786516800216386,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.008177882593448
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 20.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 873.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 23.419028200390176,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.6433280141600894,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.287157483698656
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.0640068625987595,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.127766934181327
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 30.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 898.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 24.089065228862403,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.704536614900846,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.513394921076883
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.595811506872803,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.295433549102712
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 80.0,
+      "outer_thickness_nm": 40.0,
+      "flexural_rigidity_aJ": 6544042.666666667,
+      "first_cycle_Li_consumption_nmol_cm2": 923.796044294329,
+      "first_cycle_capacity_loss_uAh_cm2": 24.759102257334625,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.732067969287343,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.628095673169791
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.110431199560523,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.381968705344735
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 4.17,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1040.161722034578,
+      "first_cycle_capacity_loss_uAh_cm2": 27.877874774503926,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 4.949516714673964,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.841335226060145
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.274262376259278,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.810536537209375
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 10.42,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1055.786722034578,
+      "first_cycle_capacity_loss_uAh_cm2": 28.296647917299065,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.880442371512709,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.907831120053875
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.741826919780433,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.856581104058322
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 14.58,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1066.2033887012444,
+      "first_cycle_capacity_loss_uAh_cm2": 28.57583001249582,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.380622199583298,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.020236128028302
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.992031659111198,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.937262205527522
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 20.83,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1081.8283887012446,
+      "first_cycle_capacity_loss_uAh_cm2": 28.994603155290964,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.0924701969204715,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.206914426760831
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.348360716369791,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.074319795458278
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 29.17,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1102.661722034578,
+      "first_cycle_capacity_loss_uAh_cm2": 29.55296734568448,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.999754696512757,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.414584930418621
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.802912610264801,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.2298587557317955
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 100.0,
+      "outer_thickness_nm": 39.58,
+      "flexural_rigidity_aJ": 12781333.333333334,
+      "first_cycle_Li_consumption_nmol_cm2": 1128.7033887012444,
+      "first_cycle_capacity_loss_uAh_cm2": 30.250922583676378,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.092732970288083,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.582774634962283
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.350526690885624,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.358008681007045
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 5.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1248.1940664414938,
+      "first_cycle_capacity_loss_uAh_cm2": 33.45344972940472,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 5.338144589789895,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.845733654852677
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.528291745771471,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.813156764680571
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 10.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1260.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 33.78846824364083,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.133278275771013,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.87287137842068
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 4.928050950274622,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.832038674692675
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 15.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1273.1940664414938,
+      "first_cycle_capacity_loss_uAh_cm2": 34.12348675787694,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 6.758660707908722,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.9704605114206055
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.2409489357387695,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.902483659401429
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 20.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1285.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 34.45850527211305,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 7.343473468804439,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.097803737324009
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 5.533503085541311,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 5.996481835753924
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 30.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1310.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 35.12854230058527,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 8.458007816411023,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.342599627285176
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.091584530224218,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.181004674741023
+        }
+      }
+    },
+    {
+      "topology": "hourglass_dual_flared_4x4",
+      "inner_thickness_nm": 120.0,
+      "outer_thickness_nm": 40.0,
+      "flexural_rigidity_aJ": 22086144.0,
+      "first_cycle_Li_consumption_nmol_cm2": 1335.6940664414935,
+      "first_cycle_capacity_loss_uAh_cm2": 35.798579329057496,
+      "ionic_occ25pct": {
+        "1.0e-06": {
+          "ASR_ohm_cm2": 9.525818151576258,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.522591970003642
+        },
+        "2.0e-06": {
+          "ASR_ohm_cm2": 6.626569479031624,
+          "passes_10ohm_cm2": true,
+          "Li_pk_mean": 6.3192246888129935
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "Ag2 S",
+    "format": "json"
+  },
+  "sha256": "e1000a717923cb2fa557534b9d93921c065158444d0f0836f20401559bc8ccad",
+  "kind": "preserved_legacy_query",
+  "path": "inputs/cod/Ag2S_query.json",
+  "retrieval_time_unknown": true
+}

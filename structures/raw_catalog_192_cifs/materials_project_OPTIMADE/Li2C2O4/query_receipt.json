@@ -1,0 +1,40 @@
+{
+  "url": "https://optimade.materialsproject.org/v1/structures",
+  "params": {
+    "filter": "chemical_formula_reduced=\"CLiO2\"",
+    "page_limit": 20
+  },
+  "retrieved_utc": "2026-11-06T23:42:19.495769+00:00",
+  "authentication_sent": false,
+  "http_status": 200,
+  "bytes": 9462,
+  "sha256": "a12688bd0417bd6a6e1382d695d390de566f52891735caab74e2b245b37c1485",
+  "meta": {
+    "query": {
+      "representation": "/structures?filter=chemical_formula_reduced%3D%22CLiO2%22&page_limit=20"
+    },
+    "api_version": "1.2.0",
+    "more_data_available": false,
+    "schema": "https://schemas.optimade.org/openapi/v1.2.0/optimade.json",
+    "time_stamp": "2026-11-06T23:42:22.935657",
+    "data_returned": 2,
+    "provider": {
+      "name": "Materials Project - OPTIMADE",
+      "description": "The Materials Project OPTIMADE endpoint",
+      "prefix": "mp",
+      "homepage": "https://materialsproject.org/"
+    },
+    "data_available": 154387,
+    "implementation": {
+      "name": "OPTIMADE Python Tools",
+      "version": "1.5.0",
+      "source_url": "https://github.com/Materials-Consortia/optimade-python-tools",
+      "maintainer": {
+        "email": "dev@optimade.org"
+      },
+      "issue_tracker": "https://github.com/Materials-Consortia/optimade-python-tools/issues"
+    }
+  },
+  "returned_resources": 2,
+  "next_link": null
+}

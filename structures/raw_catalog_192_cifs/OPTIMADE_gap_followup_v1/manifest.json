@@ -1,0 +1,55 @@
+{
+  "created_utc": "2026-11-07T04:46:56.052025+00:00",
+  "formula": "Li2SO3",
+  "receipts": [
+    {
+      "provider": "AFLOW",
+      "url": "https://aflow.org/API/optimade/v1/structures?filter=chemical_formula_reduced%3D%22Li2O3S%22&page_limit=20",
+      "status_code": 501,
+      "bytes": 838,
+      "sha256": "f1b7f16ef85a0deeeeed06fa7f4cf3a21d08274df392bd88d7055e0064b28f3c",
+      "retrieved_utc": "2026-11-07T04:46:56.049032+00:00",
+      "valid_structure_response": false,
+      "returned_records": null,
+      "more_data_available": null,
+      "not_a_proof_of_global_absence": true
+    },
+    {
+      "provider": "MC3D_PBE",
+      "url": "https://optimade.materialscloud.org/main/mc3d-pbe-v1/v1/structures?filter=chemical_formula_reduced%3D%22Li2O3S%22&page_limit=20",
+      "status_code": 200,
+      "bytes": 928,
+      "sha256": "4affe4a246d2c5d1346bd13d9c60a3cdb59b014243079b1259e3a10dc56afc94",
+      "retrieved_utc": "2026-11-07T04:46:55.794180+00:00",
+      "valid_structure_response": true,
+      "returned_records": 0,
+      "more_data_available": false,
+      "not_a_proof_of_global_absence": true
+    },
+    {
+      "provider": "MC3D_PBEsol_v2",
+      "url": "https://optimade.materialscloud.org/main/mc3d-pbesol-v2/v1/structures?filter=chemical_formula_reduced%3D%22Li2O3S%22&page_limit=20",
+      "status_code": 200,
+      "bytes": 931,
+      "sha256": "40a2b9667bfb6021d31865636e324c5a1fbde7174a419a37233e7277e396af63",
+      "retrieved_utc": "2026-11-07T04:46:55.669955+00:00",
+      "valid_structure_response": true,
+      "returned_records": 0,
+      "more_data_available": false,
+      "not_a_proof_of_global_absence": true
+    },
+    {
+      "provider": "OQMD",
+      "url": "https://oqmd.org/optimade/v1/structures?filter=chemical_formula_reduced%3D%22Li2O3S%22&page_limit=20",
+      "status_code": 502,
+      "bytes": 332,
+      "sha256": "8128514a9917b6dcdf20f7ee24d6b00a27b2a6aa0f971acb988f358f25ac4005",
+      "retrieved_utc": "2026-11-07T04:46:55.583723+00:00",
+      "valid_structure_response": false,
+      "returned_records": null,
+      "more_data_available": null,
+      "not_a_proof_of_global_absence": true
+    }
+  ],
+  "new_project_DFT_labels": 0
+}

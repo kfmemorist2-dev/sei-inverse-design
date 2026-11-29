@@ -1,0 +1,3 @@
+{
+  "error": "HTTPSConnectionPool(host='cod.psdi.ac.uk', port=443): Max retries exceeded with url: /result?el1=Li&el2=O&el3=S&strictmin=3&strictmax=3&format=json (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)')))"
+}

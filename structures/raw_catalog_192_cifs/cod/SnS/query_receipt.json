@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "S Sn",
+    "format": "json"
+  },
+  "sha256": "70ee962391bf988c3cfa4168f2bdb404ab8cfb584bdc17e2c5eb17e5411ab55e",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=S+Sn&format=json",
+  "retrieved_utc": "2026-11-06T12:53:41.790812+00:00"
+}

@@ -1,0 +1,1607 @@
+{
+  "shard": 1,
+  "gpu": {
+    "device": "cuda:1",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 341.4218192100525,
+  "ternary_count": 40,
+  "ag_percolation_count": 27,
+  "ternary_results": [
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.65105190302707,
+          116.65104315634909,
+          141.8365959885686
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.982992167082934,
+          39.03451132186559,
+          45.05101169220609
+        ],
+        "E_z_GPa": 141.8365959885686,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.250115696547054,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.612080024700714,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0388071691211846,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.352254350122692,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.0986146731694
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.137125703778358,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.062877880185255
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.47369780565404,
+          116.47128464206243,
+          141.69923270228452
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.06769564702425,
+          39.07607754706852,
+          44.94609668567083
+        ],
+        "E_z_GPa": 141.69923270228452,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2450275863372258,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.5216950761577115,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0359335724121974,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.311448604484598,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.138364489068419
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.123970891804825,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.100064845922565
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.47340769489833,
+          116.47118936580982,
+          141.69773277256635
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.06753131229639,
+          39.07614399678081,
+          44.94525979318541
+        ],
+        "E_z_GPa": 141.69773277256635,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.244940783869206,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.535704245391047,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0355936842015188,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.395496716778421,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.076799998203063
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.153683437127031,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.042170503608778
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.77530895131018,
+          116.77924616846069,
+          141.8548500068566
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.061811851951674,
+          39.05558376146761,
+          45.094193210441304
+        ],
+        "E_z_GPa": 141.8548500068566,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2307233078795652,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.464054637436978,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0370020873560581,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.395672666076138,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.13191887625281
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.156907815622831,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.096055291879049
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.0700481192045,
+          116.06747494862165,
+          139.92526701851614
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.27743109551772,
+          39.37504032927615,
+          44.89653461474268
+        ],
+        "E_z_GPa": 139.92526701851614,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2198162569638196,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.3998250753753165,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.022654588843817,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.351500746552517,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.09686623567378
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.136768433571986,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.061500035893298
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.7364100441851,
+          115.73274552628838,
+          139.5718851634158
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.48256001929651,
+          39.48905954886351,
+          44.710777184943844
+        ],
+        "E_z_GPa": 139.5718851634158,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3244548446416533,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.077242851405792,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0350336583733941,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.282588922709266,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.142926082777196
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.112878989366001,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.102751314393247
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.737111150836,
+          115.7333231968053,
+          139.57020199824862
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.48216133971881,
+          39.48962077617288,
+          44.709090658401536
+        ],
+        "E_z_GPa": 139.57020199824862,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3253487143252307,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.085854728445589,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0341071903578878,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.393951898457122,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.059572472151915
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.152142141522863,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.025231746329485
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "SG31_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.28930806010399,
+          116.29385503798669,
+          139.85241073640415
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.47192335009158,
+          39.45138345505455,
+          44.9868057134115
+        ],
+        "E_z_GPa": 139.85241073640415,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.250910585796343,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.625745736297282,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.036250706867487,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.39060566216303,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.132571682291104
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.154718296496032,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.095112114644158
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.48956578155388,
+          116.4894530615962,
+          141.686008343511
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.91257406121613,
+          38.96385291186672,
+          44.97442133831703
+        ],
+        "E_z_GPa": 141.686008343511,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2551421547850021,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.649420818575158,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0387930856996672,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.352254350122692,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.0986146731694
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.137125703778358,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.062877880185255
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.32454219621363,
+          116.32142135422251,
+          141.52885591114529
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.00008903252417,
+          39.00846500855722,
+          44.873634190005404
+        ],
+        "E_z_GPa": 141.52885591114529,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2498161130477037,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.553227759154797,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0355870620067729,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.311448604484598,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.138364489068419
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.123970891804825,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.100064845922565
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.3241893261493,
+          116.32120714507927,
+          141.5271095959626
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.99994871072821,
+          39.00859110665181,
+          44.872887237388994
+        ],
+        "E_z_GPa": 141.5271095959626,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.249713246456429,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.568436346658467,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0350904113147474,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.395496716778421,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.076799998203063
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.153683437127031,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.042170503608778
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.0625,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          116.62617758393644,
+          116.63029401912051,
+          141.70824175829154
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.98740270713896,
+          38.98195748533357,
+          45.016245157851465
+        ],
+        "E_z_GPa": 141.70824175829154,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.23418958944939,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.4892335745967475,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.036935690849027,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.395672666076138,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.13191887625281
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.156907815622831,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.096055291879049
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.74681599579657,
+          115.74407399768789,
+          139.63990461016164
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.13715935729009,
+          39.23430051318257,
+          44.741246755748236
+        ],
+        "E_z_GPa": 139.63990461016164,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2224676658411235,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.42056914541328,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0224693450043645,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.351500746552517,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.09686623567378
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.136768433571986,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.061500035893298
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.43824193358446,
+          115.43383703569273,
+          139.2348746220052
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.34605523828343,
+          39.35259015379785,
+          44.56580437349294
+        ],
+        "E_z_GPa": 139.2348746220052,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.33552422601258,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.157441793010551,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0345804966824401,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.282588922709266,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.142926082777196
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.112878989366001,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.102751314393247
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.43890579735942,
+          115.43417194624307,
+          139.23292202738907
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.34572123152934,
+          39.35315160293154,
+          44.564221720548915
+        ],
+        "E_z_GPa": 139.23292202738907,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.33628997381413,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.16680111837642,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0336970767296338,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.393951898457122,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.059572472151915
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.152142141522863,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.025231746329485
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "gamma_Li3PO4",
+      "third_vol_fraction": 0.125,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          115.99222344565385,
+          115.99697072866627,
+          139.55822065377762
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.323172150361486,
+          39.30377549228682,
+          44.83166728304252
+        ],
+        "E_z_GPa": 139.55822065377762,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2559681472272146,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.664285525972933,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0366776741717332,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.39060566216303,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.132571682291104
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.154718296496032,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.095112114644158
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          119.81440581978835,
+          119.82122396878965,
+          145.09355696133872
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.181391137345194,
+          40.23380604101615,
+          46.306331976983806
+        ],
+        "E_z_GPa": 145.09355696133872,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2050924270362762,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.284641621105081,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.066967361651685,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.688039176401997,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.001388653277623
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.0644681363623505,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.965793539666875
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          119.71399354860502,
+          119.70425380443577,
+          144.98236851279773
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.02188407005404,
+          40.0307475034497,
+          46.42220808479758
+        ],
+        "E_z_GPa": 144.98236851279773,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1850276300694278,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1387851387396974,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0453278308619829,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.150370914183821,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.093924659882688
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.1488578435850325,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.090792923128145
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          119.7163731234466,
+          119.70565953727859,
+          144.98178746008944
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.02050754690582,
+          40.028588205994104,
+          46.41970986378354
+        ],
+        "E_z_GPa": 144.98178746008944,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1852096879532499,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.140525785335219,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0473042045967547,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.625214926087836,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.2517813914988825
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.383519925604686,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.243705208317359
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          119.91244510825126,
+          119.90328596198863,
+          145.0830340022957
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.41549718033167,
+          40.39296430904015,
+          46.51549592717363
+        ],
+        "E_z_GPa": 145.0830340022957,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1835844409284617,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.133515139444771,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0466218613333091,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.807693952910367,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 48.55281846385728
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.659544794266559,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 48.905015692456615
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          122.24067094787632,
+          122.26103129550076,
+          146.39978249019336
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.7123258260685,
+          41.809534206630126,
+          47.353744263321325
+        ],
+        "E_z_GPa": 146.39978249019336,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1643322633539614,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.9988702054847955,
+        "beta_shear_xz_p95_GPa_at_1GPa": 0.9991770733130962,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.647827713085466,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.83131804005662
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.028262586641551,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.800572777645674
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          122.16983309383934,
+          122.16280444078308,
+          146.133595192067
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.44413438144532,
+          41.44921238227356,
+          47.65411223561182
+        ],
+        "E_z_GPa": 146.133595192067,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.184536201738503,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.135308652435034,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0483982660253213,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.120458346713454,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.056401858357573
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.119124430942737,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.054551085497343
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          122.17843175227748,
+          122.16498350344777,
+          146.13289243245953
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.4403831297789,
+          41.44939197263805,
+          47.64974424010327
+        ],
+        "E_z_GPa": 146.13289243245953,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1845566902511695,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1348693046399925,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0473734470272211,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.60393379266822,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.2019637573367077
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.362267394840535,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.2219255246318514
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2O_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          122.54675332443999,
+          122.53474114626103,
+          146.3193381388154
+        ],
+        "G_yz_xz_xy_GPa": [
+          42.208530118032996,
+          42.16519829954571,
+          47.84359125853665
+        ],
+        "E_z_GPa": 146.3193381388154,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1788613059647413,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.101217047034892,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.039581574820907,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.276389962660929,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 59.10569730722178
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.233463150383267,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 58.62997535013636
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.4210783256197,
+          114.40832433473682,
+          139.74561452008643
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.373110444505734,
+          38.421701102537554,
+          44.37811413298219
+        ],
+        "E_z_GPa": 139.74561452008643,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3348913903019095,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.246552790418844,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.058981676928032,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.55521148194267,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 5.01686072044737
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.929387987952223,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.983330268715956
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.7549844551659,
+          114.73570643262366,
+          138.00981048517932
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.42877434937024,
+          38.43719136161989,
+          44.36374349184055
+        ],
+        "E_z_GPa": 138.00981048517932,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.379757966025609,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.501139762669115,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.080556198953643,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.821745053868767,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.31808216501164
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.721089909405097,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.258422667361549
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.75481857618915,
+          114.7360847545186,
+          137.99982591544065
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.4286419978843,
+          38.437416666485035,
+          44.363654785561685
+        ],
+        "E_z_GPa": 137.99982591544065,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3797177685229622,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.510670318217348,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0809921888736844,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.989878788865937,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.066817165453828
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.74808569874061,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.047911254628157
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.0625,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.80482833851342,
+          114.82165029255614,
+          139.64951332358675
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.43960913839579,
+          38.439699702709284,
+          44.442116204625115
+        ],
+        "E_z_GPa": 139.64951332358675,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2869991848577556,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.877623554117987,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0437827033091516,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.151405199783865,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.430726835775582
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.00998465066014,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.321867648734587
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          111.43472133396136,
+          111.40811257290866,
+          136.28988171661794
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.066965344993825,
+          38.1583033712793,
+          43.51225863229268
+        ],
+        "E_z_GPa": 136.28988171661794,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2519924893594123,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.614322915697315,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0591784502803732,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.5408433219303355,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.979148471678204
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.918874379162353,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.946801333595689
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          112.27253905595474,
+          112.25186426947836,
+          132.73216427454736
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.20779118441687,
+          38.2142041480532,
+          43.5446202800213
+        ],
+        "E_z_GPa": 132.73216427454736,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.6154394407422656,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 7.539701639269305,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.1056354601101206,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.627579962360295,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.236148621076246
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.576622364475391,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.187201832965638
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          112.27299107050275,
+          112.25368808232719,
+          132.72058844229517
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.20729769830814,
+          38.21470570200501,
+          43.54364803691268
+        ],
+        "E_z_GPa": 132.72058844229517,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.6165146386584033,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 7.551877683326574,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.1060865154142256,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.93263255899923,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.4983389339682627
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.690953793596795,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.489819662411934
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2S_80atom_cV1e4",
+      "third_vol_fraction": 0.125,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          112.37774806205549,
+          112.39779521779195,
+          135.4995087322015
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.23123913095887,
+          38.220369617706545,
+          43.691603912997394
+        ],
+        "E_z_GPa": 135.4995087322015,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3357121242518766,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.252056198291313,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0522964573001774,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.927466593682796,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.248074809968791
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.876618968700122,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.15991163240573
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.0625,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          113.59537546949961,
+          113.58677125270042,
+          139.13676331182117
+        ],
+        "G_yz_xz_xy_GPa": [
+          37.83176196466065,
+          37.87671929230123,
+          43.77092015491242
+        ],
+        "E_z_GPa": 139.13676331182117,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.351680437644037,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.390467394272498,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.1036519309533546,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.271494108825325,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.458747130084643
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.659783908836909,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.431249904175658
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.0625,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.06395076889163,
+          114.03288858101365,
+          137.4533586602321
+        ],
+        "G_yz_xz_xy_GPa": [
+          37.74113460480184,
+          37.74974269486318,
+          43.924750413724745
+        ],
+        "E_z_GPa": 137.4533586602321,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3792324123066984,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.509057819210609,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.1939628459223885,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.564147544838309,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.294773171299845
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.51665588174958,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.248709475939005
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.0625,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.06389696553022,
+          114.03154219419574,
+          137.44131207401384
+        ],
+        "G_yz_xz_xy_GPa": [
+          37.74057520335178,
+          37.74929109908525,
+          43.925234722512684
+        ],
+        "E_z_GPa": 137.44131207401384,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3796232392788619,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.512042722383605,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.1943039253110008,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.8766006935105075,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.928022341616356
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.634830755515942,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.91539091329747
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.0625,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          114.12941384223984,
+          114.14088983108557,
+          139.10402427291552
+        ],
+        "G_yz_xz_xy_GPa": [
+          37.93267371340668,
+          37.93711984477619,
+          43.91260611043202
+        ],
+        "E_z_GPa": 139.10402427291552,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2992108368955775,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.965049622302606,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0584768382260334,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.0829892203576,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.50099194377017
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.950320622256692,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.398903690060736
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.125,
+      "placement": "core_shell_sheath",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          109.73533593897345,
+          109.7228379854954,
+          135.16157522658912
+        ],
+        "G_yz_xz_xy_GPa": [
+          36.99352975827221,
+          37.07611486253135,
+          42.22367576723808
+        ],
+        "E_z_GPa": 135.16157522658912,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2648058116065568,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.729805035274861,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.1063228404097565,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.2558704072834805,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.432452823459164
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.64793610006098,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.4048225414457916
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.125,
+      "placement": "top_sub_outer_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          110.88394800211212,
+          110.85243383399391,
+          131.58942240681685
+        ],
+        "G_yz_xz_xy_GPa": [
+          36.87409924398238,
+          36.87926444282238,
+          42.66224783095892
+        ],
+        "E_z_GPa": 131.58942240681685,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.6295292705566042,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 7.63554694333313,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.2597907910043504,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.421773660971716,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.218532751666654
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.401217950388935,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.171991270716939
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.125,
+      "placement": "bottom_Li_buffer",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          110.88696786777442,
+          110.85066718181605,
+          131.5761229151132
+        ],
+        "G_yz_xz_xy_GPa": [
+          36.87190263898061,
+          36.87969837645021,
+          42.66165092583713
+        ],
+        "E_z_GPa": 131.5761229151132,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.6320916632475444,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 7.657240809971415,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.260422975513341,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.823663919183334,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.4378006595195925
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.581995573752337,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.4384247999124904
+          }
+        }
+      }
+    },
+    {
+      "third_phase": "Li2CO3_3D_cV1e3",
+      "third_vol_fraction": 0.125,
+      "placement": "matrix_dispersed",
+      "metrics": {
+        "grid_inner": 32,
+        "E_xyz_GPa": [
+          111.03230285945757,
+          111.04511664702325,
+          134.38711451543006
+        ],
+        "G_yz_xz_xy_GPa": [
+          37.224856991584545,
+          37.220585022673475,
+          42.6435454668157
+        ],
+        "E_z_GPa": 134.38711451543006,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.3527614661688703,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 5.4055177976684305,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.080543000717176,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.79735280246346,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.24341570985698
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.765872670798205,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.22277455659307
+          }
+        }
+      }
+    }
+  ],
+  "ag_percolation_results": [
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.010009765625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.6815315069470612e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.5734416809487622e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.029998779296875,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.7210427161701014e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.6079717833920686e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.05999755859375,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.7898605313857595e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.66789743832373e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.100006103515625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.8884597665515733e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.7532266083759528e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.1400146484375,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.985065919299843e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.8361288685008705e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.17999267578125,
+      "leakage_0p1V_pinholed_outer_A_cm2": 2.1128067909091466e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.9449139399632838e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.220001220703125,
+      "leakage_0p1V_pinholed_outer_A_cm2": 2.2069944715143285e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 2.0244508083868556e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.260009765625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 2.36671765176714e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 2.158047266288517e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "isolated_Li_side_islands",
+      "Ag_vol_fraction": 0.29998779296875,
+      "leakage_0p1V_pinholed_outer_A_cm2": 2.534049012781032e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 2.296332731561223e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.010009765625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.674703060695187e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.5679122374928103e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.029998779296875,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.6802776002807707e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.5748599779554771e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.05999755859375,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.6986652215159064e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.592574359015556e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.100006103515625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.7345828244479236e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.6271315040044399e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.1400146484375,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.7952635004734804e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.68285150891331e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.17999267578125,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.8906119161915283e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.7727052532088715e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.220001220703125,
+      "leakage_0p1V_pinholed_outer_A_cm2": 2.177286938766262e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 2.0256743633254564e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.260009765625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 3.898595553855384e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 3.2764413204028506e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "random_3d_dispersed",
+      "Ag_vol_fraction": 0.29998779296875,
+      "leakage_0p1V_pinholed_outer_A_cm2": 3.975295055887724e-06,
+      "leakage_0p1V_intact_outer_A_cm2": 2.3477196868017747e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.010009765625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.6886875885847303e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.5832226184288975e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.029998779296875,
+      "leakage_0p1V_pinholed_outer_A_cm2": 1.8520026518629191e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 1.724106973540968e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.05999755859375,
+      "leakage_0p1V_pinholed_outer_A_cm2": 3.729323406517854e-09,
+      "leakage_0p1V_intact_outer_A_cm2": 3.151427114568702e-09,
+      "exceeds_1e5_budget_if_outer_pinholed": false
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.100006103515625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 3.281989838602378e-05,
+      "leakage_0p1V_intact_outer_A_cm2": 2.711646891896874e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": true
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.1400146484375,
+      "leakage_0p1V_pinholed_outer_A_cm2": 0.00016205347273082947,
+      "leakage_0p1V_intact_outer_A_cm2": 3.059820693447535e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": true
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.17999267578125,
+      "leakage_0p1V_pinholed_outer_A_cm2": 0.00019757808882422452,
+      "leakage_0p1V_intact_outer_A_cm2": 3.312981598609792e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": true
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.220001220703125,
+      "leakage_0p1V_pinholed_outer_A_cm2": 0.00021964624379385817,
+      "leakage_0p1V_intact_outer_A_cm2": 3.468906719490362e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": true
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.260009765625,
+      "leakage_0p1V_pinholed_outer_A_cm2": 0.00027505737193722694,
+      "leakage_0p1V_intact_outer_A_cm2": 3.657615354001008e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": true
+    },
+    {
+      "distribution": "column_interface_clustered",
+      "Ag_vol_fraction": 0.29998779296875,
+      "leakage_0p1V_pinholed_outer_A_cm2": 0.00035013952327703343,
+      "leakage_0p1V_intact_outer_A_cm2": 3.774743366581377e-08,
+      "exceeds_1e5_budget_if_outer_pinholed": true
+    }
+  ]
+}

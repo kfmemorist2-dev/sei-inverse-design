@@ -1,0 +1,2056 @@
+{
+  "wave": 3,
+  "shard": 1,
+  "gpu": {
+    "device": "cuda:1",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 578.8049147129059,
+  "count": 50,
+  "results": [
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.9200032552083334,
+        0.07999674479166667
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          118.24208490336689,
+          118.24044115974931,
+          142.3958007179925
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.517276438466105,
+          38.49170089542271,
+          45.78937885313768
+        ],
+        "E_z_GPa": 142.3958007179925,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2235957408710156,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.414515003026194,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0484830723569565,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.01992222199642,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.175284654225797
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.230033753481753,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.991812074717406
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8800003616898148,
+        0.07999674479166667,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.89273778601907,
+          117.89656971919479,
+          141.0719808668709
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.75046851820358,
+          38.70088144912221,
+          45.69580850126118
+        ],
+        "E_z_GPa": 141.0719808668709,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2628619998808313,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.701257601684437,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0449482696874135,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.012671163064258,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.159789031662935
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.226220987302488,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.981174707238846
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.8575032552083334,
+        0.07999674479166667,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.6980025826963,
+          117.70377891762729,
+          140.35144117644
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.88052649227417,
+          38.813209049857704,
+          45.63864697764183
+        ],
+        "E_z_GPa": 140.35144117644,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2692227309201196,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.75038008691048,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0430221165903604,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.010596130067473,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.153968174667849
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.225122417613811,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.976971557950795
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.8300057870370371,
+        0.07999674479166667,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.46626445019385,
+          117.4741766941341,
+          139.4712571281981
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.04103630753822,
+          38.96898425559166,
+          45.57506982538631
+        ],
+        "E_z_GPa": 139.4712571281981,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2784293540738498,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.822051812945575,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0397530612524846,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.008169563038354,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.148629179660487
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.223817521383605,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.973283119336903
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.7950032552083334,
+        0.07999674479166667,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.13729928827742,
+          117.1519256860371,
+          138.34785265525832
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.247812820255135,
+          39.132443567089894,
+          45.4755539696624
+        ],
+        "E_z_GPa": 138.34785265525832,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2903856184272111,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.91858335286581,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0361988557073012,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.003890035076818,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.121185323909218
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.220973842770529,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.948859532041447
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.9000018084490741,
+        0.09999819155092593
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.85961368727368,
+          117.85770195241506,
+          143.03077962786634
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.59001694268565,
+          38.55476853697361,
+          45.51397492717661
+        ],
+        "E_z_GPa": 143.03077962786634,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2112292779729934,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.324054010945865,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0483312784913306,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.5727976129902,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.012605761375276
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.779722135539318,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.904800968685048
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8599989149305556,
+        0.09999819155092593,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.50563785813995,
+          117.50931981683846,
+          141.72415408641677
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.82223929643116,
+          38.757200566758044,
+          45.41065286438171
+        ],
+        "E_z_GPa": 141.72415408641677,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.238988029796662,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.53539873747515,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0437022789389927,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.565329262540892,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.997965483481975
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.776086312141072,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.897166236885189
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.8375018084490741,
+        0.09999819155092593,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.31998462583117,
+          117.32613156386232,
+          141.00512092820918
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.955478287490045,
+          38.88345574113713,
+          45.35820441241741
+        ],
+        "E_z_GPa": 141.00512092820918,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2492368328168737,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.609750164014014,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.041457949256895,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.56317862322229,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.9938075293810416
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.775028121468509,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.894868905354944
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.8100043402777778,
+        0.09999819155092593,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.07046856248363,
+          117.08010467244944,
+          140.12398182014013
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.114243877250544,
+          39.02022712610143,
+          45.28588240943219
+        ],
+        "E_z_GPa": 140.12398182014013,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2569024379843028,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.6677817819361405,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0380722045867696,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.56125123104757,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.980687258638199
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.773811630943274,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.892115048559959
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.7750018084490741,
+        0.09999819155092593,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.74280222616957,
+          116.75809555889164,
+          139.0006488968636
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.320739457009694,
+          39.18184105150501,
+          45.18421928494479
+        ],
+        "E_z_GPa": 139.0006488968636,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2682747533760175,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.746970276835325,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.031759811550812,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.557687764212755,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.969501950683924
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.771351230620292,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.8707626560672335
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.875,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.382074752361,
+          117.38024928282958,
+          143.80530493433162
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.682955123170736,
+          38.6383079635538,
+          45.179201261719015
+        ],
+        "E_z_GPa": 143.80530493433162,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2051120127558945,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.27839335168554,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0464879096286201,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.6433280141600894,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.287157483698656
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.0640068625987595,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.127766934181327
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8349971064814815,
+        0.125,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.0311600467939,
+          117.03526507919624,
+          142.50307099610478
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.91583905273762,
+          38.84052473624851,
+          45.07118241082668
+        ],
+        "E_z_GPa": 142.50307099610478,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2271109102441904,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.442966532326783,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.042835972725309,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.63719987137181,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.2732179063842795
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.06114028804817,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.118743679776252
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.8125,
+        0.125,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.83674169824587,
+          116.84334363809732,
+          141.77688899881903
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.046241967125745,
+          38.96445915968506,
+          45.017338152149755
+        ],
+        "E_z_GPa": 141.77688899881903,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2400785644121655,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.533716989062099,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.040053131533776,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.636765664382025,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.272183873323509
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.060926580544264,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.11802665190637
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.7850025318287037,
+        0.125,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.58165483103427,
+          116.5926810413093,
+          140.88431935644357
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.20912188999089,
+          39.08957457413664,
+          44.9372536859718
+        ],
+        "E_z_GPa": 140.88431935644357,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.251403156734416,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.616981876493521,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.036980245000575,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.635103936598932,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.267955512814916
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.06014521019733,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.115210395982885
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.75,
+        0.125,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.26711208093766,
+          116.28055728129242,
+          139.76793503614496
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.41042182496464,
+          39.263934999300886,
+          44.83856584493932
+        ],
+        "E_z_GPa": 139.76793503614496,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.260730907810125,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.686628060913133,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0330914858239308,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.634199126767131,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.266512891667982
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.059524900474836,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.11385385189756
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.8499981915509259,
+        0.15000180844907407
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.91340838927873,
+          116.91115740700403,
+          144.56483686756445
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.780077373328716,
+          38.72134063138705,
+          44.843003972285274
+        ],
+        "E_z_GPa": 144.56483686756445,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2040600886760633,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.270100913140803,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0466351587732459,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.220168076841282,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.608040972880652
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.721562999452391,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.485468770249605
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8099952980324074,
+        0.15000180844907407,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.55913173725769,
+          116.56300729792453,
+          143.24435100105646
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.010819758375504,
+          38.92322644762298,
+          44.73455939997453
+        ],
+        "E_z_GPa": 143.24435100105646,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2307039276425993,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.466011706475016,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0424166494765936,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.215309504283677,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.599059387957605
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.71937837300457,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.4798053866416545
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.7874981915509259,
+        0.15000180844907407,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.35469102461454,
+          116.3617185929978,
+          142.5113417418184
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.13838100052365,
+          39.03230821775991,
+          44.67264923151439
+        ],
+        "E_z_GPa": 142.5113417418184,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2412031876520406,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.539995997679606,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.040053743337566,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.214696989736637,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.597610507079073
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.719095752845526,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.478817936680037
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.7600007233796297,
+        0.15000180844907407,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.09486494251132,
+          116.10569441711276,
+          141.6096744521397
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.298034788701756,
+          39.15595909047906,
+          44.590870984278645
+        ],
+        "E_z_GPa": 141.6096744521397,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2528835696848313,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.623217819092622,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.036284130474713,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.213336257993832,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.5952532937013535
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.718476064558464,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.4773232361265025
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.7249981915509259,
+        0.15000180844907407,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          115.78784714484885,
+          115.80205569834716,
+          140.48865476276958
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.498666462577155,
+          39.340910948458784,
+          44.493776255081194
+        ],
+        "E_z_GPa": 140.48865476276958,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.264133181037777,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.710042305990086,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0353769955421706,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.212571045419311,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.593772841204634
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.718119736352498,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.476281067395061
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.8249963831018519,
+        0.17500361689814814
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.43727469749365,
+          116.4347823648516,
+          145.3297680352728
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.875602054775726,
+          38.79979376116381,
+          44.501585301564226
+        ],
+        "E_z_GPa": 145.3297680352728,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2053036370595198,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.274767762358102,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0459294979980116,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.9352585752513285,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.869807709775123
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.503743868583539,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.7653279602040093
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.7849934895833334,
+        0.17500361689814814,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.07759425957536,
+          116.08206048575681,
+          143.98869887145915
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.10098039957767,
+          39.00195667809092,
+          44.392909517598824
+        ],
+        "E_z_GPa": 143.98869887145915,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2387525714152832,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.525402870814337,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0412865460184026,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.930942121333757,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.862729471175202
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.501842892274971,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.760956399569816
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.7624963831018519,
+        0.17500361689814814,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          115.86492607029953,
+          115.87309225540906,
+          143.24819624083264
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.23116686161246,
+          39.10058223129962,
+          44.32385386984954
+        ],
+        "E_z_GPa": 143.24819624083264,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2494862796660515,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.597695656726505,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0399500529633887,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.929590526793299,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.860223526754726
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.5012386977320435,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.7593403817851048
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.7349989149305556,
+        0.17500361689814814,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          115.61532621117605,
+          115.62652264222838,
+          142.35602447324362
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.38910993691856,
+          39.235149449329974,
+          44.24525342208672
+        ],
+        "E_z_GPa": 142.35602447324362,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2613010010086168,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.683592075633932,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0374298194588911,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.929269062638475,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.859807862094823
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.501088562792752,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.759068687726616
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "SG31_Li3PO4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.6999963831018519,
+        0.17500361689814814,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": null,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          115.293734025266,
+          115.30914424009201,
+          141.2304779951442
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.58723818350043,
+          39.40538763297884,
+          44.140072843957086
+        ],
+        "E_z_GPa": 141.2304779951442,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2723781758477957,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.767582041447706,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0353120484386573,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.927875353815688,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.8571194063682914
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.500464072780168,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.757295020348678
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.9200032552083334,
+        0.07999674479166667
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.0,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          118.24208490336689,
+          118.24044115974931,
+          142.3958007179925
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.517276438466105,
+          38.49170089542271,
+          45.78937885313768
+        ],
+        "E_z_GPa": 142.3958007179925,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2235957408710156,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.414515003026194,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0484830723569565,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 8.01992222199642,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.175284654225797
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 6.230033753481753,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.991812074717406
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8800003616898148,
+        0.07999674479166667,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.5,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          119.90589082043317,
+          119.89252413780382,
+          143.2314659724827
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.51026521486181,
+          39.44767962614895,
+          46.57200074666324
+        ],
+        "E_z_GPa": 143.2314659724827,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2079876777326697,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.308880418698634,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0670086467853555,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.808228882213492,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.326598453320166
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.252497565204045,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.159992296307373
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.8575032552083334,
+        0.07999674479166667,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.78125,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          120.77749496698888,
+          120.7585989794822,
+          143.69745431842682
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.0633775901074,
+          39.97484061917394,
+          46.99838090127895
+        ],
+        "E_z_GPa": 143.69745431842682,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1975049398436635,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.234949030155525,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.072134588017889,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.647948720120862,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.287249655914126
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.119413811476758,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.177947010037173
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.8300057870370371,
+        0.07999674479166667,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": 1.125,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          121.84121438368479,
+          121.82007368859719,
+          144.26100194923544
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.76992251656405,
+          40.67341942058908,
+          47.58378996747373
+        ],
+        "E_z_GPa": 144.26100194923544,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1908039280963525,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.190963335525672,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0570876758901404,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.510341210811236,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.07934998287454
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.0140452121474635,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.270893407957414
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.08,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.7950032552083334,
+        0.07999674479166667,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": 1.5625,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          123.23838857260344,
+          123.19799735585309,
+          144.97399805317616
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.65302627141877,
+          41.49309856932703,
+          48.19840551710121
+        ],
+        "E_z_GPa": 144.97399805317616,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1839609048086888,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.143262053551755,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0439919097525245,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.911189799901154,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 30.17779946021651
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.440993449178846,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 31.605798139044435
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.9000018084490741,
+        0.09999819155092593
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.0,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.85961368727368,
+          117.85770195241506,
+          143.03077962786634
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.59001694268565,
+          38.55476853697361,
+          45.51397492717661
+        ],
+        "E_z_GPa": 143.03077962786634,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2112292779729934,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.324054010945865,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0483312784913306,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 7.5727976129902,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 8.012605761375276
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.779722135539318,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 7.904800968685048
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8599989149305556,
+        0.09999819155092593,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.39999999999999997,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          119.50437860836824,
+          119.48767274974561,
+          143.86505623016552
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.58519316229316,
+          39.508455607840474,
+          46.28996707853682
+        ],
+        "E_z_GPa": 143.86505623016552,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1966145032945426,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.2268690261714115,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0826327882809856,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.526277135361532,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.276188366154775
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.987088172599781,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.217626004918288
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.8375018084490741,
+        0.09999819155092593,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.625,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          120.39947488325639,
+          120.38017446462943,
+          144.32735101937837
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.167794182454585,
+          40.076369324375335,
+          46.76021405121817
+        ],
+        "E_z_GPa": 144.32735101937837,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.191157168618503,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.1882997307158805,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0694605651529705,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.405606681788508,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.130673819515673
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.902618147584905,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.158342000904421
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.8100043402777778,
+        0.09999819155092593,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.8999999999999999,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          121.47362529262374,
+          121.4440210193268,
+          144.89225870076845
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.856470777967345,
+          40.73412295420137,
+          47.266162496753815
+        ],
+        "E_z_GPa": 144.89225870076845,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1832142391488525,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.136039942944071,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0592280991209013,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.052022840306727,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 68.6760013218569
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.5595219775242235,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 70.89391175416344
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.1,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.7750018084490741,
+        0.09999819155092593,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": 1.25,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          122.85648391660982,
+          122.81072621033772,
+          145.60597037440456
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.74531065637587,
+          41.55649428214189,
+          47.86783287058897
+        ],
+        "E_z_GPa": 145.60597037440456,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.176510589843966,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.088544791054551,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0490016049090052,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.698831129083171,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 20.763015066388004
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.240526779168578,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 20.228268091401294
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.875,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.0,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          117.382074752361,
+          117.38024928282958,
+          143.80530493433162
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.682955123170736,
+          38.6383079635538,
+          45.179201261719015
+        ],
+        "E_z_GPa": 143.80530493433162,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2051120127558945,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.27839335168554,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0464879096286201,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.6433280141600894,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.287157483698656
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 5.0640068625987595,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 6.127766934181327
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8349971064814815,
+        0.125,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.32,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          119.01208340603996,
+          118.99725913429606,
+          144.64302790767658
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.69512183873509,
+          39.60633508888738,
+          45.9882731217338
+        ],
+        "E_z_GPa": 144.64302790767658,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.192268287545428,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.191427045494734,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.083981718659816,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.832601277755259,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.757616632766201
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.4644608207273695,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.6441852984529675
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.8125,
+        0.125,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.5,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          119.9076405943012,
+          119.88805731862809,
+          145.10809799698342
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.27596160309624,
+          40.175803572594724,
+          46.45011905349893
+        ],
+        "E_z_GPa": 145.10809799698342,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1846125480627945,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.144925925221291,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0506867491690854,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.798282076294042,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.702975360543916
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.437328228603648,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.5844188805221
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.7850025318287037,
+        0.125,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.72,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          120.99051047851253,
+          120.95694842098429,
+          145.66982972955356
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.96069737099958,
+          40.80645217825891,
+          46.90894299104679
+        ],
+        "E_z_GPa": 145.66982972955356,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.179775996192263,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.113611509098057,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.047797843936598,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.72046799175739,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.5811472817619965
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.383485179495983,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.72058204895683
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.125,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.75,
+        0.125,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": 1.0,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          122.29774938656784,
+          122.25507360339861,
+          146.3893908094276
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.8610607502209,
+          41.67158612195962,
+          47.59570910855334
+        ],
+        "E_z_GPa": 146.3893908094276,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1705869434280776,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.04520875531305,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0393950972578714,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.496705125017147,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 42.30167054415532
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.164785925036287,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 42.11810893073632
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.8499981915509259,
+        0.15000180844907407
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.0,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.91340838927873,
+          116.91115740700403,
+          144.56483686756445
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.780077373328716,
+          38.72134063138705,
+          44.843003972285274
+        ],
+        "E_z_GPa": 144.56483686756445,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2040600886760633,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.270100913140803,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0466351587732459,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 6.220168076841282,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.608040972880652
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.721562999452391,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 4.485468770249605
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.8099952980324074,
+        0.15000180844907407,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.26666666666666666,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          118.54338246935465,
+          118.52979317419161,
+          145.41013373213946
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.79470766093345,
+          39.69346583069944,
+          45.658682123398854
+        ],
+        "E_z_GPa": 145.41013373213946,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1895052492474745,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.168877284731439,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.076031869375362,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.5337546725669355,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.522830751684941
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.221714909935468,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.4320308658075955
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.7874981915509259,
+        0.15000180844907407,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.4166666666666667,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          119.4267808887083,
+          119.4036003847188,
+          145.8797515484018
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.35340656585342,
+          40.227456910356906,
+          46.076349613535804
+        ],
+        "E_z_GPa": 145.8797515484018,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1819170359183975,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.11939673097743,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.050754142999242,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.473272079241416,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.462908196108464
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.178797375964272,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.3894603486862556
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.7600007233796297,
+        0.15000180844907407,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.6,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          120.50617666169802,
+          120.47258094548168,
+          146.4482463673143
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.03739908102827,
+          40.857975772373536,
+          46.54225520184227
+        ],
+        "E_z_GPa": 146.4482463673143,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.174532791543062,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.070231076551162,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0472289364365253,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.41768130814447,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.3831893877990526
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.137375440041092,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.3479426705341124
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.15,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.7249981915509259,
+        0.15000180844907407,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.8333333333333334,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          121.7952767260093,
+          121.75559647755502,
+          147.16761026357716
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.949095512987974,
+          41.748796684450184,
+          47.2754181161463
+        ],
+        "E_z_GPa": 147.16761026357716,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.166951113024109,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.017331811691541,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0446828880270476,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.370465694719952,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.3454446486441105
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.103064122622323,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.436071059199195
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.0,
+      "actual_fractions": [
+        0.8249963831018519,
+        0.17500361689814814
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.0,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          116.43727469749365,
+          116.4347823648516,
+          145.3297680352728
+        ],
+        "G_yz_xz_xy_GPa": [
+          38.875602054775726,
+          38.79979376116381,
+          44.501585301564226
+        ],
+        "E_z_GPa": 145.3297680352728,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.2053036370595198,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.274767762358102,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0459294979980116,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.9352585752513285,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.869807709775123
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.503743868583539,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.7653279602040093
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.04,
+      "actual_fractions": [
+        0.7849934895833334,
+        0.17500361689814814,
+        0.04000289351851852
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.2285714285714286,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          118.05650078851208,
+          118.04027459761474,
+          146.18573670445372
+        ],
+        "G_yz_xz_xy_GPa": [
+          39.879164724463855,
+          39.770903967616434,
+          45.309310776447255
+        ],
+        "E_z_GPa": 146.18573670445372,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1845127925964178,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.135569059963632,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0527358379470013,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.314603559748742,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 3.0025437628803093
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.054561113790758,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.926301777271521
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.0625,
+      "actual_fractions": [
+        0.7624963831018519,
+        0.17500361689814814,
+        0.0625
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.35714285714285715,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          118.95304674157411,
+          118.92745357908699,
+          146.6539222706912
+        ],
+        "G_yz_xz_xy_GPa": [
+          40.43894290517679,
+          40.28580992163976,
+          45.70089427705377
+        ],
+        "E_z_GPa": 146.6539222706912,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1790313940593038,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.098519555746831,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0538445985067009,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.245886726914958,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.92197371009142
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 4.007313921135582,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.858981943771511
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.09,
+      "actual_fractions": [
+        0.7349989149305556,
+        0.17500361689814814,
+        0.0899974681712963
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.5142857142857143,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          120.00652580144003,
+          119.97388018199534,
+          147.22533609818544
+        ],
+        "G_yz_xz_xy_GPa": [
+          41.14282953189912,
+          40.95714799911048,
+          46.235372046622366
+        ],
+        "E_z_GPa": 147.22533609818544,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.1706164853438061,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 4.043001710118565,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0478383847448778,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.2191637901574275,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.8896662883694635
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 3.985809343340552,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.841102345565006
+          }
+        }
+      }
+    },
+    {
+      "sheath_phase": "Li2O_80atom_cV1e4",
+      "target_beta_fraction": 0.175,
+      "target_sheath_fraction": 0.125,
+      "actual_fractions": [
+        0.6999963831018519,
+        0.17500361689814814,
+        0.125
+      ],
+      "Li2O_to_Li3N_volume_ratio": 0.7142857142857143,
+      "metrics_48cube_occ25pct": {
+        "grid_inner": 48,
+        "E_xyz_GPa": [
+          121.31462068230445,
+          121.27187067508078,
+          147.94683613911226
+        ],
+        "G_yz_xz_xy_GPa": [
+          42.03555762608501,
+          41.80901324347134,
+          46.89753221124257
+        ],
+        "E_z_GPa": 147.94683613911226,
+        "passes_100GPa_gate": true,
+        "beta_tension_p95_GPa_at_1GPa": 1.162901932457004,
+        "beta_strain_energy_p95_MJ_m3_at_1GPa": 3.9898850051650494,
+        "beta_shear_xz_p95_GPa_at_1GPa": 1.0477862917075886,
+        "ionic": {
+          "1.0e-06": {
+            "ASR_ohm_cm2": 5.1533947286963055,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.822150266531957
+          },
+          "2.0e-06": {
+            "ASR_ohm_cm2": 3.9407238469892425,
+            "passes_10ohm_cm2": true,
+            "Li_inlet_peak_to_mean": 2.8649383390539036
+          }
+        }
+      }
+    }
+  ]
+}

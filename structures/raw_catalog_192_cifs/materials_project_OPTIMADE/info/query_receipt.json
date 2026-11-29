@@ -1,0 +1,37 @@
+{
+  "url": "https://optimade.materialsproject.org/v1/info",
+  "params": {},
+  "retrieved_utc": "2026-11-06T23:42:19.489268+00:00",
+  "authentication_sent": false,
+  "http_status": 200,
+  "bytes": 1047,
+  "sha256": "49da0356c529fd45b38233b1ab9980925098056f8bd9a1e80afc74e19f405dc4",
+  "meta": {
+    "query": {
+      "representation": "/info?"
+    },
+    "api_version": "1.2.0",
+    "more_data_available": false,
+    "schema": "https://schemas.optimade.org/openapi/v1.2.0/optimade.json",
+    "time_stamp": "2026-11-06T23:42:22.625001",
+    "data_returned": 1,
+    "provider": {
+      "name": "Materials Project - OPTIMADE",
+      "description": "The Materials Project OPTIMADE endpoint",
+      "prefix": "mp",
+      "homepage": "https://materialsproject.org/"
+    },
+    "data_available": 1,
+    "implementation": {
+      "name": "OPTIMADE Python Tools",
+      "version": "1.5.0",
+      "source_url": "https://github.com/Materials-Consortia/optimade-python-tools",
+      "maintainer": {
+        "email": "dev@optimade.org"
+      },
+      "issue_tracker": "https://github.com/Materials-Consortia/optimade-python-tools/issues"
+    }
+  },
+  "returned_resources": null,
+  "next_link": null
+}

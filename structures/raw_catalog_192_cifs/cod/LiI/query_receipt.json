@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "I Li",
+    "format": "json"
+  },
+  "sha256": "60d49c4f6097d64a82aabf65dbeb1b656c9bb45ea15eb4cabd64983a73fe0fca",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=I+Li&format=json",
+  "retrieved_utc": "2026-11-06T12:56:16.428115+00:00"
+}

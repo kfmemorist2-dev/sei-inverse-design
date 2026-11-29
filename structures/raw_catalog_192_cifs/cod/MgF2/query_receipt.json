@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "F2 Mg",
+    "format": "json"
+  },
+  "sha256": "d92b814da86ec1641c447de4eeb8fd7ff1f0ac14fe2b15bed0e57737fb0e0b52",
+  "kind": "live_API",
+  "url": "https://www.crystallography.net/cod/result?formula=F2+Mg&format=json",
+  "retrieved_utc": "2026-11-06T12:54:01.002573+00:00"
+}

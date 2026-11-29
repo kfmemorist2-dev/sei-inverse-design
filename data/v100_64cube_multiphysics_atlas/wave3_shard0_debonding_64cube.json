@@ -1,0 +1,1774 @@
+{
+  "wave": 3,
+  "shard": 0,
+  "gpu": {
+    "device": "cuda:0",
+    "gpu_name": "Tesla V100-SXM2-16GB",
+    "total_memory_MiB": 16242,
+    "conduction_rel_error": 1.2893725598008944e-14,
+    "elasticity_max_Cij_diff_GPa": 2.7239391298117255e-12,
+    "parity_passed": true
+  },
+  "elapsed_sec": 150.12152338027954,
+  "count": 8,
+  "results": [
+    {
+      "blueprint": "standard_pillars_8_LiF111",
+      "grid": 64,
+      "E_xyz_GPa": [
+        117.2056379601061,
+        117.20646725904615,
+        143.835410597686
+      ],
+      "G_yz_xz_xy_GPa": [
+        38.63362435211133,
+        38.656308930656486,
+        45.20235377894776
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.5992330801947352,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.011439310037999,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.0114507554967123,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.3286318044032943
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.8489995863853723
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.014648052875269041,
+              "principal_tension_max_GPa": 0.035387744281000943,
+              "abs_shear_xz_p95_GPa": 0.003868554571119751,
+              "strain_energy_density_p95_MJ_m3": 3.4324822662414487
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.04362935130614573,
+              "principal_tension_max_GPa": 0.0700324508048939,
+              "abs_shear_xz_p95_GPa": 0.004889250764391191,
+              "strain_energy_density_p95_MJ_m3": 4.166207619800501
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 23610,
+                "peel_tension_p95_GPa": 0.02820492613312337,
+                "peel_tension_max_GPa": 0.04151077854669164,
+                "normal_traction_mean_GPa": -0.07891601548872845,
+                "shear_traction_p95_GPa": 0.013641411718362712,
+                "shear_traction_max_GPa": 0.023782060452611865,
+                "mixed_mode_traction_p95_GPa": 0.029425819097363894,
+                "mixed_mode_traction_max_GPa": 0.0417416878808344
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3552,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.9753874273449906,
+                "shear_traction_p95_GPa": 0.008157143923788183,
+                "shear_traction_max_GPa": 0.02428378552726605,
+                "mixed_mode_traction_p95_GPa": 0.008157143923788183,
+                "mixed_mode_traction_max_GPa": 0.02428378552726605
+              },
+              "1": {
+                "face_count": 544,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.1609362873797144,
+                "shear_traction_p95_GPa": 0.023184488770132912,
+                "shear_traction_max_GPa": 0.024069889783445868,
+                "mixed_mode_traction_p95_GPa": 0.023184488770132912,
+                "mixed_mode_traction_max_GPa": 0.024069889783445868
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.0053417470806296,
+              "principal_tension_max_GPa": 1.0170544354848285,
+              "abs_shear_xz_p95_GPa": 0.002974209538095242,
+              "strain_energy_density_p95_MJ_m3": 5.9912758138952285
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0147247785162659,
+              "principal_tension_max_GPa": 1.027498692986562,
+              "abs_shear_xz_p95_GPa": 0.004079152565075285,
+              "strain_energy_density_p95_MJ_m3": 6.15366700232056
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 23610,
+                "peel_tension_p95_GPa": 1.011439310037999,
+                "peel_tension_max_GPa": 1.015978800657047,
+                "normal_traction_mean_GPa": 0.9123906676556075,
+                "shear_traction_p95_GPa": 0.006098038057571644,
+                "shear_traction_max_GPa": 0.023176960619234955,
+                "mixed_mode_traction_p95_GPa": 1.0114507554967123,
+                "mixed_mode_traction_max_GPa": 1.0159826924178275
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3552,
+                "peel_tension_p95_GPa": 0.023581804972456964,
+                "peel_tension_max_GPa": 0.03599602963321699,
+                "normal_traction_mean_GPa": 0.02047213857078902,
+                "shear_traction_p95_GPa": 0.007940781056070833,
+                "shear_traction_max_GPa": 0.024098362696600168,
+                "mixed_mode_traction_p95_GPa": 0.026657323710207112,
+                "mixed_mode_traction_max_GPa": 0.042460180570566095
+              },
+              "1": {
+                "face_count": 544,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.13379524089263153,
+                "shear_traction_p95_GPa": 0.023195069420844254,
+                "shear_traction_max_GPa": 0.024200951910981556,
+                "mixed_mode_traction_p95_GPa": 0.023195069420844254,
+                "mixed_mode_traction_max_GPa": 0.024200951910981556
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.3924176257418257,
+              "principal_tension_max_GPa": 0.428785959049647,
+              "abs_shear_xz_p95_GPa": 0.25363012141958424,
+              "strain_energy_density_p95_MJ_m3": 2.5745331469680512
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.41072629820756146,
+              "principal_tension_max_GPa": 0.47652419141469365,
+              "abs_shear_xz_p95_GPa": 0.2612049660650698,
+              "strain_energy_density_p95_MJ_m3": 2.866830757950013
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 23610,
+                "peel_tension_p95_GPa": 0.33303651521404176,
+                "peel_tension_max_GPa": 0.3520826165583635,
+                "normal_traction_mean_GPa": 0.2342878660528842,
+                "shear_traction_p95_GPa": 0.2591483095982368,
+                "shear_traction_max_GPa": 0.2780796103282654,
+                "mixed_mode_traction_p95_GPa": 0.4180583682644229,
+                "mixed_mode_traction_max_GPa": 0.43460647233945493
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3552,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.4815519834302397,
+                "shear_traction_p95_GPa": 0.25369664437825185,
+                "shear_traction_max_GPa": 0.27159453451973703,
+                "mixed_mode_traction_p95_GPa": 0.25369664437825185,
+                "mixed_mode_traction_max_GPa": 0.27159453451973703
+              },
+              "1": {
+                "face_count": 544,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.6206072914513905,
+                "shear_traction_p95_GPa": 0.26609862235112974,
+                "shear_traction_max_GPa": 0.2806014216172856,
+                "mixed_mode_traction_p95_GPa": 0.26609862235112974,
+                "mixed_mode_traction_max_GPa": 0.2806014216172856
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "fine_pillars_4x4_LiF111",
+      "grid": 64,
+      "E_xyz_GPa": [
+        117.3296362976328,
+        117.32647287089573,
+        143.8397346512691
+      ],
+      "G_yz_xz_xy_GPa": [
+        38.66970391983908,
+        38.62093071319899,
+        45.13534087539493
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.5992119621947893,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.0112439602433998,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.0112561061453127,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.3288407108275826
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.849290312447192
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.014998541455239083,
+              "principal_tension_max_GPa": 0.03550354828210095,
+              "abs_shear_xz_p95_GPa": 0.003497218319516083,
+              "strain_energy_density_p95_MJ_m3": 3.4319652735309543
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.04206077956692511,
+              "principal_tension_max_GPa": 0.0706379837274908,
+              "abs_shear_xz_p95_GPa": 0.003235062609278202,
+              "strain_energy_density_p95_MJ_m3": 4.1457995927800715
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 29922,
+                "peel_tension_p95_GPa": 0.027725479927426744,
+                "peel_tension_max_GPa": 0.04211273356437751,
+                "normal_traction_mean_GPa": -0.060583925569675,
+                "shear_traction_p95_GPa": 0.011316871859399969,
+                "shear_traction_max_GPa": 0.025615487508787987,
+                "mixed_mode_traction_p95_GPa": 0.029010628195836264,
+                "mixed_mode_traction_max_GPa": 0.04216629463151925
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3584,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.9761833284392418,
+                "shear_traction_p95_GPa": 0.003482866182167642,
+                "shear_traction_max_GPa": 0.02482759117530888,
+                "mixed_mode_traction_p95_GPa": 0.003482866182167642,
+                "mixed_mode_traction_max_GPa": 0.02482759117530888
+              },
+              "1": {
+                "face_count": 512,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.1669159135182088,
+                "shear_traction_p95_GPa": 0.02368516710554246,
+                "shear_traction_max_GPa": 0.025248197905036487,
+                "mixed_mode_traction_p95_GPa": 0.02368516710554246,
+                "mixed_mode_traction_max_GPa": 0.025248197905036487
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.0052943216888144,
+              "principal_tension_max_GPa": 1.0173932817611009,
+              "abs_shear_xz_p95_GPa": 0.0026945842156727274,
+              "strain_energy_density_p95_MJ_m3": 5.99112242522455
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0141961493866076,
+              "principal_tension_max_GPa": 1.0268431084347494,
+              "abs_shear_xz_p95_GPa": 0.0026902314452006914,
+              "strain_energy_density_p95_MJ_m3": 6.158156619507016
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 29922,
+                "peel_tension_p95_GPa": 1.0112439602433998,
+                "peel_tension_max_GPa": 1.0166028999766015,
+                "normal_traction_mean_GPa": 0.9301289368162438,
+                "shear_traction_p95_GPa": 0.004917625856270244,
+                "shear_traction_max_GPa": 0.02390781391693035,
+                "mixed_mode_traction_p95_GPa": 1.0112561061453127,
+                "mixed_mode_traction_max_GPa": 1.0166031594747398
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3584,
+                "peel_tension_p95_GPa": 0.021354366713431314,
+                "peel_tension_max_GPa": 0.03720505826339926,
+                "normal_traction_mean_GPa": 0.019811945638803712,
+                "shear_traction_p95_GPa": 0.0033837952995060534,
+                "shear_traction_max_GPa": 0.02284353960797492,
+                "mixed_mode_traction_p95_GPa": 0.02136352904106903,
+                "mixed_mode_traction_max_GPa": 0.04239051356888058
+              },
+              "1": {
+                "face_count": 512,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.138792817661752,
+                "shear_traction_p95_GPa": 0.022753787001794493,
+                "shear_traction_max_GPa": 0.023916854793042387,
+                "mixed_mode_traction_p95_GPa": 0.022753787001794493,
+                "mixed_mode_traction_max_GPa": 0.023916854793042387
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.39025856408480425,
+              "principal_tension_max_GPa": 0.42302930137628,
+              "abs_shear_xz_p95_GPa": 0.2547227156017861,
+              "strain_energy_density_p95_MJ_m3": 2.558437413862033
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.4138330476224678,
+              "principal_tension_max_GPa": 0.4697533187975714,
+              "abs_shear_xz_p95_GPa": 0.26044922056008024,
+              "strain_energy_density_p95_MJ_m3": 2.8734295144452666
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 29922,
+                "peel_tension_p95_GPa": 0.3304509316248815,
+                "peel_tension_max_GPa": 0.3493003153973389,
+                "normal_traction_mean_GPa": 0.24873875605133394,
+                "shear_traction_p95_GPa": 0.2582118637878927,
+                "shear_traction_max_GPa": 0.27848659752641464,
+                "mixed_mode_traction_p95_GPa": 0.41848697732915546,
+                "mixed_mode_traction_max_GPa": 0.4319017292885069
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3584,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.4821428136063168,
+                "shear_traction_p95_GPa": 0.25470705500666635,
+                "shear_traction_max_GPa": 0.2733561680304152,
+                "mixed_mode_traction_p95_GPa": 0.25470705500666635,
+                "mixed_mode_traction_max_GPa": 0.2733561680304152
+              },
+              "1": {
+                "face_count": 512,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.6251318579725622,
+                "shear_traction_p95_GPa": 0.2672873412808737,
+                "shear_traction_max_GPa": 0.28083492233894636,
+                "mixed_mode_traction_p95_GPa": 0.2672873412808737,
+                "mixed_mode_traction_max_GPa": 0.28083492233894636
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "flared_funnel_8_LiF111",
+      "grid": 64,
+      "E_xyz_GPa": [
+        117.2693743856464,
+        117.27395224051664,
+        143.76421554587768
+      ],
+      "G_yz_xz_xy_GPa": [
+        38.653481328496504,
+        38.67517194289896,
+        45.24507356334807
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.5993727875668521,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.012573115997428,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.0125907526445685,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.3274454145208285
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.8473485387477186
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.020610982104930394,
+              "principal_tension_max_GPa": 0.050273146646270916,
+              "abs_shear_xz_p95_GPa": 0.008037847068166055,
+              "strain_energy_density_p95_MJ_m3": 3.551294719311452
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.05470656353147151,
+              "principal_tension_max_GPa": 0.08183892968613077,
+              "abs_shear_xz_p95_GPa": 0.013378304683611366,
+              "strain_energy_density_p95_MJ_m3": 4.322998488227217
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 35034,
+                "peel_tension_p95_GPa": 0.03087151491105257,
+                "peel_tension_max_GPa": 0.047487573573027526,
+                "normal_traction_mean_GPa": -0.2288901771643179,
+                "shear_traction_p95_GPa": 0.01575761085091067,
+                "shear_traction_max_GPa": 0.03465910314153313,
+                "mixed_mode_traction_p95_GPa": 0.03285492129082568,
+                "mixed_mode_traction_max_GPa": 0.05132430491282834
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3782,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.986083611320785,
+                "shear_traction_p95_GPa": 0.022963628874693876,
+                "shear_traction_max_GPa": 0.03619501290174006,
+                "mixed_mode_traction_p95_GPa": 0.022963628874693876,
+                "mixed_mode_traction_max_GPa": 0.03619501290174006
+              },
+              "1": {
+                "face_count": 314,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.1681194469279814,
+                "shear_traction_p95_GPa": 0.022656755480364048,
+                "shear_traction_max_GPa": 0.024911932462283133,
+                "mixed_mode_traction_p95_GPa": 0.022656755480364048,
+                "mixed_mode_traction_max_GPa": 0.024911932462283133
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.010100545903221,
+              "principal_tension_max_GPa": 1.0253508678131922,
+              "abs_shear_xz_p95_GPa": 0.006707162055089808,
+              "strain_energy_density_p95_MJ_m3": 6.026487339095274
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0208595067311248,
+              "principal_tension_max_GPa": 1.0372912411862247,
+              "abs_shear_xz_p95_GPa": 0.011541226618074338,
+              "strain_energy_density_p95_MJ_m3": 6.189160357054892
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 35034,
+                "peel_tension_p95_GPa": 1.012573115997428,
+                "peel_tension_max_GPa": 1.0224002119785771,
+                "normal_traction_mean_GPa": 0.7648403380606815,
+                "shear_traction_p95_GPa": 0.010811171261351813,
+                "shear_traction_max_GPa": 0.03370066815335972,
+                "mixed_mode_traction_p95_GPa": 1.0125907526445685,
+                "mixed_mode_traction_max_GPa": 1.0224799091873398
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3782,
+                "peel_tension_p95_GPa": 0.033206811124873406,
+                "peel_tension_max_GPa": 0.03775091466000708,
+                "normal_traction_mean_GPa": 0.01163239224839527,
+                "shear_traction_p95_GPa": 0.022471588690512044,
+                "shear_traction_max_GPa": 0.035550320930268955,
+                "mixed_mode_traction_p95_GPa": 0.033770504471813796,
+                "mixed_mode_traction_max_GPa": 0.042598502050619255
+              },
+              "1": {
+                "face_count": 314,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.14038180073475684,
+                "shear_traction_p95_GPa": 0.021708652717457425,
+                "shear_traction_max_GPa": 0.02354749548670855,
+                "mixed_mode_traction_p95_GPa": 0.021708652717457425,
+                "mixed_mode_traction_max_GPa": 0.02354749548670855
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.3929888007700157,
+              "principal_tension_max_GPa": 0.43852288178556925,
+              "abs_shear_xz_p95_GPa": 0.2556117488653216,
+              "strain_energy_density_p95_MJ_m3": 2.6054005326289302
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.4231920478682833,
+              "principal_tension_max_GPa": 0.48195041848400894,
+              "abs_shear_xz_p95_GPa": 0.26620311235483474,
+              "strain_energy_density_p95_MJ_m3": 2.9138165803254386
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 35034,
+                "peel_tension_p95_GPa": 0.3347539143411039,
+                "peel_tension_max_GPa": 0.3575970838831228,
+                "normal_traction_mean_GPa": 0.11501971336345872,
+                "shear_traction_p95_GPa": 0.2604425177347249,
+                "shear_traction_max_GPa": 0.2777578056638464,
+                "mixed_mode_traction_p95_GPa": 0.41622967561103874,
+                "mixed_mode_traction_max_GPa": 0.43954254752314437
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3782,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.48954899341948505,
+                "shear_traction_p95_GPa": 0.264999327703512,
+                "shear_traction_max_GPa": 0.2757120371177786,
+                "mixed_mode_traction_p95_GPa": 0.264999327703512,
+                "mixed_mode_traction_max_GPa": 0.2757120371177786
+              },
+              "1": {
+                "face_count": 314,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.6262105692587219,
+                "shear_traction_p95_GPa": 0.2752360882516393,
+                "shear_traction_max_GPa": 0.2821481982015672,
+                "mixed_mode_traction_p95_GPa": 0.2752360882516393,
+                "mixed_mode_traction_max_GPa": 0.2821481982015672
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "fine_flared_4x4_LiF111",
+      "grid": 64,
+      "E_xyz_GPa": [
+        117.38609626866399,
+        117.38689146382869,
+        143.7687408854086
+      ],
+      "G_yz_xz_xy_GPa": [
+        38.68848389143434,
+        38.64530668461459,
+        45.187488588011156
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.5993542908323751,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.013455209412295,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.0134870847974329,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.3262304873921864
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.8456577770551998
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.021170793555202065,
+              "principal_tension_max_GPa": 0.05050977271487728,
+              "abs_shear_xz_p95_GPa": 0.00786358246535114,
+              "strain_energy_density_p95_MJ_m3": 3.559800140308384
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.055513036687260015,
+              "principal_tension_max_GPa": 0.07565548480734985,
+              "abs_shear_xz_p95_GPa": 0.012073253853706155,
+              "strain_energy_density_p95_MJ_m3": 4.350795740261814
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 42648,
+                "peel_tension_p95_GPa": 0.03299095429178461,
+                "peel_tension_max_GPa": 0.05262733196819913,
+                "normal_traction_mean_GPa": -0.2101547516930269,
+                "shear_traction_p95_GPa": 0.014067415041181903,
+                "shear_traction_max_GPa": 0.03416008891833707,
+                "mixed_mode_traction_p95_GPa": 0.034649306156324965,
+                "mixed_mode_traction_max_GPa": 0.05433079521144044
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3796,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.9866313412901656,
+                "shear_traction_p95_GPa": 0.024335172328340184,
+                "shear_traction_max_GPa": 0.030002755375202635,
+                "mixed_mode_traction_p95_GPa": 0.024335172328340184,
+                "mixed_mode_traction_max_GPa": 0.030002755375202635
+              },
+              "1": {
+                "face_count": 300,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.1696172474670592,
+                "shear_traction_p95_GPa": 0.02340414496413767,
+                "shear_traction_max_GPa": 0.03541381437185843,
+                "mixed_mode_traction_p95_GPa": 0.02340414496413767,
+                "mixed_mode_traction_max_GPa": 0.03541381437185843
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.010394353648281,
+              "principal_tension_max_GPa": 1.0269285562217059,
+              "abs_shear_xz_p95_GPa": 0.006491367172679712,
+              "strain_energy_density_p95_MJ_m3": 6.02681588869729
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0209098228670679,
+              "principal_tension_max_GPa": 1.0319464537113545,
+              "abs_shear_xz_p95_GPa": 0.01021422748217897,
+              "strain_energy_density_p95_MJ_m3": 6.183492593618723
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 42648,
+                "peel_tension_p95_GPa": 1.013455209412295,
+                "peel_tension_max_GPa": 1.0232999892170342,
+                "normal_traction_mean_GPa": 0.7830413483887755,
+                "shear_traction_p95_GPa": 0.00982118490498199,
+                "shear_traction_max_GPa": 0.033150553883645004,
+                "mixed_mode_traction_p95_GPa": 1.0134870847974329,
+                "mixed_mode_traction_max_GPa": 1.0233409835919223
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3796,
+                "peel_tension_p95_GPa": 0.03378425337254571,
+                "peel_tension_max_GPa": 0.03893224824286288,
+                "normal_traction_mean_GPa": 0.011186644177814816,
+                "shear_traction_p95_GPa": 0.022795249248788924,
+                "shear_traction_max_GPa": 0.027638172549347313,
+                "mixed_mode_traction_p95_GPa": 0.03418658933508038,
+                "mixed_mode_traction_max_GPa": 0.04341115112434575
+              },
+              "1": {
+                "face_count": 300,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.1417935501212421,
+                "shear_traction_p95_GPa": 0.02109756388355246,
+                "shear_traction_max_GPa": 0.033512061861414935,
+                "mixed_mode_traction_p95_GPa": 0.02109756388355246,
+                "mixed_mode_traction_max_GPa": 0.033512061861414935
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.39132777885644277,
+              "principal_tension_max_GPa": 0.429816941459656,
+              "abs_shear_xz_p95_GPa": 0.2564294913835091,
+              "strain_energy_density_p95_MJ_m3": 2.5924124473330648
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.420238100220752,
+              "principal_tension_max_GPa": 0.47456129044901674,
+              "abs_shear_xz_p95_GPa": 0.2657548606787423,
+              "strain_energy_density_p95_MJ_m3": 2.922420861282886
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 42648,
+                "peel_tension_p95_GPa": 0.33140826136869217,
+                "peel_tension_max_GPa": 0.3503010712361877,
+                "normal_traction_mean_GPa": 0.12985022080673325,
+                "shear_traction_p95_GPa": 0.2606678244517086,
+                "shear_traction_max_GPa": 0.27922839951152195,
+                "mixed_mode_traction_p95_GPa": 0.41585671676412284,
+                "mixed_mode_traction_max_GPa": 0.43683044593162523
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3796,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.4899462805419307,
+                "shear_traction_p95_GPa": 0.2679052335203823,
+                "shear_traction_max_GPa": 0.2790881499332655,
+                "mixed_mode_traction_p95_GPa": 0.2679052335203823,
+                "mixed_mode_traction_max_GPa": 0.2790881499332655
+              },
+              "1": {
+                "face_count": 300,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.6275140872611374,
+                "shear_traction_p95_GPa": 0.2735304912276482,
+                "shear_traction_max_GPa": 0.276996779130722,
+                "mixed_mode_traction_p95_GPa": 0.2735304912276482,
+                "mixed_mode_traction_max_GPa": 0.276996779130722
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "hourglass_dual_flared_4x4_LiF111",
+      "grid": 64,
+      "E_xyz_GPa": [
+        117.36840305616572,
+        117.36633756006714,
+        143.7892045785108
+      ],
+      "G_yz_xz_xy_GPa": [
+        38.68255527605895,
+        38.63544434145795,
+        45.16646002941548
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.5993055716677711,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.0120427280710889,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.0120645334845775,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.3279866727079397
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.8481017844255505
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.0196789214572836,
+              "principal_tension_max_GPa": 0.05066994860664664,
+              "abs_shear_xz_p95_GPa": 0.00814569357431917,
+              "strain_energy_density_p95_MJ_m3": 3.5275090404233214
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.050068011253134495,
+              "principal_tension_max_GPa": 0.07190276584059241,
+              "abs_shear_xz_p95_GPa": 0.009181854910661888,
+              "strain_energy_density_p95_MJ_m3": 4.315844453714347
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 0.030471778210887885,
+                "peel_tension_max_GPa": 0.047320387765982415,
+                "normal_traction_mean_GPa": -0.1630342016393388,
+                "shear_traction_p95_GPa": 0.013780997922205504,
+                "shear_traction_max_GPa": 0.02478880213258196,
+                "mixed_mode_traction_p95_GPa": 0.03204255461738714,
+                "mixed_mode_traction_max_GPa": 0.04815011780865687
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.9605796961447087,
+                "shear_traction_p95_GPa": 0.01741692250820472,
+                "shear_traction_max_GPa": 0.022301992056868464,
+                "mixed_mode_traction_p95_GPa": 0.01741692250820472,
+                "mixed_mode_traction_max_GPa": 0.022301992056868464
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.1290418206018609,
+                "shear_traction_p95_GPa": 0.020765897284931965,
+                "shear_traction_max_GPa": 0.030350181448073464,
+                "mixed_mode_traction_p95_GPa": 0.020765897284931965,
+                "mixed_mode_traction_max_GPa": 0.030350181448073464
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.0092047481880961,
+              "principal_tension_max_GPa": 1.026725809457182,
+              "abs_shear_xz_p95_GPa": 0.00669693223979428,
+              "strain_energy_density_p95_MJ_m3": 6.019204533482585
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0181429082648121,
+              "principal_tension_max_GPa": 1.0320800204702205,
+              "abs_shear_xz_p95_GPa": 0.007781497981328923,
+              "strain_energy_density_p95_MJ_m3": 6.17090865298195
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 1.0120427280710889,
+                "peel_tension_max_GPa": 1.0202506883263334,
+                "normal_traction_mean_GPa": 0.8293215440690132,
+                "shear_traction_p95_GPa": 0.008591489900517675,
+                "shear_traction_max_GPa": 0.024344665109456865,
+                "mixed_mode_traction_p95_GPa": 1.0120645334845775,
+                "mixed_mode_traction_max_GPa": 1.0203868334080104
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.04316399316995726,
+                "peel_tension_max_GPa": 0.06680653873542228,
+                "normal_traction_mean_GPa": 0.0329772778284289,
+                "shear_traction_p95_GPa": 0.016304973831264738,
+                "shear_traction_max_GPa": 0.02105586145990146,
+                "mixed_mode_traction_p95_GPa": 0.04333479226999898,
+                "mixed_mode_traction_max_GPa": 0.0685471103434055
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.10786629005686293,
+                "shear_traction_p95_GPa": 0.020578047838156477,
+                "shear_traction_max_GPa": 0.02958781268847064,
+                "mixed_mode_traction_p95_GPa": 0.020578047838156477,
+                "mixed_mode_traction_max_GPa": 0.02958781268847064
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.3913535694985435,
+              "principal_tension_max_GPa": 0.43128855046188475,
+              "abs_shear_xz_p95_GPa": 0.2565599569983662,
+              "strain_energy_density_p95_MJ_m3": 2.579872620927886
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.416901873837108,
+              "principal_tension_max_GPa": 0.47256933770798787,
+              "abs_shear_xz_p95_GPa": 0.26414656935613623,
+              "strain_energy_density_p95_MJ_m3": 2.9046867916177144
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 0.33247048458150325,
+                "peel_tension_max_GPa": 0.3491077232615774,
+                "normal_traction_mean_GPa": 0.1671924979481666,
+                "shear_traction_p95_GPa": 0.2606769987430884,
+                "shear_traction_max_GPa": 0.27646520133307406,
+                "mixed_mode_traction_p95_GPa": 0.41711870785737676,
+                "mixed_mode_traction_max_GPa": 0.43339490974478967
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.4703746820880443,
+                "shear_traction_p95_GPa": 0.2577759345485607,
+                "shear_traction_max_GPa": 0.2717600105209601,
+                "mixed_mode_traction_p95_GPa": 0.2577759345485607,
+                "mixed_mode_traction_max_GPa": 0.2717600105209601
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.5969514897175702,
+                "shear_traction_p95_GPa": 0.2696096749738558,
+                "shear_traction_max_GPa": 0.28048801123197475,
+                "mixed_mode_traction_p95_GPa": 0.2696096749738558,
+                "mixed_mode_traction_max_GPa": 0.28048801123197475
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "hourglass_dual_flared_4x4_LiF_VRH",
+      "grid": 64,
+      "E_xyz_GPa": [
+        112.95951930809292,
+        112.96706508148152,
+        121.60024225533559
+      ],
+      "G_yz_xz_xy_GPa": [
+        46.203324268335166,
+        46.20359609145451,
+        45.08105982700026
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.6636086612697655,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.05771103443473,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.057855560097245,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.4068224164078789
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.9578140892269824
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.0481146153578538,
+              "principal_tension_max_GPa": 0.11817699562054132,
+              "abs_shear_xz_p95_GPa": 0.017613301669285014,
+              "strain_energy_density_p95_MJ_m3": 4.202032763769607
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.1233116396512812,
+              "principal_tension_max_GPa": 0.17674569591191275,
+              "abs_shear_xz_p95_GPa": 0.019840856704533682,
+              "strain_energy_density_p95_MJ_m3": 6.259565171272369
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 0.07585018968653436,
+                "peel_tension_max_GPa": 0.11721812490876962,
+                "normal_traction_mean_GPa": -0.15307952265174696,
+                "shear_traction_p95_GPa": 0.03181948879056683,
+                "shear_traction_max_GPa": 0.05620774254807822,
+                "mixed_mode_traction_p95_GPa": 0.07917318606176676,
+                "mixed_mode_traction_max_GPa": 0.11926180839478687
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.9167416135700526,
+                "shear_traction_p95_GPa": 0.0393576268496952,
+                "shear_traction_max_GPa": 0.052123438156528284,
+                "mixed_mode_traction_p95_GPa": 0.0393576268496952,
+                "mixed_mode_traction_max_GPa": 0.052123438156528284
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.273254431878062,
+                "shear_traction_p95_GPa": 0.0421482430687375,
+                "shear_traction_max_GPa": 0.06335226084267899,
+                "mixed_mode_traction_p95_GPa": 0.0421482430687375,
+                "mixed_mode_traction_max_GPa": 0.06335226084267899
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.0378530671460557,
+              "principal_tension_max_GPa": 1.0958439746556836,
+              "abs_shear_xz_p95_GPa": 0.0163296802210279,
+              "strain_energy_density_p95_MJ_m3": 6.749215504633948
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0918751067270231,
+              "principal_tension_max_GPa": 1.133378614854982,
+              "abs_shear_xz_p95_GPa": 0.01843088709901498,
+              "strain_energy_density_p95_MJ_m3": 7.334984268072258
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 1.05771103443473,
+                "peel_tension_max_GPa": 1.090394542652684,
+                "normal_traction_mean_GPa": 0.8395083808446719,
+                "shear_traction_p95_GPa": 0.02534817982556197,
+                "shear_traction_max_GPa": 0.05538403805494009,
+                "mixed_mode_traction_p95_GPa": 1.057855560097245,
+                "mixed_mode_traction_max_GPa": 1.0905178301766931
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.1011625323473231,
+                "peel_tension_max_GPa": 0.15066927258731716,
+                "normal_traction_mean_GPa": 0.07713564444817729,
+                "shear_traction_p95_GPa": 0.03799695863834689,
+                "shear_traction_max_GPa": 0.050560562166322535,
+                "mixed_mode_traction_p95_GPa": 0.10158144719056617,
+                "mixed_mode_traction_max_GPa": 0.15483799773295073
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.2530049336629439,
+                "shear_traction_p95_GPa": 0.0421352922393989,
+                "shear_traction_max_GPa": 0.06257389918238566,
+                "mixed_mode_traction_p95_GPa": 0.0421352922393989,
+                "mixed_mode_traction_max_GPa": 0.06257389918238566
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.399930290767978,
+              "principal_tension_max_GPa": 0.4753266480876991,
+              "abs_shear_xz_p95_GPa": 0.26419799669962346,
+              "strain_energy_density_p95_MJ_m3": 2.8328186950668264
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.4287247418284173,
+              "principal_tension_max_GPa": 0.4915628687406652,
+              "abs_shear_xz_p95_GPa": 0.2470442748825637,
+              "strain_energy_density_p95_MJ_m3": 3.771147867213409
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 0.35507394806980214,
+                "peel_tension_max_GPa": 0.38723081498704515,
+                "normal_traction_mean_GPa": 0.17531990783946189,
+                "shear_traction_p95_GPa": 0.2507718307898813,
+                "shear_traction_max_GPa": 0.27740842009274524,
+                "mixed_mode_traction_p95_GPa": 0.4231891192247422,
+                "mixed_mode_traction_max_GPa": 0.4653451421591203
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.43529667888697293,
+                "shear_traction_p95_GPa": 0.2692128711642305,
+                "shear_traction_max_GPa": 0.28786397008883075,
+                "mixed_mode_traction_p95_GPa": 0.2692128711642305,
+                "mixed_mode_traction_max_GPa": 0.28786397008883075
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.7123192115012794,
+                "shear_traction_p95_GPa": 0.2583813311934127,
+                "shear_traction_max_GPa": 0.281817946265622,
+                "mixed_mode_traction_p95_GPa": 0.2583813311934127,
+                "mixed_mode_traction_max_GPa": 0.281817946265622
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "hourglass_dual_flared_4x4_LiF_001",
+      "grid": 64,
+      "E_xyz_GPa": [
+        86.09884314209667,
+        86.09679688916194,
+        94.42064935276547
+      ],
+      "G_yz_xz_xy_GPa": [
+        57.66508266596633,
+        57.668417769282165,
+        55.97466622156396
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.7833851306731251,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.136474459940378,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.1371583283807885,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.5449271120786818
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 2.1500084385771214
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.09873021118368086,
+              "principal_tension_max_GPa": 0.2606112475044965,
+              "abs_shear_xz_p95_GPa": 0.038295398722474526,
+              "strain_energy_density_p95_MJ_m3": 5.397136182398049
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.2568118326163127,
+              "principal_tension_max_GPa": 0.36762261371148514,
+              "abs_shear_xz_p95_GPa": 0.040438650629301263,
+              "strain_energy_density_p95_MJ_m3": 10.882234264403646
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 0.15242149294263163,
+                "peel_tension_max_GPa": 0.24051852819134434,
+                "normal_traction_mean_GPa": -0.14096936367460758,
+                "shear_traction_p95_GPa": 0.07110464389943971,
+                "shear_traction_max_GPa": 0.12865072094689006,
+                "mixed_mode_traction_p95_GPa": 0.16047660110499573,
+                "mixed_mode_traction_max_GPa": 0.2449153424241633
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.8365212553147287,
+                "shear_traction_p95_GPa": 0.08509660075618151,
+                "shear_traction_max_GPa": 0.11673431289018907,
+                "mixed_mode_traction_p95_GPa": 0.08509660075618151,
+                "mixed_mode_traction_max_GPa": 0.11673431289018907
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.5384244312256157,
+                "shear_traction_p95_GPa": 0.08271035051770549,
+                "shear_traction_max_GPa": 0.12725826335658103,
+                "mixed_mode_traction_p95_GPa": 0.08271035051770549,
+                "mixed_mode_traction_max_GPa": 0.12725826335658103
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.0897781982306634,
+              "principal_tension_max_GPa": 1.2382683857739902,
+              "abs_shear_xz_p95_GPa": 0.0369151340136074,
+              "strain_energy_density_p95_MJ_m3": 8.133919650715077
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.2269558850912505,
+              "principal_tension_max_GPa": 1.3334558716815121,
+              "abs_shear_xz_p95_GPa": 0.039029176858664597,
+              "strain_energy_density_p95_MJ_m3": 10.28260057416802
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 1.136474459940378,
+                "peel_tension_max_GPa": 1.216037414615764,
+                "normal_traction_mean_GPa": 0.852739779720884,
+                "shear_traction_p95_GPa": 0.06388170285453969,
+                "shear_traction_max_GPa": 0.12755528413588813,
+                "mixed_mode_traction_p95_GPa": 1.1371583283807885,
+                "mixed_mode_traction_max_GPa": 1.2166979807606968
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.2074267975934392,
+                "peel_tension_max_GPa": 0.28489050390895954,
+                "normal_traction_mean_GPa": 0.15785656278004767,
+                "shear_traction_p95_GPa": 0.08449493254857032,
+                "shear_traction_max_GPa": 0.11563090934271271,
+                "mixed_mode_traction_p95_GPa": 0.20905404472385464,
+                "mixed_mode_traction_max_GPa": 0.29916339440706163
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.5196685162815801,
+                "shear_traction_p95_GPa": 0.08278036211815971,
+                "shear_traction_max_GPa": 0.12642398260005536,
+                "mixed_mode_traction_p95_GPa": 0.08278036211815971,
+                "mixed_mode_traction_max_GPa": 0.12642398260005536
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.4391930738795672,
+              "principal_tension_max_GPa": 0.5966407085518061,
+              "abs_shear_xz_p95_GPa": 0.28630224131780757,
+              "strain_energy_density_p95_MJ_m3": 3.4357542664628835
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.5146240992523877,
+              "principal_tension_max_GPa": 0.6463777655120313,
+              "abs_shear_xz_p95_GPa": 0.23401586062021,
+              "strain_energy_density_p95_MJ_m3": 6.161804144845957
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 37776,
+                "peel_tension_p95_GPa": 0.4172303475521008,
+                "peel_tension_max_GPa": 0.4888109894062193,
+                "normal_traction_mean_GPa": 0.1853536486546045,
+                "shear_traction_p95_GPa": 0.24969970711537198,
+                "shear_traction_max_GPa": 0.3081894413258779,
+                "mixed_mode_traction_p95_GPa": 0.4632458207111765,
+                "mixed_mode_traction_max_GPa": 0.5599042899788184
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.3710624133395901,
+                "shear_traction_p95_GPa": 0.2995882675254648,
+                "shear_traction_max_GPa": 0.3519169529437062,
+                "mixed_mode_traction_p95_GPa": 0.2995882675254648,
+                "mixed_mode_traction_max_GPa": 0.3519169529437062
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.9246232060602331,
+                "shear_traction_p95_GPa": 0.25652513071787164,
+                "shear_traction_max_GPa": 0.3080088753391037,
+                "mixed_mode_traction_p95_GPa": 0.25652513071787164,
+                "mixed_mode_traction_max_GPa": 0.3080088753391037
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "blueprint": "hourglass_coreshell_SG31_6p25_LiF111",
+      "grid": 64,
+      "E_xyz_GPa": [
+        116.82008836173837,
+        116.82635162349288,
+        141.72433332148168
+      ],
+      "G_yz_xz_xy_GPa": [
+        39.0431534686386,
+        38.95769785866884,
+        45.01046204895195
+      ],
+      "biaxial_strain_at_1GPa_pct": 0.6037496917753151,
+      "governing_heterophase_pair_in_breathing": "0_1",
+      "biaxial_peel_p95_GPa_at_1GPa": 1.0256748898489831,
+      "biaxial_mixed_traction_p95_GPa_at_1GPa": 1.025836854010732,
+      "griffith_debonding_limits_a0_5nm": {
+        "Wsep_0p632_J_m2_LiF_bound": {
+          "critical_mixed_traction_GPa": 2.242609239636699,
+          "critical_biaxial_strain_pct": 1.3198732643592135
+        },
+        "Wsep_1p224_J_m2_betaLi3N_bound": {
+          "critical_mixed_traction_GPa": 3.1209425687160595,
+          "critical_biaxial_strain_pct": 1.836810703908546
+        }
+      },
+      "load_cases": {
+        "plating_compression_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.0,
+            0.0,
+            -1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.03170981733340804,
+              "principal_tension_max_GPa": 0.12512865425600972,
+              "abs_shear_xz_p95_GPa": 0.01207852705642865,
+              "strain_energy_density_p95_MJ_m3": 3.6777515201021895
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.07296043236880786,
+              "principal_tension_max_GPa": 0.15185599393429722,
+              "abs_shear_xz_p95_GPa": 0.01641472870107407,
+              "strain_energy_density_p95_MJ_m3": 4.61463247666379
+            },
+            "2": {
+              "principal_tension_p95_GPa": 0.008382795280603464,
+              "principal_tension_max_GPa": 0.045496099321046146,
+              "abs_shear_xz_p95_GPa": 0.02216270935032448,
+              "strain_energy_density_p95_MJ_m3": 3.6570558287070787
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 23877,
+                "peel_tension_p95_GPa": 0.0483292989638502,
+                "peel_tension_max_GPa": 0.09418885065160501,
+                "normal_traction_mean_GPa": -0.19335423794684364,
+                "shear_traction_p95_GPa": 0.02475395201382493,
+                "shear_traction_max_GPa": 0.052795519640787394,
+                "mixed_mode_traction_p95_GPa": 0.052017506315545636,
+                "mixed_mode_traction_max_GPa": 0.09494207427679656
+              },
+              "0_2": {
+                "face_count": 23050,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.04813746908652754,
+                "normal_traction_mean_GPa": -0.12190935242610464,
+                "shear_traction_p95_GPa": 0.02913775071748199,
+                "shear_traction_max_GPa": 0.04833010584439255,
+                "mixed_mode_traction_p95_GPa": 0.029630269318053785,
+                "mixed_mode_traction_max_GPa": 0.04999374580618916
+              },
+              "1_2": {
+                "face_count": 13899,
+                "peel_tension_p95_GPa": 0.011880480745039794,
+                "peel_tension_max_GPa": 0.05558315335687558,
+                "normal_traction_mean_GPa": -0.10979086713970905,
+                "shear_traction_p95_GPa": 0.03220796959213807,
+                "shear_traction_max_GPa": 0.04877100472965794,
+                "mixed_mode_traction_p95_GPa": 0.033952055942752614,
+                "mixed_mode_traction_max_GPa": 0.057778139561892455
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.965713394608821,
+                "shear_traction_p95_GPa": 0.019503208918514096,
+                "shear_traction_max_GPa": 0.036011130106399565,
+                "mixed_mode_traction_p95_GPa": 0.019503208918514096,
+                "mixed_mode_traction_max_GPa": 0.036011130106399565
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -1.1124358439936042,
+                "shear_traction_p95_GPa": 0.039678494440111185,
+                "shear_traction_max_GPa": 0.0490932641876277,
+                "mixed_mode_traction_p95_GPa": 0.039678494440111185,
+                "mixed_mode_traction_max_GPa": 0.0490932641876277
+              }
+            }
+          }
+        },
+        "biaxial_breathing_tension_1GPa": {
+          "macroscopic_stress_Voigt_GPa": [
+            1.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 1.0198891134277273,
+              "principal_tension_max_GPa": 1.0878391254342308,
+              "abs_shear_xz_p95_GPa": 0.011375715519246266,
+              "strain_energy_density_p95_MJ_m3": 6.130709728743039
+            },
+            "1": {
+              "principal_tension_p95_GPa": 1.0365815720995748,
+              "principal_tension_max_GPa": 1.088724265240495,
+              "abs_shear_xz_p95_GPa": 0.016356483782117015,
+              "strain_energy_density_p95_MJ_m3": 6.345185208572315
+            },
+            "2": {
+              "principal_tension_p95_GPa": 1.003811622267985,
+              "principal_tension_max_GPa": 1.042484684929407,
+              "abs_shear_xz_p95_GPa": 0.022611471249355097,
+              "strain_energy_density_p95_MJ_m3": 6.101209661932924
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 23877,
+                "peel_tension_p95_GPa": 1.0256748898489831,
+                "peel_tension_max_GPa": 1.0589179544163758,
+                "normal_traction_mean_GPa": 0.796090820201482,
+                "shear_traction_p95_GPa": 0.01866808843412322,
+                "shear_traction_max_GPa": 0.04929326812463342,
+                "mixed_mode_traction_p95_GPa": 1.025836854010732,
+                "mixed_mode_traction_max_GPa": 1.0589857689496758
+              },
+              "0_2": {
+                "face_count": 23050,
+                "peel_tension_p95_GPa": 0.9988270360031083,
+                "peel_tension_max_GPa": 1.0391436781830437,
+                "normal_traction_mean_GPa": 0.888339181160034,
+                "shear_traction_p95_GPa": 0.024638515033166154,
+                "shear_traction_max_GPa": 0.04589027946177748,
+                "mixed_mode_traction_p95_GPa": 0.9989125457432436,
+                "mixed_mode_traction_max_GPa": 1.0392047957622486
+              },
+              "1_2": {
+                "face_count": 13899,
+                "peel_tension_p95_GPa": 1.0051102750588967,
+                "peel_tension_max_GPa": 1.0319613235506013,
+                "normal_traction_mean_GPa": 0.8905791690897631,
+                "shear_traction_p95_GPa": 0.021250720554652127,
+                "shear_traction_max_GPa": 0.056098898936194186,
+                "mixed_mode_traction_p95_GPa": 1.0052038842139874,
+                "mixed_mode_traction_max_GPa": 1.0319777930032936
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.04079976382860792,
+                "peel_tension_max_GPa": 0.06243843288626877,
+                "normal_traction_mean_GPa": 0.027293688074966325,
+                "shear_traction_p95_GPa": 0.017704608317859298,
+                "shear_traction_max_GPa": 0.04160939872835033,
+                "mixed_mode_traction_p95_GPa": 0.04151522087140687,
+                "mixed_mode_traction_max_GPa": 0.07144935669875885
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.048065964400614815,
+                "peel_tension_max_GPa": 0.07140574592205119,
+                "normal_traction_mean_GPa": -0.08944093966244192,
+                "shear_traction_p95_GPa": 0.046920767746833285,
+                "shear_traction_max_GPa": 0.05574228277629528,
+                "mixed_mode_traction_p95_GPa": 0.05105327181789001,
+                "mixed_mode_traction_max_GPa": 0.07226771154301245
+              }
+            }
+          }
+        },
+        "combined_mound_compression_stretch_shear": {
+          "macroscopic_stress_Voigt_GPa": [
+            0.3,
+            0.3,
+            -0.5,
+            0.0,
+            0.25,
+            0.0
+          ],
+          "phase_stress_metrics": {
+            "0": {
+              "principal_tension_p95_GPa": 0.3997060036785271,
+              "principal_tension_max_GPa": 0.4798219139226473,
+              "abs_shear_xz_p95_GPa": 0.2594395619372234,
+              "strain_energy_density_p95_MJ_m3": 2.6544202773048693
+            },
+            "1": {
+              "principal_tension_p95_GPa": 0.42115006174099856,
+              "principal_tension_max_GPa": 0.48546533684864424,
+              "abs_shear_xz_p95_GPa": 0.26628331809727546,
+              "strain_energy_density_p95_MJ_m3": 3.0235122564114065
+            },
+            "2": {
+              "principal_tension_p95_GPa": 0.40057269107619303,
+              "principal_tension_max_GPa": 0.44909899150320565,
+              "abs_shear_xz_p95_GPa": 0.279623978383758,
+              "strain_energy_density_p95_MJ_m3": 2.6058105191097027
+            }
+          },
+          "interfacial_debonding": {
+            "heterophase_pairs": {
+              "0_1": {
+                "face_count": 23877,
+                "peel_tension_p95_GPa": 0.3422902421219115,
+                "peel_tension_max_GPa": 0.3656365617279217,
+                "normal_traction_mean_GPa": 0.14197802884617952,
+                "shear_traction_p95_GPa": 0.26327130265735543,
+                "shear_traction_max_GPa": 0.2894541990991484,
+                "mixed_mode_traction_p95_GPa": 0.4219687520886576,
+                "mixed_mode_traction_max_GPa": 0.4540585364008483
+              },
+              "0_2": {
+                "face_count": 23050,
+                "peel_tension_p95_GPa": 0.307947217409047,
+                "peel_tension_max_GPa": 0.34414480983664,
+                "normal_traction_mean_GPa": 0.20553271458963632,
+                "shear_traction_p95_GPa": 0.27129312616394263,
+                "shear_traction_max_GPa": 0.2929399796084567,
+                "mixed_mode_traction_p95_GPa": 0.39977770634044985,
+                "mixed_mode_traction_max_GPa": 0.4255970378382202
+              },
+              "1_2": {
+                "face_count": 13899,
+                "peel_tension_p95_GPa": 0.3120927894099771,
+                "peel_tension_max_GPa": 0.3436406879940097,
+                "normal_traction_mean_GPa": 0.21225770352753048,
+                "shear_traction_p95_GPa": 0.26905592938593287,
+                "shear_traction_max_GPa": 0.2991957998004761,
+                "mixed_mode_traction_p95_GPa": 0.4026150159283582,
+                "mixed_mode_traction_max_GPa": 0.43776114278191997
+              }
+            },
+            "bottom_z0_by_phase": {
+              "0": {
+                "face_count": 3136,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.4746630506804225,
+                "shear_traction_p95_GPa": 0.2582885855572154,
+                "shear_traction_max_GPa": 0.29126273791962687,
+                "mixed_mode_traction_p95_GPa": 0.2582885855572154,
+                "mixed_mode_traction_max_GPa": 0.29126273791962687
+              },
+              "1": {
+                "face_count": 960,
+                "peel_tension_p95_GPa": 0.0,
+                "peel_tension_max_GPa": 0.0,
+                "normal_traction_mean_GPa": -0.5830681293688158,
+                "shear_traction_p95_GPa": 0.27329471224701596,
+                "shear_traction_max_GPa": 0.2980958361649451,
+                "mixed_mode_traction_p95_GPa": 0.27329471224701596,
+                "mixed_mode_traction_max_GPa": 0.2980958361649451
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

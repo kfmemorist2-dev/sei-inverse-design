@@ -1,0 +1,19 @@
+{
+  "url": "https://aflow.org/API/optimade/v1/structures?filter=elements+HAS+ALL+%22Li%22%2C+%22O%22%2C+%22S%22+AND+nelements%3D3&page_limit=100",
+  "status_code": 200,
+  "bytes": 12478,
+  "sha256": "e3718dd78e6d0fef8062d2433a80797ebbde59b01265b62d484a65df9b3edf1d",
+  "retrieved_utc": "2026-11-07T04:47:24.680200+00:00",
+  "valid_structure_response": true,
+  "returned_records": 7,
+  "more_data_available": false,
+  "formulas": [
+    "Li2O4S",
+    "Li2O4S",
+    "Li2O4S",
+    "Li2O4S",
+    "Li2O7S2",
+    "LiO3S",
+    "Li2O4S"
+  ]
+}

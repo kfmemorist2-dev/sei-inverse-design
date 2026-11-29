@@ -1,0 +1,10 @@
+{
+  "params": {
+    "formula": "H Li O",
+    "format": "json"
+  },
+  "sha256": "b2b43a992ca5796306dc0f8a4e8b22742b2fe3af429034f322715df7c81731d9",
+  "kind": "live_API",
+  "url": "https://cod.psdi.ac.uk/result?formula=H+Li+O&format=json",
+  "retrieved_utc": "2026-11-06T12:56:09.209302+00:00"
+}
