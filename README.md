@@ -161,7 +161,22 @@ To guarantee 100% bit-level *ab initio* reproducibility, `00_POTCAR_FULL_PROVENA
 
 ---
 
-## 7. License & Data Availability
+## 7. License, Data Availability & Citation
 
 - **Source Code (`https://github.com/kfmemorist2-dev/sei-inverse-design`)**: Released under the [MIT License](LICENSE).
-- **Raw Datasets (`https://doi.org/10.5281/zenodo.24719156`)**: Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+- **Open-Access Categorized Raw Datasets (`4.59 GB`, `13` Files)**: Permanently archived on Zenodo under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/):
+  - **Version v1.0.0 DOI**: [`10.5281/zenodo.24719156`](https://doi.org/10.5281/zenodo.24719156) ([`https://zenodo.org/records/24719156`](https://zenodo.org/records/24719156))
+  - **Concept DOI (all versions)**: [`10.5281/zenodo.24719154`](https://doi.org/10.5281/zenodo.24719154)
+
+```bibtex
+@dataset{sei_inverse_design_dataset_2026,
+  author       = {{SEI Inverse Design Consortium}},
+  title        = {{Multiscale Inverse Design of Lithium-Metal Solid Electrolyte Interphases (SEI): Complete Categorized Raw VASP DFT, 64^3 3D Electro-Chemo-Mechanical Continuum, Inverse Generation, and Electrolyte Solvation MD Datasets}},
+  year         = {2026},
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.24719156},
+  url          = {https://doi.org/10.5281/zenodo.24719156}
+}
+```
+
