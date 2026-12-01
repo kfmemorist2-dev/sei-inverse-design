@@ -1,0 +1,1662 @@
+{
+  "total_files": 132763,
+  "directories": {
+    "_install_venv_rxn.sh": {
+      "file_count": 1,
+      "total_bytes": 842,
+      "sample_paths": [
+        "_install_venv_rxn.sh"
+      ]
+    },
+    "_install_venv_rxn_launch.out": {
+      "file_count": 1,
+      "total_bytes": 0,
+      "sample_paths": [
+        "_install_venv_rxn_launch.out"
+      ]
+    },
+    "sei.py": {
+      "file_count": 1,
+      "total_bytes": 2828,
+      "sample_paths": [
+        "sei.py"
+      ]
+    },
+    "campaigns/Ag2S_restart_comparison_GPU_v1": {
+      "file_count": 9,
+      "total_bytes": 1321854,
+      "sample_paths": [
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1509708/job_200120/POTCAR",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1509708/job_200120/executed_driver.py",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1509708/job_200120/status.json",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1509710/job_200121/POTCAR",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1509710/job_200121/executed_driver.py",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1509710/job_200121/status.json",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1544685/job_200039/POTCAR",
+        "campaigns/Ag2S_restart_comparison_GPU_v1/Ag2S_COD_1544685/job_200039/executed_driver.py"
+      ]
+    },
+    "campaigns/Ag2S_restart_comparison_GPU_v1_py39": {
+      "file_count": 519,
+      "total_bytes": 46198223,
+      "sample_paths": [
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/POTCAR",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/executed_driver.py",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/partial_result.json",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/result.json",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/status.json",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/baseline_static/CHG",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/baseline_static/CHGCAR",
+        "campaigns/Ag2S_restart_comparison_GPU_v1_py39/Ag2S_COD_1509708/job_200246/baseline_static/CONTCAR"
+      ]
+    },
+    "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1": {
+      "file_count": 72,
+      "total_bytes": 24940306,
+      "sample_paths": [
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/POTCAR",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/executed_driver.py",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/result.json",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/static/CHG",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/static/CHGCAR",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/static/CONTCAR",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/static/DOSCAR",
+        "campaigns/AgF_PBE_on_HSE_parent_shear_GPU_v1/HSE_parent_0/job_200127/static/EIGENVAL"
+      ]
+    },
+    "campaigns/AgF_PBE_shear_controls_GPU_v1": {
+      "file_count": 264,
+      "total_bytes": 110338743,
+      "sample_paths": [
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/POTCAR",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/executed_driver.py",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/result.json",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/static/CHG",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/static/CHGCAR",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/static/CONTCAR",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/static/DOSCAR",
+        "campaigns/AgF_PBE_shear_controls_GPU_v1/cutoff_0/job_196048/static/EIGENVAL"
+      ]
+    },
+    "campaigns/CuF2_power_recovery_20261124": {
+      "file_count": 1144,
+      "total_bytes": 214256308,
+      "sample_paths": [
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/POTCAR",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/executed_driver.py",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/frozen_manifest.json",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/partial_result.json",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/paw_metadata.json",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/status.json",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/relax_chunk_021/CHG",
+        "campaigns/CuF2_power_recovery_20261124/CuF2_COD_1533167_nonspin/job_200400/relax_chunk_021/CHGCAR"
+      ]
+    },
+    "campaigns/GPU_backend_parity_v1": {
+      "file_count": 84,
+      "total_bytes": 3534415,
+      "sample_paths": [
+        "campaigns/GPU_backend_parity_v1/job_194785/OpenACC_kernel_proof.txt",
+        "campaigns/GPU_backend_parity_v1/job_194785/paper_ENCUT650_bulk/INCAR",
+        "campaigns/GPU_backend_parity_v1/job_194785/paper_ENCUT650_bulk/KPOINTS",
+        "campaigns/GPU_backend_parity_v1/job_194785/paper_ENCUT650_bulk/POSCAR",
+        "campaigns/GPU_backend_parity_v1/job_194785/paper_ENCUT650_bulk/POTCAR",
+        "campaigns/GPU_backend_parity_v1/job_194785/paper_ENCUT650_bulk/vasp.stdout",
+        "campaigns/GPU_backend_parity_v1/job_194788/OpenACC_kernel_proof.txt",
+        "campaigns/GPU_backend_parity_v1/job_194788/paper_ENCUT650_bulk/INCAR"
+      ]
+    },
+    "campaigns/GPU_migration_resume_v1": {
+      "file_count": 180,
+      "total_bytes": 7594112,
+      "sample_paths": [
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/CHG",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/CHGCAR",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/CONTCAR",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/DOSCAR",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/EIGENVAL",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/GPU_use_samples.json",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/IBZKPT",
+        "campaigns/GPU_migration_resume_v1/Li3N_VLi_minus1_final/job_194814/INCAR"
+      ]
+    },
+    "campaigns/Level1_parent_charged_seed_GPU_v1": {
+      "file_count": 70,
+      "total_bytes": 6514189,
+      "sample_paths": [
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/POTCAR",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/executed_driver.py",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/frozen_manifest.json",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/partial_result.json",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/provenance.json",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/result.json",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/status.json",
+        "campaigns/Level1_parent_charged_seed_GPU_v1/LiCl_COD9008665/job_195160/cut850/CHG"
+      ]
+    },
+    "campaigns/Level1_parent_native_elastic_GPU_v1": {
+      "file_count": 192,
+      "total_bytes": 60926401,
+      "sample_paths": [
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/POTCAR",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/executed_driver.py",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/frozen_manifest.json",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/native_certificate_snapshot.json",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/partial_result.json",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/provenance.json",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/result.json",
+        "campaigns/Level1_parent_native_elastic_GPU_v1/LiCl_COD9008665/job_195116/status.json"
+      ]
+    },
+    "campaigns/Li2C2O4_basis_control_GPU_v1": {
+      "file_count": 114,
+      "total_bytes": 4140147215,
+      "sample_paths": [
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/POTCAR",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/archive_receipt.json",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/public_raw.zip",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/status.json",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/block_02_restart_1/CHG",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/block_02_restart_1/CHGCAR",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/block_02_restart_1/CONTCAR",
+        "campaigns/Li2C2O4_basis_control_GPU_v1/job_200192/block_02_restart_1/DOSCAR"
+      ]
+    },
+    "campaigns/Li2C2O4_isolated_static_GPU_v1": {
+      "file_count": 48,
+      "total_bytes": 4176109,
+      "sample_paths": [
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/POTCAR",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/archive_receipt.json",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/public_raw.zip",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/status.json",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/block_02/CHG",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/block_02/CHGCAR",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/block_02/CONTCAR",
+        "campaigns/Li2C2O4_isolated_static_GPU_v1/job_200042/block_02/DOSCAR"
+      ]
+    },
+    "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1": {
+      "file_count": 260,
+      "total_bytes": 22645357,
+      "sample_paths": [
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/POTCAR",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/executed_driver.py",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/partial_result.json",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/status.json",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/final_static/CHG",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/final_static/CHGCAR",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/final_static/CONTCAR",
+        "campaigns/Li2O_3x3x3_strict_endpoints_GPU_v1/final/job_196738/final_static/DOSCAR"
+      ]
+    },
+    "campaigns/Li2O_matched_k_size_controls_GPU_v1": {
+      "file_count": 94,
+      "total_bytes": 6513080,
+      "sample_paths": [
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/POTCAR",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/executed_driver.py",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/partial_result.json",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/result.json",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/status.json",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/initial/CHG",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/initial/CHGCAR",
+        "campaigns/Li2O_matched_k_size_controls_GPU_v1/size23/job_200262/initial/CONTCAR"
+      ]
+    },
+    "campaigns/Li2S80_rotated_force_checks_GPU_v1": {
+      "file_count": 131,
+      "total_bytes": 6255519,
+      "sample_paths": [
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/POTCAR",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/executed_driver.py",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/partial_result.json",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/result.json",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/status.json",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/x_initial/CHG",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/x_initial/CHGCAR",
+        "campaigns/Li2S80_rotated_force_checks_GPU_v1/symmetry_probe/job_200040/x_initial/CONTCAR"
+      ]
+    },
+    "campaigns/Li2S_matched_k_size_controls_GPU_v1": {
+      "file_count": 94,
+      "total_bytes": 6393558,
+      "sample_paths": [
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/POTCAR",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/executed_driver.py",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/partial_result.json",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/result.json",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/status.json",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/initial/CHG",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/initial/CHGCAR",
+        "campaigns/Li2S_matched_k_size_controls_GPU_v1/size23/job_200126/initial/CONTCAR"
+      ]
+    },
+    "campaigns/LiH_contact_reference_GPU_v1": {
+      "file_count": 153,
+      "total_bytes": 5064357,
+      "sample_paths": [
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/POTCAR",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/executed_driver.py",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/frozen_manifest.json",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/partial_result.json",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/paw_metadata.json",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/status.json",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/cut650/CHG",
+        "campaigns/LiH_contact_reference_GPU_v1/LiH_rocksalt/job_196097/cut650/CHGCAR"
+      ]
+    },
+    "campaigns/LiH_residual_stress_recovery_GPU_20261117": {
+      "file_count": 217,
+      "total_bytes": 7364814,
+      "sample_paths": [
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/POTCAR",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/executed_driver.py",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/frozen_manifest.json",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/partial_result.json",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/paw_metadata.json",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/result.json",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/status.json",
+        "campaigns/LiH_residual_stress_recovery_GPU_20261117/LiH_rocksalt/job_196945/cut650/CHG"
+      ]
+    },
+    "campaigns/LiOH_soft_point0_chunked_GPU_v2": {
+      "file_count": 117,
+      "total_bytes": 19958202,
+      "sample_paths": [
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/POTCAR",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/executed_driver.py",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/frozen_manifest.json",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/partial_result.json",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/provenance.json",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/result.json",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/status.json",
+        "campaigns/LiOH_soft_point0_chunked_GPU_v2/job_195754/final_static/CHG"
+      ]
+    },
+    "campaigns/LiOH_soft_point4_chunked_GPU_v1": {
+      "file_count": 117,
+      "total_bytes": 19047119,
+      "sample_paths": [
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/POTCAR",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/executed_driver.py",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/frozen_manifest.json",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/partial_result.json",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/provenance.json",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/result.json",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/status.json",
+        "campaigns/LiOH_soft_point4_chunked_GPU_v1/job_195799/final_static/CHG"
+      ]
+    },
+    "campaigns/LiOH_soft_strain_GPU_v1": {
+      "file_count": 121,
+      "total_bytes": 102980817,
+      "sample_paths": [
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/executed_driver.py",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/provenance.json",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/status.json",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/relax/CHG",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/relax/CHGCAR",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/relax/CONTCAR",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/relax/DOSCAR",
+        "campaigns/LiOH_soft_strain_GPU_v1/point_00/job_195680/relax/EIGENVAL"
+      ]
+    },
+    "campaigns/SG31_phosphate_strict_endpoints_GPU_v1": {
+      "file_count": 15,
+      "total_bytes": 2891321,
+      "sample_paths": [
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class1_final/job_200123/POTCAR",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class1_final/job_200123/executed_driver.py",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class1_final/job_200123/status.json",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class2_final/job_200124/POTCAR",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class2_final/job_200124/executed_driver.py",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class2_final/job_200124/status.json",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class3_final/job_200125/POTCAR",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1/class3_final/job_200125/executed_driver.py"
+      ]
+    },
+    "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39": {
+      "file_count": 608,
+      "total_bytes": 55770394,
+      "sample_paths": [
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/POTCAR",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/executed_driver.py",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/partial_result.json",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/status.json",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/final_static/CHG",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/final_static/CHGCAR",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/final_static/CONTCAR",
+        "campaigns/SG31_phosphate_strict_endpoints_GPU_v1_py39/class1_final/job_200376/final_static/DOSCAR"
+      ]
+    },
+    "campaigns/alpha_Li3N_buckled_memory_repair_20261116": {
+      "file_count": 1034,
+      "total_bytes": 265832507,
+      "sample_paths": [
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/POTCAR",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/executed_driver.py",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/frozen_manifest.json",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/partial_result.json",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/paw_metadata.json",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/status.json",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/relax_chunk_01/CHG",
+        "campaigns/alpha_Li3N_buckled_memory_repair_20261116/buckled/job_196894/relax_chunk_01/CHGCAR"
+      ]
+    },
+    "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1": {
+      "file_count": 453,
+      "total_bytes": 215894357,
+      "sample_paths": [
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/POTCAR",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/executed_driver.py",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/frozen_manifest.json",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/partial_result.json",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/paw_metadata.json",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/status.json",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/relax_chunk_01/CHG",
+        "campaigns/alpha_Li3N_buckling_variable_cell_GPU_v1/buckled/job_196730/relax_chunk_01/CHGCAR"
+      ]
+    },
+    "campaigns/alpha_Li3N_softmode_GPU_v1": {
+      "file_count": 127,
+      "total_bytes": 11234398,
+      "sample_paths": [
+        "campaigns/alpha_Li3N_softmode_GPU_v1/analysis/job_194899/executed_analyzer.py",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/analysis/job_194899/report.json",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/point_00/job_194917/executed_driver.py",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/point_00/job_194917/point_result.json",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/point_00/job_194917/provenance.json",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/point_00/job_194917/status.json",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/point_00/job_194917/static/CHG",
+        "campaigns/alpha_Li3N_softmode_GPU_v1/point_00/job_194917/static/CHGCAR"
+      ]
+    },
+    "campaigns/auxiliary_energy_continuation_v1": {
+      "file_count": 90,
+      "total_bytes": 2922587,
+      "sample_paths": [
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/executed_driver.py",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/result.json",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/status.json",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/iteration_000/checks.json",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/iteration_000/geometry_check.json",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/iteration_000/partial_checks.json",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/iteration_000/cutoff/CHG",
+        "campaigns/auxiliary_energy_continuation_v1/Li3P/job_194896/iteration_000/cutoff/CHGCAR"
+      ]
+    },
+    "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1": {
+      "file_count": 46,
+      "total_bytes": 7965095,
+      "sample_paths": [
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/POTCAR",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/executed_driver.py",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/status.json",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/relax_chunk_01/CHG",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/relax_chunk_01/CHGCAR",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/relax_chunk_01/CONTCAR",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/relax_chunk_01/DOSCAR",
+        "campaigns/beta_Li3N_class1_strict_endpoints_GPU_v1/final/job_200212/relax_chunk_01/EIGENVAL"
+      ]
+    },
+    "campaigns/beta_Li3N_initial_direction_probe_GPU_v1": {
+      "file_count": 120,
+      "total_bytes": 11940231,
+      "sample_paths": [
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/POTCAR",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/executed_driver.py",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/result.json",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/static/CHG",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/static/CHGCAR",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/static/CONTCAR",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/static/DOSCAR",
+        "campaigns/beta_Li3N_initial_direction_probe_GPU_v1/point_00/job_196889/static/EIGENVAL"
+      ]
+    },
+    "campaigns/beta_directional_transport_v1": {
+      "file_count": 10,
+      "total_bytes": 20389,
+      "sample_paths": [
+        "campaigns/beta_directional_transport_v1/array_200316/job200316.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200317.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200318.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200319.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200320.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200321.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200322.json",
+        "campaigns/beta_directional_transport_v1/array_200316/job200323.json"
+      ]
+    },
+    "campaigns/beta_ionic_requirement_cpu_grid_v2": {
+      "file_count": 5,
+      "total_bytes": 10333,
+      "sample_paths": [
+        "campaigns/beta_ionic_requirement_cpu_grid_v2/array_200231/job200231.json",
+        "campaigns/beta_ionic_requirement_cpu_grid_v2/array_200231/job200232.json",
+        "campaigns/beta_ionic_requirement_cpu_grid_v2/array_200231/job200233.json",
+        "campaigns/beta_ionic_requirement_cpu_grid_v2/array_200231/job200234.json",
+        "campaigns/beta_ionic_requirement_cpu_grid_v2/array_200231/job200235.json"
+      ]
+    },
+    "campaigns/beta_ionic_requirement_cpu_v1": {
+      "file_count": 5,
+      "total_bytes": 37776,
+      "sample_paths": [
+        "campaigns/beta_ionic_requirement_cpu_v1/array_200225/job200225.json",
+        "campaigns/beta_ionic_requirement_cpu_v1/array_200225/job200226.json",
+        "campaigns/beta_ionic_requirement_cpu_v1/array_200225/job200227.json",
+        "campaigns/beta_ionic_requirement_cpu_v1/array_200225/job200228.json",
+        "campaigns/beta_ionic_requirement_cpu_v1/array_200225/job200229.json"
+      ]
+    },
+    "campaigns/bulk_pilot_v1": {
+      "file_count": 2077,
+      "total_bytes": 511911650,
+      "sample_paths": [
+        "campaigns/bulk_pilot_v1/manifest.json",
+        "campaigns/bulk_pilot_v1/Ag/INCAR.elastic",
+        "campaigns/bulk_pilot_v1/Ag/INCAR.relax",
+        "campaigns/bulk_pilot_v1/Ag/POSCAR",
+        "campaigns/bulk_pilot_v1/Ag/POTCAR",
+        "campaigns/bulk_pilot_v1/Ag/convergence.json",
+        "campaigns/bulk_pilot_v1/Ag/input.cif",
+        "campaigns/bulk_pilot_v1/Ag/paw_metadata.json"
+      ]
+    },
+    "campaigns/bulk_seed_relax_continuation_v1": {
+      "file_count": 349,
+      "total_bytes": 76834456,
+      "sample_paths": [
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/result.json",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/status.json",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/elastic0/CHG",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/elastic0/CHGCAR",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/elastic0/CONTCAR",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/elastic0/DOSCAR",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/elastic0/DYNMAT",
+        "campaigns/bulk_seed_relax_continuation_v1/Ag2S/job_194876/elastic0/EIGENVAL"
+      ]
+    },
+    "campaigns/carbon_contact_reference_DFT_v1": {
+      "file_count": 264,
+      "total_bytes": 9151402,
+      "sample_paths": [
+        "campaigns/carbon_contact_reference_DFT_v1/input_hashes.json",
+        "campaigns/carbon_contact_reference_DFT_v1/manifest.json",
+        "campaigns/carbon_contact_reference_DFT_v1/C_diamond/INCAR.relax",
+        "campaigns/carbon_contact_reference_DFT_v1/C_diamond/POSCAR",
+        "campaigns/carbon_contact_reference_DFT_v1/C_diamond/POTCAR",
+        "campaigns/carbon_contact_reference_DFT_v1/C_diamond/convergence.json",
+        "campaigns/carbon_contact_reference_DFT_v1/C_diamond/final_checks_partial.json",
+        "campaigns/carbon_contact_reference_DFT_v1/C_diamond/paw_metadata.json"
+      ]
+    },
+    "campaigns/carbonate_chunked_force_refinement_GPU_v3": {
+      "file_count": 9316,
+      "total_bytes": 1744497665,
+      "sample_paths": [
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/POTCAR",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/executed_driver.py",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/frozen_manifest.json",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/partial_result.json",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/provenance.json",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/result.json",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/status.json",
+        "campaigns/carbonate_chunked_force_refinement_GPU_v3/point_00/job_196310/final_static/CHG"
+      ]
+    },
+    "campaigns/carbonate_class0_frozen_checks_GPU_v1": {
+      "file_count": 131,
+      "total_bytes": 8152730,
+      "sample_paths": [
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/executed_driver.py",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/partial_result.json",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/provenance.json",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/result.json",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/status.json",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/cut1150_initial/CHG",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/cut1150_initial/CHGCAR",
+        "campaigns/carbonate_class0_frozen_checks_GPU_v1/job_196548/cut1150_initial/CONTCAR"
+      ]
+    },
+    "campaigns/carbonate_class1_frozen_checks_GPU_v1": {
+      "file_count": 131,
+      "total_bytes": 8146715,
+      "sample_paths": [
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/executed_driver.py",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/partial_result.json",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/provenance.json",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/result.json",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/status.json",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/cut1150_initial/CHG",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/cut1150_initial/CHGCAR",
+        "campaigns/carbonate_class1_frozen_checks_GPU_v1/job_196550/cut1150_initial/CONTCAR"
+      ]
+    },
+    "campaigns/carbonate_class2_frozen_checks_GPU_v1": {
+      "file_count": 131,
+      "total_bytes": 8146714,
+      "sample_paths": [
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/executed_driver.py",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/partial_result.json",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/provenance.json",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/result.json",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/status.json",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/cut1150_initial/CHG",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/cut1150_initial/CHGCAR",
+        "campaigns/carbonate_class2_frozen_checks_GPU_v1/job_195788/cut1150_initial/CONTCAR"
+      ]
+    },
+    "campaigns/carbonate_failed_points_restart_GPU_v4": {
+      "file_count": 1160,
+      "total_bytes": 289019416,
+      "sample_paths": [
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/POTCAR",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/executed_driver.py",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/frozen_manifest.json",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/partial_result.json",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/provenance.json",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/restart_source.json",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/result.json",
+        "campaigns/carbonate_failed_points_restart_GPU_v4/point_18/job_196880/status.json"
+      ]
+    },
+    "campaigns/carbonate_finite_strain_GPU_v1": {
+      "file_count": 645,
+      "total_bytes": 181374801,
+      "sample_paths": [
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194935/executed_analyzer.py",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194935/report.json",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194943/executed_analyzer.py",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194943/report.json",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194950/executed_analyzer.py",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194950/report.json",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194971/executed_analyzer.py",
+        "campaigns/carbonate_finite_strain_GPU_v1/analysis/job_194971/report.json"
+      ]
+    },
+    "campaigns/carbonate_tensor_cut1150_GPU_20261117": {
+      "file_count": 2370,
+      "total_bytes": 299326602,
+      "sample_paths": [
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/POTCAR",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/executed_driver.py",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/frozen_manifest.json",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/partial_result.json",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/provenance.json",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/restart_source.json",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/result.json",
+        "campaigns/carbonate_tensor_cut1150_GPU_20261117/point_00/job_196945/status.json"
+      ]
+    },
+    "campaigns/carbonate_tensor_kfine_GPU_20261117": {
+      "file_count": 1776,
+      "total_bytes": 222375213,
+      "sample_paths": [
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/POTCAR",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/executed_driver.py",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/frozen_manifest.json",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/partial_result.json",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/provenance.json",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/restart_source.json",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/result.json",
+        "campaigns/carbonate_tensor_kfine_GPU_20261117/point_00/job_200052/status.json"
+      ]
+    },
+    "campaigns/charged_NEB_Li2O_80atom_v1": {
+      "file_count": 232,
+      "total_bytes": 8464371,
+      "sample_paths": [
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/capacity_preflight.json",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/climb.log",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/climb.traj",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/executed_driver.py",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/initial_images.traj",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/precondition.log",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/precondition.traj",
+        "campaigns/charged_NEB_Li2O_80atom_v1/Li2O_80atom_VLi_minus1/job_200002/provenance.json"
+      ]
+    },
+    "campaigns/charged_NEB_beta_Li3N_class0_v1": {
+      "file_count": 492,
+      "total_bytes": 27007233,
+      "sample_paths": [
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/capacity_preflight.json",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/climb.log",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/climb.traj",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/executed_driver.py",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/initial_images.traj",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/precondition.log",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/precondition.traj",
+        "campaigns/charged_NEB_beta_Li3N_class0_v1/beta_Li3N_ideal_class0_VLi_minus1/job_195919/provenance.json"
+      ]
+    },
+    "campaigns/charged_NEB_phosphate_cold_start_v3": {
+      "file_count": 393,
+      "total_bytes": 19366557,
+      "sample_paths": [
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/capacity_preflight.json",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/climb.log",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/climb.traj",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/executed_driver.py",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/initial_images.traj",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/precondition.log",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/precondition.traj",
+        "campaigns/charged_NEB_phosphate_cold_start_v3/Li3PO4_class0_VLi_minus1/job_195884/provenance.json"
+      ]
+    },
+    "campaigns/charged_NEB_v2": {
+      "file_count": 3802,
+      "total_bytes": 153439495,
+      "sample_paths": [
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/climb.log",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/climb.traj",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/executed_driver.py",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/initial_images.traj",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/precondition.log",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/precondition.traj",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/provenance.json",
+        "campaigns/charged_NEB_v2/Li2CO3_class0_VLi_minus1/job_194928/result.json"
+      ]
+    },
+    "campaigns/cleavage_pilot_v1": {
+      "file_count": 156,
+      "total_bytes": 4703829,
+      "sample_paths": [
+        "campaigns/cleavage_pilot_v1/manifest.json",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/INCAR",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/KPOINTS",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/POSCAR",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/metadata.json",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/result.json",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/status.json",
+        "campaigns/cleavage_pilot_v1/Li2S_sep00/static/CHG"
+      ]
+    },
+    "campaigns/cleavage_refinement_v1": {
+      "file_count": 53,
+      "total_bytes": 1376583,
+      "sample_paths": [
+        "campaigns/cleavage_refinement_v1/manifest.json",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/INCAR",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/KPOINTS",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/POSCAR",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/metadata.json",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/result.json",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/status.json",
+        "campaigns/cleavage_refinement_v1/Li2S_sep08/static/CHG"
+      ]
+    },
+    "campaigns/contact_reference_DFT_v1": {
+      "file_count": 184,
+      "total_bytes": 5801691,
+      "sample_paths": [
+        "campaigns/contact_reference_DFT_v1/input_hashes.json",
+        "campaigns/contact_reference_DFT_v1/manifest.json",
+        "campaigns/contact_reference_DFT_v1/Li3P/INCAR.relax",
+        "campaigns/contact_reference_DFT_v1/Li3P/POSCAR",
+        "campaigns/contact_reference_DFT_v1/Li3P/POTCAR",
+        "campaigns/contact_reference_DFT_v1/Li3P/convergence.json",
+        "campaigns/contact_reference_DFT_v1/Li3P/final_checks_partial.json",
+        "campaigns/contact_reference_DFT_v1/Li3P/paw_metadata.json"
+      ]
+    },
+    "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1": {
+      "file_count": 756,
+      "total_bytes": 113594519,
+      "sample_paths": [
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/POTCAR",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/executed_driver.py",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/frozen_manifest.json",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/partial_result.json",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/paw_metadata.json",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/result.json",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/status.json",
+        "campaigns/crystal_cohort_wave3_carbonate_recovery_GPU_v1/Li2CO3_COD_2310703/job_196504/final_cutoff_control/CHG"
+      ]
+    },
+    "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1": {
+      "file_count": 602,
+      "total_bytes": 88447423,
+      "sample_paths": [
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/POTCAR",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/executed_driver.py",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/frozen_manifest.json",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/partial_result.json",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/paw_metadata.json",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/result.json",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/status.json",
+        "campaigns/crystal_cohort_wave3_carbonate_sulfate_recovery_GPU_v1/Li2CO3_COD_9009643/job_196737/final_cutoff_control/CHG"
+      ]
+    },
+    "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1": {
+      "file_count": 2140,
+      "total_bytes": 83229097,
+      "sample_paths": [
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/POTCAR",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/executed_driver.py",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/frozen_manifest.json",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/partial_result.json",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/paw_metadata.json",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/status.json",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/relax_chunk_01/CHG",
+        "campaigns/crystal_cohort_wave3_convergence_recovery_GPU_v1/Li2O_COD_1514087/job_196739/relax_chunk_01/CHGCAR"
+      ]
+    },
+    "campaigns/crystal_level1_GPU_v1": {
+      "file_count": 701,
+      "total_bytes": 62519543,
+      "sample_paths": [
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/POTCAR",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/executed_driver.py",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/frozen_manifest.json",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/partial_result.json",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/paw_metadata.json",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/status.json",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/cut1050/CHG",
+        "campaigns/crystal_level1_GPU_v1/Li2C2O4_MP1190287/job_195048/cut1050/CHGCAR"
+      ]
+    },
+    "campaigns/crystal_level1_GPU_wave2_v1": {
+      "file_count": 413,
+      "total_bytes": 30568730,
+      "sample_paths": [
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/POTCAR",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/executed_driver.py",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/frozen_manifest.json",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/partial_result.json",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/paw_metadata.json",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/result.json",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/status.json",
+        "campaigns/crystal_level1_GPU_wave2_v1/Li2SO4_COD1544345/job_195810/cut1050/CHG"
+      ]
+    },
+    "campaigns/crystal_level1_GPU_wave3_v1": {
+      "file_count": 6078,
+      "total_bytes": 393661425,
+      "sample_paths": [
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/POTCAR",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/executed_driver.py",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/frozen_manifest.json",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/partial_result.json",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/paw_metadata.json",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/result.json",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/status.json",
+        "campaigns/crystal_level1_GPU_wave3_v1/Li2CO3_COD_1531432/job_195836/cut1050/CHG"
+      ]
+    },
+    "campaigns/crystal_level1_GPU_wave4_v1": {
+      "file_count": 13484,
+      "total_bytes": 793465812,
+      "sample_paths": [
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/POTCAR",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/executed_driver.py",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/frozen_manifest.json",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/partial_result.json",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/paw_metadata.json",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/result.json",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/status.json",
+        "campaigns/crystal_level1_GPU_wave4_v1/Ag2O_COD_1010486/job_196750/cut650/CHG"
+      ]
+    },
+    "campaigns/crystal_level1_GPU_wave5_v1": {
+      "file_count": 8272,
+      "total_bytes": 548081659,
+      "sample_paths": [
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/POTCAR",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/executed_driver.py",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/frozen_manifest.json",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/partial_result.json",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/paw_metadata.json",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/status.json",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/cut650/CHG",
+        "campaigns/crystal_level1_GPU_wave5_v1/Bi2O3_COD_1010004/job_196088/cut650/CHGCAR"
+      ]
+    },
+    "campaigns/cu_crystal_spin_probe_GPU_v1": {
+      "file_count": 858,
+      "total_bytes": 2126084378,
+      "sample_paths": [
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/POTCAR",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/executed_driver.py",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/partial_result.json",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/status.json",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/nonspin/CHG",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/nonspin/CHGCAR",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/nonspin/CONTCAR",
+        "campaigns/cu_crystal_spin_probe_GPU_v1/Cu2S_COD_2310609/job_196255/nonspin/DOSCAR"
+      ]
+    },
+    "campaigns/diffusion_pilot_v1": {
+      "file_count": 329,
+      "total_bytes": 9509809,
+      "sample_paths": [
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/INCAR.endpoints",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/KPOINTS",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/endpoint_audit.json",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/error.json",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/metadata.json",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/neb_precondition.log",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/neb_precondition.traj",
+        "campaigns/diffusion_pilot_v1/Li2S_VLi_minus1/neb_result.json"
+      ]
+    },
+    "campaigns/electronic_hybrid_v1": {
+      "file_count": 69,
+      "total_bytes": 1876611,
+      "sample_paths": [
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/CHG",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/CHGCAR",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/CONTCAR",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/DOSCAR",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/EIGENVAL",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/IBZKPT",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/INCAR",
+        "campaigns/electronic_hybrid_v1/AgF_k4_c950/KPOINTS"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2": {
+      "file_count": 25,
+      "total_bytes": 802740,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/executed_driver.py",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/provenance.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/status.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/initial_static/CHG",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/initial_static/CHGCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/initial_static/CONTCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/initial_static/DOSCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_GPU_v2/job_195808/initial_static/EIGENVAL"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3": {
+      "file_count": 25,
+      "total_bytes": 704579,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/executed_driver.py",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/provenance.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/status.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/initial_static/CHG",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/initial_static/CHGCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/initial_static/CONTCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/initial_static/DOSCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_KPAR1_GPU_v3/job_195882/initial_static/EIGENVAL"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4": {
+      "file_count": 29,
+      "total_bytes": 2468749,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/executed_driver.py",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/partial_result.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/provenance.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/result.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/status.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/initial_static/CHG",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/initial_static/CHGCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_dual_TCP_GPU_v4/job_195924/initial_static/CONTCAR"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1": {
+      "file_count": 23,
+      "total_bytes": 753662,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/executed_driver.py",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/provenance.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/status.json",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/initial_static/CHG",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/initial_static/CHGCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/initial_static/CONTCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/initial_static/DOSCAR",
+        "campaigns/gamma_Li3PO4_charged_capacity_main_GPU_v1/job_195804/initial_static/EIGENVAL"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118": {
+      "file_count": 653,
+      "total_bytes": 156020971,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/executed_driver.py",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/partial_result.json",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/provenance.json",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/result.json",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/status.json",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/final_static/CHG",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/final_static/CHGCAR",
+        "campaigns/gamma_Li3PO4_endpoint_node_fail_recovery_20261118/job_197070/final_static/CONTCAR"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1": {
+      "file_count": 102,
+      "total_bytes": 20665963,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196733/executed_driver.py",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196733/provenance.json",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196733/status.json",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196943/executed_driver.py",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196943/partial_result.json",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196943/provenance.json",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196943/status.json",
+        "campaigns/gamma_Li3PO4_initial_endpoint_relax_GPU_v1/job_196943/relax_chunk_01/CHG"
+      ]
+    },
+    "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1": {
+      "file_count": 749,
+      "total_bytes": 181124508,
+      "sample_paths": [
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/executed_driver.py",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/partial_result.json",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/provenance.json",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/result.json",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/status.json",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/final_static/CHG",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/final_static/CHGCAR",
+        "campaigns/gamma_Li3PO4_second_vacancy_GPU_v1/job_200048/final_static/CONTCAR"
+      ]
+    },
+    "campaigns/gamma_normal_force_refinement_GPU_v1": {
+      "file_count": 300,
+      "total_bytes": 130179581,
+      "sample_paths": [
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/executed_driver.py",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/point_result.json",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/provenance.json",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/status.json",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/relax/CHG",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/relax/CHGCAR",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/relax/CONTCAR",
+        "campaigns/gamma_normal_force_refinement_GPU_v1/point_00/job_195320/relax/DOSCAR"
+      ]
+    },
+    "campaigns/gamma_phosphate_finite_strain_GPU_v1": {
+      "file_count": 634,
+      "total_bytes": 178331296,
+      "sample_paths": [
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194932/executed_analyzer.py",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194932/report.json",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194933/executed_analyzer.py",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194933/report.json",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194937/executed_analyzer.py",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194937/report.json",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194948/executed_analyzer.py",
+        "campaigns/gamma_phosphate_finite_strain_GPU_v1/analysis/job_194948/report.json"
+      ]
+    },
+    "campaigns/gamma_vacancy_symmetry_static_GPU_v1": {
+      "file_count": 51,
+      "total_bytes": 5361980,
+      "sample_paths": [
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/archive_receipt.json",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/public_raw.zip",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/status.json",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/canonical/CHG",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/canonical/CHGCAR",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/canonical/CONTCAR",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/canonical/DOSCAR",
+        "campaigns/gamma_vacancy_symmetry_static_GPU_v1/job_200049/canonical/EIGENVAL"
+      ]
+    },
+    "campaigns/hybrid_mechanics_v1": {
+      "file_count": 65,
+      "total_bytes": 4864178,
+      "sample_paths": [
+        "campaigns/hybrid_mechanics_v1/AgF/provenance.json",
+        "campaigns/hybrid_mechanics_v1/AgF/result.json",
+        "campaigns/hybrid_mechanics_v1/AgF/status.json",
+        "campaigns/hybrid_mechanics_v1/AgF/elastic/CHG",
+        "campaigns/hybrid_mechanics_v1/AgF/elastic/CHGCAR",
+        "campaigns/hybrid_mechanics_v1/AgF/elastic/CONTCAR",
+        "campaigns/hybrid_mechanics_v1/AgF/elastic/DOSCAR",
+        "campaigns/hybrid_mechanics_v1/AgF/elastic/DYNMAT"
+      ]
+    },
+    "campaigns/interface_pilot_v1": {
+      "file_count": 21,
+      "total_bytes": 4105900,
+      "sample_paths": [
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/CHG",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/CHGCAR",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/CONTCAR",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/DOSCAR",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/EIGENVAL",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/IBZKPT",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/INCAR",
+        "campaigns/interface_pilot_v1/LiF_Li2S_101_101/KPOINTS"
+      ]
+    },
+    "campaigns/matched_adhesion_v1": {
+      "file_count": 142,
+      "total_bytes": 3960313,
+      "sample_paths": [
+        "campaigns/matched_adhesion_v1/manifest.json",
+        "campaigns/matched_adhesion_v1/Li2S/INCAR",
+        "campaigns/matched_adhesion_v1/Li2S/KPOINTS",
+        "campaigns/matched_adhesion_v1/Li2S/POSCAR",
+        "campaigns/matched_adhesion_v1/Li2S/job_194797/CHG",
+        "campaigns/matched_adhesion_v1/Li2S/job_194797/CHGCAR",
+        "campaigns/matched_adhesion_v1/Li2S/job_194797/CONTCAR",
+        "campaigns/matched_adhesion_v1/Li2S/job_194797/DOSCAR"
+      ]
+    },
+    "campaigns/native_GPU_elastic_main_v1": {
+      "file_count": 92,
+      "total_bytes": 11139483,
+      "sample_paths": [
+        "campaigns/native_GPU_elastic_main_v1/job_194841/GPU_use.json",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/Li2S_raw.zip",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/result.json",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/Li2S/CHG",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/Li2S/CHGCAR",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/Li2S/CONTCAR",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/Li2S/DOSCAR",
+        "campaigns/native_GPU_elastic_main_v1/job_194841/Li2S/DYNMAT"
+      ]
+    },
+    "campaigns/oxalate_Level1_8step_isolated_GPU_v2": {
+      "file_count": 1414,
+      "total_bytes": 249998712,
+      "sample_paths": [
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/POTCAR",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/executed_driver.py",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/frozen_manifest.json",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/partial_result.json",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/provenance.json",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/status.json",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/relax_chunk_01/CHG",
+        "campaigns/oxalate_Level1_8step_isolated_GPU_v2/Li2C2O4_MP1190287/job_195743/relax_chunk_01/CHGCAR"
+      ]
+    },
+    "campaigns/oxalate_Level1_chunked_GPU_v1": {
+      "file_count": 115,
+      "total_bytes": 34232742,
+      "sample_paths": [
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/POTCAR",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/executed_driver.py",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/frozen_manifest.json",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/partial_result.json",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/provenance.json",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/status.json",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/relax_chunk_01/CHG",
+        "campaigns/oxalate_Level1_chunked_GPU_v1/Li2C2O4_MP1190287/job_195575/relax_chunk_01/CHGCAR"
+      ]
+    },
+    "campaigns/oxalate_Level1_closed_restart_GPU_v3": {
+      "file_count": 183,
+      "total_bytes": 25541216,
+      "sample_paths": [
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/POTCAR",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/executed_driver.py",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/frozen_manifest.json",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/partial_result.json",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/provenance.json",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/result.json",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/status.json",
+        "campaigns/oxalate_Level1_closed_restart_GPU_v3/Li2C2O4_MP1190287/job_196731/final_cutoff_control/CHG"
+      ]
+    },
+    "campaigns/paper_compensated_interface_geometry_v2": {
+      "file_count": 59,
+      "total_bytes": 2043624,
+      "sample_paths": [
+        "campaigns/paper_compensated_interface_geometry_v2/executed_polar_layer_compensation.py",
+        "campaigns/paper_compensated_interface_geometry_v2/executed_prepare_paper_Ag2S_interfaces.py",
+        "campaigns/paper_compensated_interface_geometry_v2/executed_preparer.py",
+        "campaigns/paper_compensated_interface_geometry_v2/execution_source_metadata.json",
+        "campaigns/paper_compensated_interface_geometry_v2/expanded500_cation_anion_0_0.json",
+        "campaigns/paper_compensated_interface_geometry_v2/expanded500_cation_anion_0_1.json",
+        "campaigns/paper_compensated_interface_geometry_v2/expanded500_cation_anion_0_2.json",
+        "campaigns/paper_compensated_interface_geometry_v2/expanded500_cation_anion_1_0.json"
+      ]
+    },
+    "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1": {
+      "file_count": 130,
+      "total_bytes": 19425110,
+      "sample_paths": [
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/POTCAR",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/archive_receipt.json",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/public_raw.zip",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/status.json",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/final_static/CHG",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/final_static/CHGCAR",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/final_static/CONTCAR",
+        "campaigns/periodic_LiF050_Li2S_parent_Slurm_v1/job_200210/final_static/DOSCAR"
+      ]
+    },
+    "campaigns/periodic_neutral_DFT_query_v1": {
+      "file_count": 10,
+      "total_bytes": 128841,
+      "sample_paths": [
+        "campaigns/periodic_neutral_DFT_query_v1/manifest.json",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_050pct_registry0/INCAR",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_050pct_registry0/KPOINTS",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_050pct_registry0/POSCAR",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_050pct_registry1/INCAR",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_050pct_registry1/KPOINTS",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_050pct_registry1/POSCAR",
+        "campaigns/periodic_neutral_DFT_query_v1/LiF_070pct_registry0/INCAR"
+      ]
+    },
+    "campaigns/phosphate_class0_frozen_checks_GPU_v1": {
+      "file_count": 131,
+      "total_bytes": 8432545,
+      "sample_paths": [
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/executed_driver.py",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/partial_result.json",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/provenance.json",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/result.json",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/status.json",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/cut1150_initial/CHG",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/cut1150_initial/CHGCAR",
+        "campaigns/phosphate_class0_frozen_checks_GPU_v1/job_196735/cut1150_initial/CONTCAR"
+      ]
+    },
+    "campaigns/polymorph_GPU_LF_v2": {
+      "file_count": 354,
+      "total_bytes": 22538508,
+      "sample_paths": [
+        "campaigns/polymorph_GPU_LF_v2/LF_revision_provenance.json",
+        "campaigns/polymorph_GPU_LF_v2/manifest.json",
+        "campaigns/polymorph_GPU_LF_v2/beta_Li3N_ideal/INCAR.elastic",
+        "campaigns/polymorph_GPU_LF_v2/beta_Li3N_ideal/INCAR.relax",
+        "campaigns/polymorph_GPU_LF_v2/beta_Li3N_ideal/POSCAR",
+        "campaigns/polymorph_GPU_LF_v2/beta_Li3N_ideal/POTCAR",
+        "campaigns/polymorph_GPU_LF_v2/beta_Li3N_ideal/convergence.json",
+        "campaigns/polymorph_GPU_LF_v2/beta_Li3N_ideal/paw_metadata.json"
+      ]
+    },
+    "campaigns/polymorph_GPU_v1": {
+      "file_count": 67,
+      "total_bytes": 1879038,
+      "sample_paths": [
+        "campaigns/polymorph_GPU_v1/manifest.json",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/INCAR.elastic",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/INCAR.relax",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/POSCAR",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/POTCAR",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/paw_metadata.json",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/provenance.json",
+        "campaigns/polymorph_GPU_v1/beta_Li3N_ideal/status.json"
+      ]
+    },
+    "campaigns/polymorph_relax_continuation_v1": {
+      "file_count": 151,
+      "total_bytes": 35879766,
+      "sample_paths": [
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/result.json",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/status.json",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/elastic0/CHG",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/elastic0/CHGCAR",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/elastic0/CONTCAR",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/elastic0/DOSCAR",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/elastic0/DYNMAT",
+        "campaigns/polymorph_relax_continuation_v1/beta_Li3N_ideal/job_194841/elastic0/EIGENVAL"
+      ]
+    },
+    "campaigns/registry_force_DFT_v1": {
+      "file_count": 78,
+      "total_bytes": 4115266,
+      "sample_paths": [
+        "campaigns/registry_force_DFT_v1/manifest.json",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/INCAR",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/KPOINTS",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/POSCAR",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/POTCAR",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/metadata.json",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/status.json",
+        "campaigns/registry_force_DFT_v1/LiF_050pct_registry0/static/CHG"
+      ]
+    },
+    "campaigns/remaining_transport_classes_v1": {
+      "file_count": 321,
+      "total_bytes": 114023103,
+      "sample_paths": [
+        "campaigns/remaining_transport_classes_v1/manifest.json",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/perfect_reference_POSCAR",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/final/INCAR",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/final/KPOINTS",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/final/POSCAR",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/final/job_194880/CHG",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/final/job_194880/CHGCAR",
+        "campaigns/remaining_transport_classes_v1/Li2CO3_class0/final/job_194880/CONTCAR"
+      ]
+    },
+    "campaigns/resource_priority_preemption_v1": {
+      "file_count": 3,
+      "total_bytes": 15560,
+      "sample_paths": [
+        "campaigns/resource_priority_preemption_v1/job_194850/receipt.json",
+        "campaigns/resource_priority_preemption_v1/job_194851/receipt.json",
+        "campaigns/resource_priority_preemption_v1/job_194852/receipt.json"
+      ]
+    },
+    "campaigns/resource_restart_inspection_v1": {
+      "file_count": 69,
+      "total_bytes": 955175,
+      "sample_paths": [
+        "campaigns/resource_restart_inspection_v1/job_194847/inspection.json",
+        "campaigns/resource_restart_inspection_v1/job_194848/archive_sha256.txt",
+        "campaigns/resource_restart_inspection_v1/job_194848/inspection.json",
+        "campaigns/resource_restart_inspection_v1/job_194848/recovery_capture.json",
+        "campaigns/resource_restart_inspection_v1/job_194848/recovery_capture.zip",
+        "campaigns/resource_restart_inspection_v1/job_194848/193649_0/binary_metadata_readback.txt",
+        "campaigns/resource_restart_inspection_v1/job_194848/193649_0/in.lammps",
+        "campaigns/resource_restart_inspection_v1/job_194848/193649_0/owner.json"
+      ]
+    },
+    "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119": {
+      "file_count": 3429,
+      "total_bytes": 205223800,
+      "sample_paths": [
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/POTCAR",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/executed_driver.py",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/frozen_manifest.json",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/partial_result.json",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/paw_metadata.json",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/status.json",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/cut650/CHG",
+        "campaigns/sei_Ag2S_COD_1509708_chunk160_continue_20261119/Ag2S_COD_1509708/job_197051/cut650/CHGCAR"
+      ]
+    },
+    "campaigns/sei_binary_texture_recheck_v1": {
+      "file_count": 1,
+      "total_bytes": 182637,
+      "sample_paths": [
+        "campaigns/sei_binary_texture_recheck_v1/job_200244.json"
+      ]
+    },
+    "campaigns/sei_binary_texture_tilt_v1": {
+      "file_count": 1,
+      "total_bytes": 280152,
+      "sample_paths": [
+        "campaigns/sei_binary_texture_tilt_v1/job_200309.json"
+      ]
+    },
+    "campaigns/sei_carbonate_texture_stress_v1": {
+      "file_count": 2,
+      "total_bytes": 9706595,
+      "sample_paths": [
+        "campaigns/sei_carbonate_texture_stress_v1/job_200314.json",
+        "campaigns/sei_carbonate_texture_stress_v1/job_200314.npz"
+      ]
+    },
+    "campaigns/sei_cause_repair_wave4_20261116": {
+      "file_count": 13678,
+      "total_bytes": 1290708967,
+      "sample_paths": [
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/POTCAR",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/executed_driver.py",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/frozen_manifest.json",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/partial_result.json",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/paw_metadata.json",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/status.json",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/cut650/CHG",
+        "campaigns/sei_cause_repair_wave4_20261116/Ag2S_COD_4329107/job_196895/cut650/CHGCAR"
+      ]
+    },
+    "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118": {
+      "file_count": 5746,
+      "total_bytes": 843902107,
+      "sample_paths": [
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/POTCAR",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/executed_driver.py",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/frozen_manifest.json",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/partial_result.json",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/paw_metadata.json",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/result.json",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/status.json",
+        "campaigns/sei_cause_repair_wave4_20261116_node_fail_20261118/Al2O3_COD_1200005/job_197051/cut1050/CHG"
+      ]
+    },
+    "campaigns/sei_continuous_GPU_20261116": {
+      "file_count": 691,
+      "total_bytes": 454202832,
+      "sample_paths": [
+        "campaigns/sei_continuous_GPU_20261116/node_failed_claim_reconciliation_20261123.json",
+        "campaigns/sei_continuous_GPU_20261116/LiH_residual_stress_recovery_GPU_20261117/driver.log",
+        "campaigns/sei_continuous_GPU_20261116/LiH_residual_stress_recovery_GPU_20261117/driver_resources.txt",
+        "campaigns/sei_continuous_GPU_20261116/LiH_residual_stress_recovery_GPU_20261117/public_raw.zip",
+        "campaigns/sei_continuous_GPU_20261116/LiH_residual_stress_recovery_GPU_20261117/status.json",
+        "campaigns/sei_continuous_GPU_20261116/alpha_Li3N_buckled_memory_repair_20261116/driver.log",
+        "campaigns/sei_continuous_GPU_20261116/alpha_Li3N_buckled_memory_repair_20261116/driver_resources.txt",
+        "campaigns/sei_continuous_GPU_20261116/alpha_Li3N_buckled_memory_repair_20261116/public_raw.zip"
+      ]
+    },
+    "campaigns/sei_missing_parent_and_Cu_relax_20261117": {
+      "file_count": 17564,
+      "total_bytes": 2834639828,
+      "sample_paths": [
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/POTCAR",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/executed_driver.py",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/frozen_manifest.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/partial_result.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/paw_metadata.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/status.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/cut650/CHG",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117/Ag2S_COD_1509708/job_196945/cut650/CHGCAR"
+      ]
+    },
+    "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118": {
+      "file_count": 10287,
+      "total_bytes": 859576982,
+      "sample_paths": [
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/POTCAR",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/executed_driver.py",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/frozen_manifest.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/partial_result.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/paw_metadata.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/status.json",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/cut650/CHG",
+        "campaigns/sei_missing_parent_and_Cu_relax_20261117_node_fail_20261118/Ag2S_COD_1509708/job_196927/cut650/CHGCAR"
+      ]
+    },
+    "campaigns/sei_numerical_cause_wave4_20261116": {
+      "file_count": 1120,
+      "total_bytes": 43858712,
+      "sample_paths": [
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/POTCAR",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/executed_driver.py",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/frozen_manifest.json",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/partial_result.json",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/paw_metadata.json",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/result.json",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/status.json",
+        "campaigns/sei_numerical_cause_wave4_20261116/Li3P_COD_1010290/job_199921/cut850/CHG"
+      ]
+    },
+    "campaigns/sei_ready_parent_elastic_GPU_20261116": {
+      "file_count": 1938,
+      "total_bytes": 660426754,
+      "sample_paths": [
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/POTCAR",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/executed_driver.py",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/frozen_manifest.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/native_certificate_snapshot.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/provenance.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/source_raw_audit.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/status.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116/Li2CO3_COD_1531432_base015/job_197052/base015/CHG"
+      ]
+    },
+    "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2": {
+      "file_count": 120,
+      "total_bytes": 28821677,
+      "sample_paths": [
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/POTCAR",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/executed_driver.py",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/frozen_manifest.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/native_certificate_snapshot.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/provenance.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/result.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/source_raw_audit.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch2/Li3P_COD_2212780_base0075/job_200130/status.json"
+      ]
+    },
+    "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3": {
+      "file_count": 441,
+      "total_bytes": 109943170,
+      "sample_paths": [
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/POTCAR",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/executed_driver.py",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/frozen_manifest.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/native_certificate_snapshot.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/provenance.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/source_raw_audit.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/status.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch3/Li2CO3_COD_9009643_base015/job_200051/base015/CHG"
+      ]
+    },
+    "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4": {
+      "file_count": 27,
+      "total_bytes": 6594062,
+      "sample_paths": [
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/POTCAR",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/executed_driver.py",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/frozen_manifest.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/native_certificate_snapshot.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/provenance.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/source_raw_audit.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/status.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch4/Li2SO4_COD1010467_base015/job_200186/base015/CHG"
+      ]
+    },
+    "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5": {
+      "file_count": 27,
+      "total_bytes": 10029638,
+      "sample_paths": [
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/POTCAR",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/executed_driver.py",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/frozen_manifest.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/native_certificate_snapshot.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/provenance.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/source_raw_audit.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/status.json",
+        "campaigns/sei_ready_parent_elastic_GPU_20261116_batch5/Li2C2O4_MP1190287_base015/job_197051/base015/CHG"
+      ]
+    },
+    "campaigns/sei_stalled_cell_recovery_GPU_20261116": {
+      "file_count": 224,
+      "total_bytes": 9536392,
+      "sample_paths": [
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/POTCAR",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/executed_driver.py",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/frozen_manifest.json",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/partial_result.json",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/paw_metadata.json",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/result.json",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/status.json",
+        "campaigns/sei_stalled_cell_recovery_GPU_20261116/Li2O_COD_1514087/job_197052/final_cutoff_control/CHG"
+      ]
+    },
+    "campaigns/sulfate_Level1_8step_isolated_GPU_v2": {
+      "file_count": 447,
+      "total_bytes": 68623527,
+      "sample_paths": [
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/POTCAR",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/executed_driver.py",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/frozen_manifest.json",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/partial_result.json",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/provenance.json",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/result.json",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/status.json",
+        "campaigns/sulfate_Level1_8step_isolated_GPU_v2/Li2SO4_COD1010467/job_195741/final_cutoff_control/CHG"
+      ]
+    },
+    "campaigns/sulfate_Level1_chunked_GPU_v1": {
+      "file_count": 225,
+      "total_bytes": 34822217,
+      "sample_paths": [
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/POTCAR",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/executed_driver.py",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/frozen_manifest.json",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/partial_result.json",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/provenance.json",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/status.json",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/relax_chunk_01/CHG",
+        "campaigns/sulfate_Level1_chunked_GPU_v1/Li2SO4_COD1010467/job_195577/relax_chunk_01/CHGCAR"
+      ]
+    },
+    "campaigns/transport_endpoints_v2": {
+      "file_count": 97,
+      "total_bytes": 6305358,
+      "sample_paths": [
+        "campaigns/transport_endpoints_v2/manifest.json",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/metadata.json",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/perfect_reference_POSCAR",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/final/INCAR",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/final/KPOINTS",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/final/POSCAR",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/final/status.json",
+        "campaigns/transport_endpoints_v2/Li3N_VLi_minus1/final/relax/CHG"
+      ]
+    },
+    "config": {
+      "file_count": 5,
+      "total_bytes": 7937,
+      "sample_paths": [
+        "config/Li_contact_reactions.json",
+        "config/Li_contact_reactions_v2.json",
+        "config/compute_hosts.json",
+        "config/job_registry.json",
+        "config/property_contract.json"
+      ]
+    },
+    "datasets": {
+      "file_count": 12,
+      "total_bytes": 185307,
+      "sample_paths": [
+        "datasets/interface_snapshot_v1/job_194737/interface_neutral.extxyz",
+        "datasets/interface_snapshot_v1/job_194737/report.json",
+        "datasets/interface_snapshot_v1/job_194737/source_vasprun_snapshot.xml.gz",
+        "datasets/interface_snapshot_v1/job_194742/interface_neutral.extxyz",
+        "datasets/interface_snapshot_v1/job_194742/report.json",
+        "datasets/interface_snapshot_v1/job_194742/source_vasprun_snapshot.xml.gz",
+        "datasets/interface_snapshot_v1/job_194744/interface_neutral.extxyz",
+        "datasets/interface_snapshot_v1/job_194744/report.json"
+      ]
+    },
+    "deployment": {
+      "file_count": 4639,
+      "total_bytes": 96603143,
+      "sample_paths": [
+        "deployment/Ag2S_long_block_resume_GPU_v1/Ag2S_restart_comparison_GPU_v1.sbatch",
+        "deployment/Ag2S_long_block_resume_GPU_v1/archive_endpoint.py",
+        "deployment/Ag2S_long_block_resume_GPU_v1/crystal_level1_contract.py",
+        "deployment/Ag2S_long_block_resume_GPU_v1/gamma_mesh_contract.py",
+        "deployment/Ag2S_long_block_resume_GPU_v1/manifest.json",
+        "deployment/Ag2S_long_block_resume_GPU_v1/neb_raw_identity_contract.py",
+        "deployment/Ag2S_long_block_resume_GPU_v1/normalize_VASP_text_inputs.py",
+        "deployment/Ag2S_long_block_resume_GPU_v1/run.sbatch"
+      ]
+    },
+    "logs": {
+      "file_count": 728,
+      "total_bytes": 608720,
+      "sample_paths": [
+        "logs/Ag2S_restart_200039_0.log",
+        "logs/Ag2S_restart_200039_1.log",
+        "logs/Ag2S_restart_200039_2.log",
+        "logs/Ag2S_restart_200172_0.log",
+        "logs/Ag2S_restart_200172_1.log",
+        "logs/Ag2S_restart_200172_2.log",
+        "logs/AgF_HSE_closed_archive_195593.log",
+        "logs/AgF_HSE_closed_archive_195594.log"
+      ]
+    },
+    "migration_checkpoints": {
+      "file_count": 20,
+      "total_bytes": 707766,
+      "sample_paths": [
+        "migration_checkpoints/job_194779_r1/manifest.json",
+        "migration_checkpoints/job_194779_r1/Li2S_NEB/checkpoint.json",
+        "migration_checkpoints/job_194779_r1/Li2S_NEB/restart_images.traj",
+        "migration_checkpoints/job_194779_r1/Li2S_NEB/source_climb.traj",
+        "migration_checkpoints/job_194779_r1/Li3N_VLi_minus1_final/cancelled_partial_raw.zip",
+        "migration_checkpoints/job_194779_r1/Li3N_VLi_minus1_final/checkpoint.json",
+        "migration_checkpoints/job_194779_r1/Li3N_VLi_minus1_final/restart_POSCAR",
+        "migration_checkpoints/job_194779_r1/Li3N_VLi_minus1_initial/cancelled_partial_raw.zip"
+      ]
+    },
+    "models": {
+      "file_count": 12,
+      "total_bytes": 24382821,
+      "sample_paths": [
+        "models/bulk_finetune_pilot/job_194731/checkpoint_0.pth",
+        "models/bulk_finetune_pilot/job_194731/checkpoint_25.pth",
+        "models/bulk_finetune_pilot/job_194731/checkpoint_50.pth",
+        "models/bulk_finetune_pilot/job_194731/input.yaml",
+        "models/bulk_finetune_pilot/job_194731/lc.csv",
+        "models/bulk_finetune_pilot/job_194731/log.sevenn",
+        "models/bulk_finetune_pilot/job_194731/provenance.json",
+        "models/bulk_finetune_pilot/job_194731/training.stdout"
+      ]
+    },
+    "monitor": {
+      "file_count": 1,
+      "total_bytes": 17704,
+      "sample_paths": [
+        "monitor/monitor_claude_20261111.md"
+      ]
+    },
+    "project_hub": {
+      "file_count": 230,
+      "total_bytes": 99101909,
+      "sample_paths": [
+        "project_hub/compute_returns/CuF2_live_job197052.zip",
+        "project_hub/compute_returns/CuF2_live_job199921.zip",
+        "project_hub/compute_returns/CuF2_live_job200051.zip",
+        "project_hub/compute_returns/CuF2_live_job200129.zip",
+        "project_hub/compute_returns/CuF2_live_job200130.zip",
+        "project_hub/compute_returns/CuF2_live_job200186.zip",
+        "project_hub/compute_returns/CuF2_live_job200272.zip",
+        "project_hub/compute_returns/CuF2_live_job200277.zip"
+      ]
+    },
+    "queue": {
+      "file_count": 5,
+      "total_bytes": 28969,
+      "sample_paths": [
+        "queue/main_GPU_parity_194777/GPU_before.csv",
+        "queue/main_GPU_parity_194777/GPU_parity.json",
+        "queue/main_GPU_parity_194777/allocation.lock",
+        "queue/main_GPU_parity_194777/executed_script.py",
+        "queue/main_GPU_parity_194777/status.json"
+      ]
+    },
+    "reports": {
+      "file_count": 56,
+      "total_bytes": 883575,
+      "sample_paths": [
+        "reports/CONTINUE.md",
+        "reports/GPU_input_launch_failure_checkpoint.json",
+        "reports/GPU_migration_checkpoints.json",
+        "reports/GPU_migration_geometry_audit.json",
+        "reports/Li_contact_reaction_energies.json",
+        "reports/Li_contact_reaction_energies_job_194721.json",
+        "reports/Li_contact_reaction_energies_job_194760.json",
+        "reports/Li_contact_reaction_energies_job_194764.json"
+      ]
+    },
+    "results": {
+      "file_count": 40,
+      "total_bytes": 1904970,
+      "sample_paths": [
+        "results/carbonate_point18_terminal_scheduler_receipt.json",
+        "results/oxalate_source195048_terminal_sacct_proof.json",
+        "results/charged_endpoint_pair_audit_v1/Li3N_VLi_minus1/audit.json",
+        "results/charged_endpoint_pair_audit_v1/Li3N_VLi_minus1/final/CONTCAR",
+        "results/charged_endpoint_pair_audit_v1/Li3N_VLi_minus1/final/INCAR",
+        "results/charged_endpoint_pair_audit_v1/Li3N_VLi_minus1/final/KPOINTS",
+        "results/charged_endpoint_pair_audit_v1/Li3N_VLi_minus1/final/completed.json",
+        "results/charged_endpoint_pair_audit_v1/Li3N_VLi_minus1/final/provenance.json"
+      ]
+    },
+    "retro_synthesis_v1": {
+      "file_count": 763,
+      "total_bytes": 85906489,
+      "sample_paths": [
+        "retro_synthesis_v1/.venv-rxn/pyvenv.cfg",
+        "retro_synthesis_v1/.venv-rxn/bin/Activate.ps1",
+        "retro_synthesis_v1/.venv-rxn/bin/activate",
+        "retro_synthesis_v1/.venv-rxn/bin/activate.csh",
+        "retro_synthesis_v1/.venv-rxn/bin/activate.fish",
+        "retro_synthesis_v1/.venv-rxn/bin/pip",
+        "retro_synthesis_v1/.venv-rxn/bin/pip3",
+        "retro_synthesis_v1/.venv-rxn/bin/pip3.11"
+      ]
+    },
+    "scripts": {
+      "file_count": 311,
+      "total_bytes": 669142,
+      "sample_paths": [
+        "scripts/AgF_HSE_source_terminal_sacct_20261108.txt",
+        "scripts/AgF_PBE_shear_controls_GPU_v1.sbatch",
+        "scripts/AgF_hybrid_check.sbatch",
+        "scripts/AgF_hybrid_mechanics.sbatch",
+        "scripts/AgF_smearing_check.sbatch",
+        "scripts/GPU_portability.sbatch",
+        "scripts/Li2O_3x3x3_strict_endpoints_GPU_v1.sbatch",
+        "scripts/Li2O_80atom_environment_recovery_20261115.sbatch"
+      ]
+    }
+  }
+}

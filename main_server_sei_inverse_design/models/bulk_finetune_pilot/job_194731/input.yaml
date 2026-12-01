@@ -1,0 +1,67 @@
+model:
+  chemical_species: Auto
+  cutoff: 5.0
+  channel: 128
+  is_parity: false
+  lmax: 2
+  num_convolution_layer: 5
+  irreps_manual:
+  - 128x0e
+  - 128x0e+64x1e+32x2e
+  - 128x0e+64x1e+32x2e
+  - 128x0e+64x1e+32x2e
+  - 128x0e+64x1e+32x2e
+  - 128x0e
+  weight_nn_hidden_neurons:
+  - 64
+  - 64
+  radial_basis:
+    radial_basis_name: bessel
+    bessel_basis_num: 8
+  cutoff_function:
+    cutoff_function_name: XPLOR
+    cutoff_on: 4.5
+  self_connection_type: linear
+  train_shift_scale: false
+  train_denominator: false
+train:
+  random_seed: 43
+  is_train_stress: true
+  epoch: 50
+  loss: Huber
+  loss_param:
+    delta: 0.01
+  optimizer: adam
+  optim_param:
+    lr: 0.0002
+  scheduler: exponentiallr
+  scheduler_param:
+    gamma: 0.99
+  force_loss_weight: 1.0
+  stress_loss_weight: 0.1
+  per_epoch: 25
+  error_record:
+  - - Energy
+    - RMSE
+  - - Force
+    - RMSE
+  - - Stress
+    - RMSE
+  - - TotalLoss
+    - None
+  continue:
+    reset_optimizer: true
+    reset_scheduler: true
+    reset_epoch: true
+    checkpoint: <MAIN_SERVER_ROOT>/.conda/envs/sevennet/lib/python3.9/site-packages/sevenn/pretrained_potentials/SevenNet_0__11Jul2024/checkpoint_sevennet_0.pth
+  device: cpu
+data:
+  batch_size: 4
+  data_divide_ratio: 0.0
+  num_workers: 0
+  preprocess_num_cores: 2
+  data_format_args:
+    index: ':'
+  load_trainset_path:
+  - <MAIN_SERVER_ROOT>/sei_inverse_design/datasets/neutral_bulk_v1/LiF.extxyz
+  - <MAIN_SERVER_ROOT>/sei_inverse_design/datasets/neutral_bulk_v1/Li2S.extxyz

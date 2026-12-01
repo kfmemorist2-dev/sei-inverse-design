@@ -1,0 +1,26 @@
+#!/bin/bash
+#SBATCH --nice=0
+#SBATCH --array=0%6
+#SBATCH --job-name=sei_LiH_contact_reference
+#SBATCH --partition=gpu
+#SBATCH --gres=gpu:1
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=2
+#SBATCH --no-requeue
+#SBATCH --output=<MAIN_SERVER_ROOT>/sei_inverse_design/logs/LiH_contact_%A_%a.log
+source /public/software/anaconda3/etc/profile.d/conda.sh
+conda activate sevennet
+set -euo pipefail
+export SEI_VASP_GPU_APPROVAL=<MAIN_SERVER_ROOT>/sei_inverse_design/runtime/VASP_GPU_approved.json
+archive_on_exit() {
+    worker_status=$?
+    trap - EXIT
+    set +e
+    python <MAIN_SERVER_ROOT>/sei_inverse_design/scripts/archive_LiH_contact_reference_GPU_v1.py "$worker_status"
+    archive_status=$?
+    if [ "$worker_status" -ne 0 ]; then exit "$worker_status"; fi
+    exit "$archive_status"
+}
+trap archive_on_exit EXIT
+python <MAIN_SERVER_ROOT>/sei_inverse_design/deployment/LiH_contact_reference_GPU_v1/run_crystal_cohort_level1_GPU_v1.py

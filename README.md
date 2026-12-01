@@ -1,13 +1,40 @@
-# Multiscale Inverse Design of Lithium-Metal Solid Electrolyte Interphases (SEI)
+# SEI Inverse Design — Complete Source Code, DFT/MD Calculation Workflows, Multiphysics Solvers & Inverse Inference Network
 
-Open-source reproducibility repository containing all crystal/interface lattice structures, DFT workflow generators and raw-output auditors, periodic Master-Equation ion-transport solvers, 3D `64^3` GPU FVM/FEM polycrystalline continuum mechanics & debonding solvers, the closed-loop Inverse SEI Generation Network, and stoichiometric/moisture-gated MILP retrosynthesis tools.
+**GitHub Account:** [`kfmemorist2-dev`](https://github.com/kfmemorist2-dev)  
+**Companion Full Raw Datasets:** Hosted on **Zenodo** (open-access categorized raw VASP DFT, 3D multiphysics, inverse candidate, and electrolyte MD archives).
 
-## Companion Full Unfiltered Raw DFT & MD Open Datasets (Zenodo)
-All unfiltered raw VASP calculation inputs, lattice structures, and outputs accumulated across the full calculation campaign (`5,468` VASP calculation directories across main + P40 GPU clusters: `INCAR`, `KPOINTS`, `POSCAR`, `CONTCAR`, `OUTCAR`, `vasprun.xml`, `OSZICAR`, `XDATCAR`, `DOSCAR`, `EIGENVAL`, and complete `POTCAR` `TITEL`/`ENMAX`/`ZVAL`/`SHA-256` provenance manifests, with proprietary `POTCAR` pseudopotential bodies excluded per VASP license) together with the electrolyte solvation molecular dynamics (MD) datasets are archived in full on Zenodo.
+## Overview
+This repository hosts **all source codes, calculation drivers, parameter extraction routines, validation suites, 3D continuum multiphysics solvers, inverse inference/generation network implementations, stoichiometric MILP retrosynthesis tools, crystal/interface lattice structures, and complete server file-path manifests** for the multiscale inverse design of lithium-metal solid electrolyte interphases (SEIs).
 
-## Repository Structure
-- `structures/` — All `171` standardized ordered `.cif` crystal structures (`192` raw catalog structures across `36` formulas), heterophase interface supercells, and equilibrated electrolyte MD coordinate snapshots (`LiFSI/DME` and `LiPF6/EC-DMC`).
-- `data/` — Sanitized `sei_crystal_phases.sqlite` (`557` raw-audited property observations), CSV summary tables, all `12` multi-GPU `64^3` V100 multiphysics shards (`>1,950` 3D PDE solves), and standalone interactive 3D WebGL viewers (`.html`).
-- `src/` & `scripts/` — Core DFT input preparation, strict VASP raw-output auditors, `periodic_kinetic_network.py` (`3x3` non-Bravais diffusivity tensors), `gpu_3d_composite_multiphysics.py` (`64^3` FVM conduction + periodic brick FEM elasticity + heterophase peel tractions), V100 Wave 1–4 drivers, Blinn-Phong 3D lattice/MD renderer, and publication figure generators.
-- `retrosynthesis/` — `route_milp.py`, `retro_lp.py`, `route_inventory.py`, and `analyze_gassing_water_and_channel_survival.py` (`<=10 ppm H2O` trace-moisture/HF channel survival).
-- `tests/` — Automated regression suite (`167` unit tests).
+All raw computational outputs (`5,468+` VASP DFT calculation directories across `107` main-server campaigns + dedicated GPU clusters, `1,950+` `64^3` 3D PDE solutions, and electrolyte solvation MD trajectories) are hosted in full in categorized open-access archives on **Zenodo**.
+
+---
+
+## Repository Directory Architecture
+
+1. **`main_server_sei_inverse_design/` — Complete Main-Server Code Tree (`1,700+` Scripts & Drivers)**
+   - Exact sanitized mirror of `<MAIN_SERVER_ROOT>/sei_inverse_design`:
+     - `sei.py` & `scripts/`: High-throughput DFT input preparation (`prepare_*.py`), Slurm GPU array/recovery schedulers (`queue_*.py`), strict raw VASP `OUTCAR`/`vasprun.xml` force/stress/PAW-identity auditors (`audit_*.py`), bandgap & `6x6` finite-strain elastic tensor $C_{ij}$ extractors, vacancy/CI-NEB transport builders, and multi-objective screening routines.
+     - `campaigns/<campaign_name>/`: Per-campaign `executed_driver.py`, `executed_preparer.py`, `executed_analyzer.py`, and polar/interface compensation routines across all `107` DFT & composite campaigns.
+     - `models/`, `retro_synthesis_v1/`, `project_hub/`: Surrogate validation (`SevenNet` bulk/elastic benchmarks), retrosynthesis inventories, and audit reports.
+
+2. **`p40_cluster_sei_inverse_design/` — Dedicated GPU Cluster DFT/NEB & Screening Scripts**
+   - Exact sanitized mirror of `<P40_SERVER_ROOT>/sei_inverse_design` (`scripts/`, `deployment/`), including chunked `beta-Li3N` `Wyckoff 2b -> 4f` escape drivers, strict `Li3PO4` NEB stages, metal/Li surface slab convergence auditors, and multi-objective candidate-set assemblers.
+
+3. **`src/` & `scripts/` — Multiscale Transport, `64^3` 3D Continuum Mechanics & Inverse Network Implementation**
+   - `src/periodic_kinetic_network.py`: Exact periodic non-Bravais Master-Equation `3x3` vacancy diffusivity tensor $\mathbf{D}_V$, Hermite Normal Form (`HNF`) percolation-rank proof, and correlation-factor solver.
+   - `scripts/gpu_3d_composite_multiphysics.py`: Full-field `64^3` (`983,040`-DOF) FP64 CUDA/NumPy 3D FVM ionic/electronic conduction solver coupled with periodic trilinear brick FEM elasticity, polycrystalline grain tensor rotation $\mathbf{C}(\mathbf{x}) = \mathbf{R}(\mathbf{g})\cdot\mathbf{C}^{\text{DFT}}$, and heterophase peel/shear debonding traction evaluation.
+   - `scripts/run_v100_3gpu_composite_atlas.py` & `run_v100_wave2..4_*.py`: Multi-GPU candidate generation, Bayesian/Sobol variance decomposition (`n = 1,000`), `[001]` vs untextured `LiF` peel stress, metallic `Ag^0` `10 vol%` percolation cliff, and Voronoi/tilt/thickness tolerance drivers.
+   - `scripts/blinn_phong_3d_engine.py` & `render_*.py`: Z-buffered 3D crystal lattice, MD solvation shell, and publication figure renderers.
+
+4. **`retrosynthesis/` — Stoichiometric LP/MILP Retrosynthesis & Trace-Moisture Survival**
+   - `route_milp.py`, `retro_lp.py`, `route_inventory.py`, and `analyze_gassing_water_and_channel_survival.py`: Reaction-hypergraph mass/volume conservation and `<= 10 ppm H2O` trace-moisture/`HF` crown-plugging & gassing models.
+
+5. **`structures/` & `data/` — Lattice Structures, Sanitized SQLite DB & Interactive 3D Viewers**
+   - All `171` standardized ordered `.cif` crystal lattices (`192` raw catalog `.cif`s across `36` target formulas), coherent interface supercells, equilibrated `LiFSI/DME` & `LiPF6/EC-DMC` MD snapshots, `sei_crystal_phases.sqlite`, `12` V100 `64^3` JSON atlases, and standalone `.html` 3D WebGL viewers.
+
+6. **`server_file_manifests/` — Complete Main-Server File-Path Index (`132,763` Paths)**
+   - `MAIN_SERVER_DIRECTORY_SUMMARY_107_CAMPAIGNS.json` & `MAIN_SERVER_ALL_132763_FILE_PATHS.tsv`: Complete inventory mapping every server file path and byte size to the categorized Zenodo raw-data archives.
+
+7. **`tests/` — Automated Verification Suite**
+   - `167` unit and regression tests covering DFT provenance contracts, Master-Equation detailed balance, 3D FVM/FEM parity, and MILP stoichiometry.
