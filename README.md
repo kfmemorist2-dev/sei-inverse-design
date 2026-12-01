@@ -60,6 +60,6 @@ All raw DFT (`INCAR`, `KPOINTS`, `POSCAR`, `CONTCAR`, `OUTCAR`, `vasprun.xml`, `
 | `05_SEI_Interfaces_Cleavage_and_Li_Contact_DFT_Raw.tar.gz` | Unfiltered raw VASP coherent heterophase interfaces (`LiF/Li2S`, `Ag/LiF`, `Li/SEI`), cleavage, and work-of-adhesion slabs |
 | `06_SEI_Composite_Texture_and_Cluster_Workflow_Raw.tar.gz` | Composite texture, backend parity, campaign logs, surrogate checkpoints, and retrosynthesis raw tables |
 | `07_SEI_Electrolyte_Solvation_and_Interface_MD_Raw.tar.gz` | Unfiltered electrolyte solvation MD (`LiFSI/DME`, `LiPF6/EC-DMC`, polysulfide/nitrate) trajectories and radial solvation shells |
-| `08_SEI_P40_Cluster_DFT_Raw.tar.gz` | Unfiltered raw VASP outputs (`154` runs: `beta-Li3N` escape, `Li3PO4` strict NEB, `Li/Ag` surface slabs) from the P40 GPU cluster |
+| `08_SEI_P40_Cluster_DFT_Raw.tar.xz` | Unfiltered raw VASP outputs (`154` runs: `beta-Li3N` escape, `Li3PO4` strict NEB, `Li/Ag` surface slabs) from the P40 GPU cluster |
 | `09_SEI_V100_Cluster_DFT_Raw.tar.gz` | Unfiltered raw VASP outputs (held-out `PK2` elastic probes, campaign queues, and results) from the V100 GPU cluster |
 
