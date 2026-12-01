@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "phase": "alpha_Li3N",
+    "case": "Li3N_escaped_direction_probe_v1",
+    "atoms": 31,
+    "charge_e": -1,
+    "NELECT": 110,
+    "expected_paw_valence": {
+      "Li": 3,
+      "N": 5
+    },
+    "ENCUT_eV": 950,
+    "kmesh": [
+      4,
+      4,
+      3
+    ],
+    "source_escape_audit": "results/nitride_escape_raw_audits/20261107T191217Z/analysis.json",
+    "source_escape_audit_sha256": "3140a4fb02e9b39588cf6e29bb7b8650f0bdb9ea72fcfcfc6653cc613cf92af8",
+    "source_branch": "plus_escape",
+    "source_XML_sha256": "eccace7858faedb619ff0e7b3d45fc1d2436dfc3d792a4cc879944a3064f7735",
+    "source_energy_eV": -119.3738317,
+    "source_force_eV_A": 0.00019903742889215587,
+    "source_escape_package_manifest_sha256": "27648e09ffa204beef844c65ab2c744827ef566af84c60a478b792ae2dc434b5",
+    "direction_max_atom_normalized": [
+      [
+        4.67166994594396e-06,
+        0.002916276199262233,
+        -0.007287231474391962
+      ],
+      [
+        -0.0046713162338671895,
+        -0.0014919656267814053,
+        0.009589478976831604
+      ],
+      [
+        0.0209277728051946,
+        0.004892106338953866,
+        0.012733677721039715
+      ],
+      [
+        -9.25404431655472e-07,
+        0.016414218298518062,
+        -0.020169232385243607
+      ],
+      [
+        5.134002010637655e-06,
+        -0.003111481466788581,
+        -0.01263442515351868
+      ],
+      [
+        0.004674281660147257,
+        -0.0014939569200998653,
+        0.009583435281848554
+      ],
+      [
+        -0.02092993691258956,
+        0.004885634607402883,
+        0.012735411948205985
+      ],
+      [
+        -5.860939271549879e-06,
+        -0.08769908500298387,
+        0.9961470124711959
+      ],
+      [
+        -2.2059942825161325e-07,
+        0.062190094749083324,
+        0.7673614447372985
+      ],
+      [
+        -0.06053871065645153,
+        0.0742795746770805,
+        0.9079795360043361
+      ],
+      [
+        0.03739251492769014,
+        -0.05963058386655557,
+        0.7715092596940878
+      ],
+      [
+        -1.4411041623434232e-05,
+        0.008575498554083122,
+        0.629314953920931
+      ],
+      [
+        1.3898017170882236e-05,
+        -0.01846540191019411,
+        0.5972855461685023
+      ],
+      [
+        0.060516775686842585,
+        0.07426364998772352,
+        0.9079737164910668
+      ],
+      [
+        -0.03737510231109301,
+        -0.059626281302495726,
+        0.7715093668792601
+      ],
+      [
+        0.051778326283562735,
+        0.06128815762890903,
+        -0.8433580920548897
+      ],
+      [
+        -0.0714153293221937,
+        -0.06933613862644174,
+        -0.9281137060911203
+      ],
+      [
+        -4.43291189235487e-06,
+        -0.0066060263819494374,
+        -0.5709706999718542
+      ],
+      [
+        1.4084265184022056e-05,
+        0.001807041255454043,
+        -0.615647027057321
+      ],
+      [
+        -0.051795461230083044,
+        0.061286554221598774,
+        -0.8433545855460306
+      ],
+      [
+        0.07142779122191525,
+        -0.06934683718623191,
+        -0.9281131522348296
+      ],
+      [
+        -7.322222860779853e-06,
+        -0.04503432537349448,
+        -0.7451912462225292
+      ],
+      [
+        4.260629814909058e-06,
+        0.0558238834198736,
+        -0.8742391552092773
+      ],
+      [
+        -1.0995955823328904e-05,
+        0.02401550207563684,
+        0.02402251308684619
+      ],
+      [
+        9.60632658895701e-06,
+        -0.03649935390283166,
+        -0.03860152423192761
+      ],
+      [
+        -0.01321919061149546,
+        0.0015667220570774623,
+        0.015293332604485253
+      ],
+      [
+        0.014023581475036314,
+        -0.0008694386561513036,
+        0.008558275058010305
+      ],
+      [
+        -6.204827226655269e-06,
+        0.039166936747297654,
+        -0.020752853495828165
+      ],
+      [
+        9.059659877305668e-06,
+        -0.03485897624030713,
+        -0.01701096714764506
+      ],
+      [
+        0.013205758374327425,
+        0.0015676581958383494,
+        0.01529028163091846
+      ],
+      [
+        -0.014012095824977464,
+        -0.0008696565504864366,
+        0.0085566556015422
+      ]
+    ],
+    "direction_definition": "Actual old converged chain image1-image0, unwrapped Cartesian; uniform translation removed; maximum atom norm normalized to1",
+    "probe_amplitudes_A": [
+      0.0075,
+      0.015
+    ],
+    "scope": "One prior negative direction at the actual escaped charged endpoint; neither full Hessian nor paired vacancy hop/barrier or absolute conductivity"
+  },
+  "records": [
+    {
+      "endpoint": "center",
+      "folder": "center",
+      "NELECT": 110,
+      "amplitude_A": 0.0
+    },
+    {
+      "endpoint": "minus0075",
+      "folder": "minus0075",
+      "NELECT": 110,
+      "amplitude_A": -0.0075
+    },
+    {
+      "endpoint": "plus0075",
+      "folder": "plus0075",
+      "NELECT": 110,
+      "amplitude_A": 0.0075
+    },
+    {
+      "endpoint": "minus015",
+      "folder": "minus015",
+      "NELECT": 110,
+      "amplitude_A": -0.015
+    },
+    {
+      "endpoint": "plus015",
+      "folder": "plus015",
+      "NELECT": 110,
+      "amplitude_A": 0.015
+    }
+  ],
+  "calculation_kind": "static_single_point",
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "combined/Li_sv_N/POTCAR",
+  "expected_PAW_sha256": "68a5f5aec161715d3e809258d8888dbda8d62ab6f1474ecc895dbe15ebd22772",
+  "required_GPU_binary_sha256": "43aff5967f03503e0ad38fc52fc92ad97f09bad8d1ad4fbb4e4246b8e46fcce2",
+  "production_transport_admitted": false,
+  "training_admitted": false,
+  "files": {
+    "queue_Li3N_escaped_direction_probe_v1.py": "3a92badbc9bd114ba81b27939020a53e960fd336d58207eb022b2e63b738dc1f",
+    "source_escape.xml": "eccace7858faedb619ff0e7b3d45fc1d2436dfc3d792a4cc879944a3064f7735",
+    "center/INCAR": "aab2054d39baae2fe43f5f8f11c093ced75583b962e25e9fb0b0d24aeb49439d",
+    "center/input_text_encoding.json": "a6aa77cd553dc10a6898f0efebb8412e1319c3727f2acac3a740c41c48732b7b",
+    "center/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "center/POSCAR": "c719fed7c07d3a7a871079f79d4aeb242d5b3a7b17fc5f54c42ca6f2bb93e8b0",
+    "minus0075/INCAR": "aab2054d39baae2fe43f5f8f11c093ced75583b962e25e9fb0b0d24aeb49439d",
+    "minus0075/input_text_encoding.json": "3997eb5bbe03dfc35c86a636a9a5a555a02a2189534e0573eceb258978c181a3",
+    "minus0075/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "minus0075/POSCAR": "88c425e052e96e065adb05aa127c9e807a0052c2f1e15243b1dff151338b7d6f",
+    "minus015/INCAR": "aab2054d39baae2fe43f5f8f11c093ced75583b962e25e9fb0b0d24aeb49439d",
+    "minus015/input_text_encoding.json": "0e6eb6be4e9768011e502fb1290d7c69f9db512679ce774c5fa655915de60656",
+    "minus015/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "minus015/POSCAR": "d791494ff7a914fd0c0293a2def9ff490b8961f6cc019b437d82005b59a8b8c8",
+    "plus0075/INCAR": "aab2054d39baae2fe43f5f8f11c093ced75583b962e25e9fb0b0d24aeb49439d",
+    "plus0075/input_text_encoding.json": "060555875ec50bb0308f4564b35e12456780916b65a55fd2f20f90328864193c",
+    "plus0075/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "plus0075/POSCAR": "7a81d0616aff9a61601cb846570b56a35ead535e7c9a8c0be1a9db8940eea7d7",
+    "plus015/INCAR": "aab2054d39baae2fe43f5f8f11c093ced75583b962e25e9fb0b0d24aeb49439d",
+    "plus015/input_text_encoding.json": "72d57338848f34c8ce97f4b6954d1b48599c73025b1cdd69fc44c7302af38c0e",
+    "plus015/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "plus015/POSCAR": "55bcb20bc58c105ae2faba4200ca94a365df1b2a221df167b8c17598489f04ca"
+  }
+}

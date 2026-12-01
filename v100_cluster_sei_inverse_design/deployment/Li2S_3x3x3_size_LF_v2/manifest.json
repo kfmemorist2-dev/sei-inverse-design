@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "case": "Li2S_3x3x3_VLi_minus1_LF_v2",
+    "phase": "Li2S",
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 80,
+    "charge_e": -1,
+    "NELECT": 322,
+    "vacancy_site_in_perfect": 0,
+    "final_vacancy_site_in_perfect": 39,
+    "moving_atom_after_removal": 38,
+    "hop_distance_A": 2.8497508647895398,
+    "imposed_vacancy_fraction": 0.018518518518518517,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6
+    },
+    "ENCUT_eV": 750,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "comparison_case": "Li2S_2x2x2_23atom_qminus1_ENCUT750_k4",
+    "comparison_note": "Larger cell and slightly denser reciprocal sampling; k convergence is a separate check",
+    "neutral_defect_or_equilibrium_carrier_population": false,
+    "ionic_conductivity_S_cm": null
+  },
+  "records": [
+    {
+      "endpoint": "initial",
+      "folder": "initial"
+    },
+    {
+      "endpoint": "final",
+      "folder": "final"
+    }
+  ],
+  "files": {
+    "metadata.json": "db83c895ff1201c5e886be9c612ab110a304d9afa01da80694a8438878c261c3",
+    "perfect_reference_POSCAR": "b507932244a45f8b86a7b245983c89b12a45328df0edf5e7164ff86d3a776773",
+    "final/INCAR": "de1d833f8254b522dc262eda13b57bdfa369234188fe75e37c50b93e2644e3be",
+    "final/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "final/POSCAR": "34873b5dddfa92055254bf15804b3de7f1bf7ce4a0830f040207485f8c51d27f",
+    "initial/INCAR": "de1d833f8254b522dc262eda13b57bdfa369234188fe75e37c50b93e2644e3be",
+    "initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "initial/POSCAR": "d40e7a88b15af9662f6d1f7c3675bb2e8781468090ab9e5eafeacddc662ef3f3"
+  },
+  "private_PAW_source": "parity_inputs/charged_vacancy_endpoint/POTCAR",
+  "force_acceptance_eV_A": 0.025,
+  "requires_actual_GPU_backend_parity": true,
+  "production_transport_admitted": false
+}

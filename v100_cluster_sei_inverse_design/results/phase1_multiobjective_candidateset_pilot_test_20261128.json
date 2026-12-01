@@ -1,0 +1,386 @@
+{
+ "all_axis_available_not_admitted": [],
+ "created_utc": "2026-11-28T00:08:06Z",
+ "gates_pending": [
+  "elastic k-mesh convergence audit (168 cases, GPU)",
+  "AgF C44<0 stability resolution (audit)",
+  "Li3PO4 Li-vacancy NEB barrier (GPU)",
+  "Li2S barrier re-consolidation (V100 cross-note 0.305 eV)",
+  "Li/Ag bulk elastic references (GPU)",
+  "production band-gap re-extraction from elastic-audit singles (168 cases, GPU); pilot gap from frozen-ion statics done 2026-11-28",
+  "fraction model screening (3 models, GPU)",
+  "10-frame holdout DFT labels (GPU)"
+ ],
+ "inputs": {
+  "fraction_LiF_Li2O": {
+   "path": "<P40_SERVER_ROOT>/sei_inverse_design/results/phase1_topology_fraction_analysis_LiF_Li2O_20261128.json"
+  },
+  "fraction_LiF_Li2S": {
+   "path": "<P40_SERVER_ROOT>/sei_inverse_design/results/phase1_topology_fraction_analysis_20261128.json"
+  },
+  "screening": {
+   "path": "results/phase1_multiobjective_screening_prodpath_test_20261128.json",
+   "sha256": "46b5c313a74f21e92a55128cbc43c52809aec37dda21969b0a2fe457d3d2c1fa"
+  }
+ },
+ "label": "pilot_20261128",
+ "min_gap_eV": 1.0,
+ "multiobjective_candidates": [
+  {
+   "G_VRH_GPa": 38.26,
+   "K_VRH_GPa": 55.51,
+   "admitted": true,
+   "axes_available": {
+    "ductility": true,
+    "insulation": true,
+    "stiffness": true,
+    "transport": true
+   },
+   "below_min_gap_eV": false,
+   "ductility_K_over_G": 1.4509,
+   "elastic_flag": "ok",
+   "gap_caveat": null,
+   "gap_eV": 1.1014,
+   "gap_spread_eV": 0.1081,
+   "migration_Ea_min_eV": 0.0,
+   "phase": "Li3N",
+   "score": 0.6124,
+   "score_components": {
+    "ductility": 1.0,
+    "insulation": 0.0,
+    "stiffness_K": 0.3747,
+    "transport": 1.0,
+    "young_E": 0.1666
+   }
+  },
+  {
+   "G_VRH_GPa": 48.02,
+   "K_VRH_GPa": 68.66,
+   "admitted": true,
+   "axes_available": {
+    "ductility": true,
+    "insulation": true,
+    "stiffness": true,
+    "transport": true
+   },
+   "below_min_gap_eV": false,
+   "ductility_K_over_G": 1.4298,
+   "elastic_flag": "ok",
+   "gap_caveat": null,
+   "gap_eV": 8.8678,
+   "gap_spread_eV": 0.1796,
+   "migration_Ea_min_eV": 0.65448,
+   "phase": "LiF",
+   "score": 0.5922,
+   "score_components": {
+    "ductility": 0.925,
+    "insulation": 1.0,
+    "stiffness_K": 0.6906,
+    "transport": 0.0,
+    "young_E": 0.453
+   }
+  },
+  {
+   "G_VRH_GPa": 69.12,
+   "K_VRH_GPa": 81.54,
+   "admitted": true,
+   "axes_available": {
+    "ductility": true,
+    "insulation": true,
+    "stiffness": true,
+    "transport": true
+   },
+   "below_min_gap_eV": false,
+   "ductility_K_over_G": 1.1797,
+   "elastic_flag": "ok",
+   "gap_caveat": null,
+   "gap_eV": 5.2681,
+   "gap_spread_eV": 0.0938,
+   "migration_Ea_min_eV": 0.291071,
+   "phase": "Li2O",
+   "score": 0.5812,
+   "score_components": {
+    "ductility": 0.0366,
+    "insulation": 0.5365,
+    "stiffness_K": 1.0,
+    "transport": 0.5553,
+    "young_E": 1.0
+   }
+  },
+  {
+   "G_VRH_GPa": 34.13,
+   "K_VRH_GPa": 39.91,
+   "admitted": true,
+   "axes_available": {
+    "ductility": true,
+    "insulation": true,
+    "stiffness": true,
+    "transport": true
+   },
+   "below_min_gap_eV": false,
+   "ductility_K_over_G": 1.1694,
+   "elastic_flag": "ok",
+   "gap_caveat": null,
+   "gap_eV": 3.6627,
+   "gap_spread_eV": 0.0374,
+   "migration_Ea_min_eV": 0.305323,
+   "phase": "Li2S",
+   "score": 0.226,
+   "score_components": {
+    "ductility": 0.0,
+    "insulation": 0.3298,
+    "stiffness_K": 0.0,
+    "transport": 0.5335,
+    "young_E": 0.0
+   }
+  }
+ ],
+ "topology": {
+  "LiF_Li2O": {
+   "dcuts_A": [
+    2.8,
+    3.2
+   ],
+   "frames": [
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.2045,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.0924,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.8708,
+     "target_fraction": 0.1
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.3673,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.1783,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.7507,
+     "target_fraction": 0.2
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.4865,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.2498,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.6508,
+     "target_fraction": 0.3
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.3051,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.3602,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.5729,
+     "target_fraction": 0.4
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.72,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.4167,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.4176,
+     "target_fraction": 0.5
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.5455,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.5288,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.3373,
+     "target_fraction": 0.6
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.3673,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.6597,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.2436,
+     "target_fraction": 0.7
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.2466,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.7598,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.1719,
+     "target_fraction": 0.8
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.1241,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.8724,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.0913,
+     "target_fraction": 0.9
+    }
+   ],
+   "name": "LiF|Li2O",
+   "path": "<P40_SERVER_ROOT>/sei_inverse_design/results/phase1_topology_fraction_analysis_LiF_Li2O_20261128.json",
+   "sha256": "ae8f62ef89ec9e958c517889dacf819f8a01f22453d7f6a67033273e789678f2"
+  },
+  "LiF_Li2S": {
+   "dcuts_A": [
+    2.8,
+    3.2
+   ],
+   "frames": [
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.2045,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.0924,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.8708,
+     "target_fraction": 0.1
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.3673,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.1783,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.7507,
+     "target_fraction": 0.2
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.4865,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.2498,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.6508,
+     "target_fraction": 0.3
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.3051,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.3602,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.5729,
+     "target_fraction": 0.4
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.72,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.4167,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.4176,
+     "target_fraction": 0.5
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.5455,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.5288,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.3373,
+     "target_fraction": 0.6
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.814216,
+     "interface_atom_fraction": 0.3673,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.6597,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.2436,
+     "target_fraction": 0.7
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.2466,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.7598,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.1719,
+     "target_fraction": 0.8
+    },
+    {
+     "contact_areal_density_2p8_A2": 0.342828,
+     "contact_areal_density_3p2_A2": 0.771362,
+     "interface_atom_fraction": 0.1241,
+     "n_frames": 3,
+     "percolating_3p2": true,
+     "ph0_largest_domain_frac": 1.0,
+     "ph0_z_coverage": 0.8724,
+     "ph1_largest_domain_frac": 1.0,
+     "ph1_z_coverage": 0.0913,
+     "target_fraction": 0.9
+    }
+   ],
+   "name": "LiF|Li2S",
+   "path": "<P40_SERVER_ROOT>/sei_inverse_design/results/phase1_topology_fraction_analysis_20261128.json",
+   "sha256": "4a0cefcce3913b71fadd746dc1ec875d1cfd42b68fff2015a158b8a8a7fe09b5"
+  }
+ },
+ "verdict": "PILOT-LEVEL candidate set (not production-verified; gates pending 8)",
+ "weights": {
+  "ductility": 0.2,
+  "insulation": 0.2,
+  "stiffness_K": 0.3,
+  "transport": 0.3,
+  "young_E": 0.0
+ }
+}

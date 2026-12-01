@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "case": "LiF_frozen_checks_v1",
+    "phase": "LiF",
+    "atoms": 53,
+    "charge_e": -1,
+    "NELECT": 268,
+    "expected_paw_valence": {
+      "Li": 3,
+      "F": 7
+    },
+    "source_trajectory_sha256": "47e7533aa584b876df4387e5241a873974fea2347d9587948349e745a93d4bf3",
+    "reference_pilot_barrier_eV": 0.6573733799999957,
+    "frozen_difference_target_eV": 0.01,
+    "limitation": "Frozen original-pilot initial/saddle; target10meV is specific to the ~0.657eV LiF path. Not a reoptimized strong-setting path or conductivity."
+  },
+  "records": [
+    {
+      "endpoint": "reference_initial",
+      "folder": "reference_initial",
+      "setting": "reference",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "reference_saddle",
+      "folder": "reference_saddle",
+      "setting": "reference",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut1250_initial",
+      "folder": "cut1250_initial",
+      "setting": "cut1250",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 268,
+      "ENCUT_eV": 1250,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut1250_saddle",
+      "folder": "cut1250_saddle",
+      "setting": "cut1250",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 268,
+      "ENCUT_eV": 1250,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "kfine_initial",
+      "folder": "kfine_initial",
+      "setting": "kfine",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "kfine_saddle",
+      "folder": "kfine_saddle",
+      "setting": "kfine",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "combined/Li_sv_F/POTCAR",
+  "force_acceptance_eV_A": 0.025,
+  "production_transport_admitted": false,
+  "files": {
+    "cut1250_initial/INCAR": "dbc0abcbf0182056a56cae11ee9326ecf3cf1b86415eaa0b24bd3fd63a0e6432",
+    "cut1250_initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "cut1250_initial/POSCAR": "0eee6774ea171a72876be4d68d5f12acdfc3fd6e17e2e38753640354abcbb478",
+    "cut1250_saddle/INCAR": "dbc0abcbf0182056a56cae11ee9326ecf3cf1b86415eaa0b24bd3fd63a0e6432",
+    "cut1250_saddle/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "cut1250_saddle/POSCAR": "8313b17fb74843703552eefdbeaa7e9e4232d4a61d9731b9f01cd016a8decbf4",
+    "kfine_initial/INCAR": "6efb15072b7dd67ef4032a94b76b5583fd4afc80abbe2a6c85ea739e638e8126",
+    "kfine_initial/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "kfine_initial/POSCAR": "0eee6774ea171a72876be4d68d5f12acdfc3fd6e17e2e38753640354abcbb478",
+    "kfine_saddle/INCAR": "6efb15072b7dd67ef4032a94b76b5583fd4afc80abbe2a6c85ea739e638e8126",
+    "kfine_saddle/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "kfine_saddle/POSCAR": "8313b17fb74843703552eefdbeaa7e9e4232d4a61d9731b9f01cd016a8decbf4",
+    "reference_initial/INCAR": "6efb15072b7dd67ef4032a94b76b5583fd4afc80abbe2a6c85ea739e638e8126",
+    "reference_initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "reference_initial/POSCAR": "0eee6774ea171a72876be4d68d5f12acdfc3fd6e17e2e38753640354abcbb478",
+    "reference_saddle/INCAR": "6efb15072b7dd67ef4032a94b76b5583fd4afc80abbe2a6c85ea739e638e8126",
+    "reference_saddle/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "reference_saddle/POSCAR": "8313b17fb74843703552eefdbeaa7e9e4232d4a61d9731b9f01cd016a8decbf4"
+  }
+}

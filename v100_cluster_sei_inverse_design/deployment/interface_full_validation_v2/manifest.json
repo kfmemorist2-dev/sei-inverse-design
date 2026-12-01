@@ -1,0 +1,73 @@
+{
+  "complete_SCF_frames": 27,
+  "admitted_frames": 27,
+  "issues": [],
+  "actual_charge_e": 0.0,
+  "XML_document_closed": true,
+  "XML_sha256": "84a60199969e3017564949c3d50838a37db67b5c10f43c00f3dc5f235f185603",
+  "ENCUT_eV": 1050.0,
+  "structure_family": "LiF_Li2S_coherent_101_101_original_interface",
+  "native_relaxation_result": {
+    "energy_eV": -223.3158016,
+    "stress_GPa": [
+      [
+        -0.460089843,
+        -0.005342735,
+        -1.2033863910000002
+      ],
+      [
+        -0.0053427610000000006,
+        1.5025842200000001,
+        -0.4616092680000001
+      ],
+      [
+        -1.203386365,
+        -0.46160930000000006,
+        -0.225293844
+      ]
+    ],
+    "max_force_eV_A": 0.7210268711322715,
+    "ionic_steps": 27,
+    "electronic_converged": true,
+    "mobile_max_force_eV_A": 0.03551114951459893,
+    "stage": "relaxation_complete_requires_numerical_and_surface_QA",
+    "relaxed": true,
+    "metadata": {
+      "source": "results\\atomistic_interfaces\\LiF_Li2S_101_101\\candidate-0001.cif",
+      "atoms": 50,
+      "mobile_atoms": 36,
+      "fixed_layers_at_each_end": 2,
+      "kmesh": [
+        5,
+        4,
+        1
+      ],
+      "paw_order": [
+        "Li_sv",
+        "S",
+        "F"
+      ],
+      "status": "prepared_geometry_relaxation_pilot",
+      "electronic_charge": 0,
+      "formation_energy": null,
+      "ionic_barrier": null,
+      "caveats": [
+        "Input in-plane lattice comes from matched experimental seeds",
+        "No interface energy until identically strained reference slabs are computed",
+        "k mesh, slab thickness, vacuum, terminations and lateral displacement require convergence",
+        "Fixed outer atomic layers follow the original interface relaxation concept"
+      ]
+    },
+    "production_accepted": false
+  },
+  "mobile_atoms": 36,
+  "fixed_atoms": 14,
+  "source_archive": "interface_LiF_Li2S_101_101_20261105T012611Z.zip",
+  "source_archive_sha256": "c05667eddf40f61131da3facf9666dd1525059717bf058a65a694fda55200614",
+  "data_file": "frames.extxyz",
+  "data_sha256": "c47bae8f1c00223710a13db07ad3a74cf4754ea7cc35b7d72f7ffc363c3a6f5b",
+  "forces_include_fixed_atom_constraint_reactions": true,
+  "training_admitted": false,
+  "production_MD_admitted": false,
+  "energy_of_adhesion_J_m2": null
+}

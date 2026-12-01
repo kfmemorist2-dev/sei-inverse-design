@@ -1,0 +1,46 @@
+{
+  "case": "Li2S_3x3x3_VLi_minus1",
+  "metadata": {
+    "case": "Li2S_3x3x3_VLi_minus1_LF_v2",
+    "phase": "Li2S",
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 80,
+    "charge_e": -1,
+    "NELECT": 322,
+    "vacancy_site_in_perfect": 0,
+    "final_vacancy_site_in_perfect": 39,
+    "moving_atom_after_removal": 38,
+    "hop_distance_A": 2.8497508647895398,
+    "imposed_vacancy_fraction": 0.018518518518518517,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6
+    },
+    "ENCUT_eV": 750,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "comparison_case": "Li2S_2x2x2_23atom_qminus1_ENCUT750_k4",
+    "comparison_note": "Larger cell and slightly denser reciprocal sampling; k convergence is a separate check",
+    "neutral_defect_or_equilibrium_carrier_population": false,
+    "ionic_conductivity_S_cm": null
+  },
+  "source_pending_hold_required": false,
+  "PAW_sha256": "101be7415b33f9e31833ce9e43e905f3cb5d5e88881e2987218227b747be4181",
+  "intermediate_images": 5,
+  "scientific_scope": "80atom 3x3x3 qminus1 sulfide vacancy pilot; compare to 23atom path only after full force/raw audit. Not absolute conductivity.",
+  "files": {
+    "audit.json": "eaadbb47ede2d6476514ba4f685e98504aed3e962d7a5be08fcc7db163fb9889",
+    "final/CONTCAR": "eadd2d2c70e99aa3dc1270f0b270c85f16f9de6a05e070fa1077fca51a8caf86",
+    "final/vasprun.xml": "6902a2d4aefe21254ebbaf1b8465642089c3cbc7339291bc7a1553acb87b7104",
+    "initial/CONTCAR": "addc4ba9299837490d725269af67fd8563e94b52034c1753394f54253432df50",
+    "initial/vasprun.xml": "cc08fd1e99c9c45179da91b996a18c3314d377711a1ebc79388a9c0414da2227"
+  }
+}

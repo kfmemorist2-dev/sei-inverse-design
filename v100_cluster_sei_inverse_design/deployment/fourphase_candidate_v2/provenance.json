@@ -1,0 +1,183 @@
+{
+  "training_manifest": {
+    "phases": [
+      {
+        "phase": "LiF",
+        "frames": 38,
+        "stages": [
+          {
+            "stage": "relax",
+            "complete_SCF_frames": 4,
+            "admitted_frames": 4,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "583465d24ef4e73aee0e599e4f30282e4b5793e1b39248697e52fd3415e5e389",
+            "ENCUT_eV": 1050.0
+          },
+          {
+            "stage": "elastic",
+            "complete_SCF_frames": 17,
+            "admitted_frames": 17,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "41a6e196fec65c79287cfeafb1b70f2055bc794fb603454942b06b072f31c663",
+            "ENCUT_eV": 1050.0
+          },
+          {
+            "stage": "elastic_halfstep",
+            "complete_SCF_frames": 17,
+            "admitted_frames": 17,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "950c300cdef3ff94fdb2ada6ffab937db866837ef72463de9c336bfbf69b1d12",
+            "ENCUT_eV": 1050.0
+          }
+        ]
+      },
+      {
+        "phase": "Li2S",
+        "frames": 37,
+        "stages": [
+          {
+            "stage": "relax",
+            "complete_SCF_frames": 3,
+            "admitted_frames": 3,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "acfc975da3190374425748b9e9755823fb13e2bb382e51de39565e5f02d4bca8",
+            "ENCUT_eV": 750.0
+          },
+          {
+            "stage": "elastic",
+            "complete_SCF_frames": 17,
+            "admitted_frames": 17,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "4df6ed6c8e9dcf671e89210af62d089a964de0286cd6d5d7c746960f9c778a21",
+            "ENCUT_eV": 750.0
+          },
+          {
+            "stage": "elastic_halfstep",
+            "complete_SCF_frames": 17,
+            "admitted_frames": 17,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "c2f0e01e53e8aeffe873644b682e12475e37de8cd8dff84f92ac89fa650f9525",
+            "ENCUT_eV": 750.0
+          }
+        ]
+      },
+      {
+        "phase": "Li2O",
+        "frames": 37,
+        "stages": [
+          {
+            "stage": "relax",
+            "complete_SCF_frames": 3,
+            "admitted_frames": 3,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "c7ba710f768b94b1127e2e86cf9f276e2888d30361ae995a27ac4de34b3c125d",
+            "ENCUT_eV": 1150.0
+          },
+          {
+            "stage": "elastic",
+            "complete_SCF_frames": 17,
+            "admitted_frames": 17,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "519e13516d7cc39011e9d474b443c49c2022aaea11276485c71349310e636478",
+            "ENCUT_eV": 1150.0
+          },
+          {
+            "stage": "elastic_halfstep",
+            "complete_SCF_frames": 17,
+            "admitted_frames": 17,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "c1177d63a6f8a9ae3ebdcf436f74c7d190cd49db4262ffabf23f75250153bac2",
+            "ENCUT_eV": 1150.0
+          }
+        ]
+      },
+      {
+        "phase": "Li3N",
+        "frames": 53,
+        "stages": [
+          {
+            "stage": "relax",
+            "complete_SCF_frames": 3,
+            "admitted_frames": 3,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "4adb0a36e3ebb4ea5f3f702b60b03b30fcef534692eb439ce80e5fd4cedd90e0",
+            "ENCUT_eV": 950.0
+          },
+          {
+            "stage": "elastic",
+            "complete_SCF_frames": 25,
+            "admitted_frames": 25,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "34536b928c6a412c0ec7be1791ac8a4761c82738de1389bb5e4d95cafa559e16",
+            "ENCUT_eV": 950.0
+          },
+          {
+            "stage": "elastic_halfstep",
+            "complete_SCF_frames": 25,
+            "admitted_frames": 25,
+            "issues": [],
+            "actual_charge_e": 0.0,
+            "XML_document_closed": true,
+            "XML_sha256": "43a7e581288ec9b4287ba7368730c87d5d117fc8cb235b43f37b221aaa35d28f",
+            "ENCUT_eV": 950.0
+          }
+        ]
+      }
+    ],
+    "train_phases": [
+      "LiF",
+      "Li2S",
+      "Li2O",
+      "Li3N"
+    ],
+    "heldout_chemistries": [
+      "all_Ag_phases",
+      "Li2CO3",
+      "Li3PO4"
+    ],
+    "heldout_structure_families": [
+      "all_interfaces",
+      "all_multiphase"
+    ],
+    "random_frame_split_allowed": false,
+    "energy_units": "eV_total",
+    "force_units": "eV/Angstrom",
+    "stress_units": "eV/Angstrom^3_ASE_tensile_positive",
+    "charged_defects_included": false,
+    "source_manifest_sha256": "095cf595e1352ec97472eb4c367603cd8e09738198c3dfd5388992bfb55ab726",
+    "files": {
+      "Li2O.extxyz": "0057f712a583670da064a3a3b4a4a57b92229d1f0d73bfa0578488526ddbbe90",
+      "Li2S.extxyz": "61b4ba247fed09544262a40e5e262499d2912f619a0c49f74d309337fb358ae6",
+      "Li3N.extxyz": "73a96f8e793323b359087fc17d5a1366dfc49ef1b433b906e8a73647a4596b92",
+      "LiF.extxyz": "f2108506521b1c8a729dfc09b31b5d6fcbfc32211128d9e4c88d4ab48b858461"
+    },
+    "training_not_yet_performed": true,
+    "production_MD_admitted": false
+  },
+  "foundation_sha256": "7052cb42b7b3be42b40b97fa0d21077a48c54b5548948fc4dcf346629f813c36",
+  "scientific_scope": "four neutral bulk chemical families, all Ag and all interfaces held out",
+  "validation_split": "none; no independent test claim from training loss",
+  "production_MD_admitted": false
+}

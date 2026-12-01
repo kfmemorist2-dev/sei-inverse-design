@@ -1,0 +1,75 @@
+{
+ "label": "band_gap_caveats_20261128",
+ "created_utc": "2026-11-27T22:07:48Z",
+ "sources": {
+  "pilot": "<P40_SERVER_ROOT>/sei_inverse_design/results/phase1_band_gap_pilot_20261128.json",
+  "crosscheck": "<P40_SERVER_ROOT>/sei_inverse_design/results/phase1_band_gap_crosscheck_20261128.json"
+ },
+ "agf_band_overlap_files": 24,
+ "agf_E10_minus_Ef_min_eV": -0.3904,
+ "rows": [
+  {
+   "phase": "LiF",
+   "gap_pilot_median_eV": 8.8678,
+   "method_AB_delta_median_eV": 0.0,
+   "method_AB_delta_max_abs_eV": 0.0,
+   "occupancy_anomaly": false,
+   "caveat": "methods A/B agree to 1e-5 eV across all 24 statics; no occupancy anomaly",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li2O",
+   "gap_pilot_median_eV": 5.2681,
+   "method_AB_delta_median_eV": 0.0,
+   "method_AB_delta_max_abs_eV": 0.0,
+   "occupancy_anomaly": false,
+   "caveat": "methods A/B agree to 1e-5 eV across all 24 statics; no occupancy anomaly",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li2S",
+   "gap_pilot_median_eV": 3.6627,
+   "method_AB_delta_median_eV": 0.0,
+   "method_AB_delta_max_abs_eV": 0.0,
+   "occupancy_anomaly": false,
+   "caveat": "methods A/B agree to 1e-5 eV across all 24 statics; no occupancy anomaly",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li3N",
+   "gap_pilot_median_eV": 1.1014,
+   "method_AB_delta_median_eV": 0.0,
+   "method_AB_delta_max_abs_eV": 0.0,
+   "occupancy_anomaly": false,
+   "caveat": "methods A/B agree to 1e-5 eV across all 24 statics; no occupancy anomaly",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li3PO4",
+   "gap_pilot_median_eV": 5.9618,
+   "method_AB_delta_median_eV": 0.0,
+   "method_AB_delta_max_abs_eV": 0.0,
+   "occupancy_anomaly": false,
+   "caveat": "methods A/B agree to 1e-5 eV across all 24 statics; no occupancy anomaly",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Ag2S",
+   "gap_pilot_median_eV": 1.0811,
+   "method_AB_delta_median_eV": 0.0,
+   "method_AB_delta_max_abs_eV": 0.0,
+   "occupancy_anomaly": false,
+   "caveat": "methods A/B agree to 1e-5 eV across all 24 statics; no occupancy anomaly",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "AgF",
+   "gap_pilot_median_eV": 1.1077,
+   "method_AB_delta_median_eV": -1.4043,
+   "method_AB_delta_max_abs_eV": 1.4211,
+   "occupancy_anomaly": true,
+   "caveat": "PBE band-overlap/near-metallic: conduction band 10 dips below E_F at Gamma (min E(10)-E_F = -0.390 eV over 24/24 statics); occ>0.5 \"gap\" is NOT a valid insulator gap; consistent with AgF C44<0 elastic-instability flag. Production audit must re-confirm (spectral function / metal-projected DOS).",
+   "usable_for_insulation_ranking": false
+  }
+ ]
+}

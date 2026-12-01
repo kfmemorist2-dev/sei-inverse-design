@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "case": "gamma_Li3PO4_charged_capacity_GPU_v1",
+    "phase": "gamma_Li3PO4",
+    "atoms": 127,
+    "charge_e": -1,
+    "NELECT": 606,
+    "expected_paw_valence": {
+      "Li": 3,
+      "P": 5,
+      "O": 6
+    },
+    "ENCUT_eV": 1050,
+    "kmesh": [
+      4,
+      4,
+      4
+    ],
+    "source_case": "gamma_Li3PO4_class0",
+    "original_polymorph_manifest_sha256": "739bf0ba8d53b931dce911656ba3f1a776980a4836159566e4725183cbd88da1",
+    "original_input_audit_sha256": "db4f7d53783d24b58d1fd72ac9fdca810d018fad3e852c7b05df05c3a7da544f",
+    "source_neutral_parent_CONTCAR_sha256": "fd9adaff14917c3951c5ace146f5fc79802c3e65b92678b600a2e7e9c3586ea3",
+    "source_initial_POSCAR_sha256": "875b8420118607dd8144bc76adf40549f7ace494bb0dc04878bfe1094e118af7",
+    "memory_hard_limit_GiB": 10,
+    "endpoint_relaxed": false,
+    "production_transport_admitted": false
+  },
+  "records": [
+    {
+      "endpoint": "initial_static",
+      "folder": "initial_static",
+      "NELECT": 606
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement_components",
+  "private_PAW_components": [
+    {
+      "file": "potpaw_PBE/Li_sv/POTCAR",
+      "sha256": "201875120238865c2f235e24081bce20639c4ae21bc4e97e31f9e3b7cc8fb95b"
+    },
+    {
+      "file": "potpaw_PBE/P/POTCAR",
+      "sha256": "ff56d25c245497eab82fbf156c8a80195e6c8278b657680eda7251824aa36cf8"
+    },
+    {
+      "file": "potpaw_PBE/O/POTCAR",
+      "sha256": "8a74b9a1f5fdb3d0c3e0183c7873177abdbef07d407b310b7edcd9ed0a3eea64"
+    }
+  ],
+  "expected_PAW_sha256": "81689738906df912a614c8bd4dc10ece1560983cafaac0108db3797dfec97b0a",
+  "required_GPU_binary_sha256": "43aff5967f03503e0ad38fc52fc92ad97f09bad8d1ad4fbb4e4246b8e46fcce2",
+  "production_transport_admitted": false,
+  "training_admitted": false,
+  "files": {
+    "perfect_reference_POSCAR": "a3e05861af91b183fd062014555c37b583becd511885c58df7009dd0d6ec0709",
+    "queue_gamma_Li3PO4_charged_capacity_v1.py": "3a92badbc9bd114ba81b27939020a53e960fd336d58207eb022b2e63b738dc1f",
+    "initial_static/INCAR": "f91456a7a10428fa1a79c9f22f55184953cee66bd5c53c3a15e1debb8ed58344",
+    "initial_static/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "initial_static/POSCAR": "875b8420118607dd8144bc76adf40549f7ace494bb0dc04878bfe1094e118af7"
+  }
+}

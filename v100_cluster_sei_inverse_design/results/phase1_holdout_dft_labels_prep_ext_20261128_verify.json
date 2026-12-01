@@ -1,0 +1,366 @@
+{
+ "cases": [
+  {
+   "actual_fraction": 0.7070452438352214,
+   "case": "LiF_070pct_registry0",
+   "cell": [
+    4.06209,
+    5.744663,
+    41.362538
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 40,
+    "Li": 52,
+    "S": 6
+   },
+   "electrons_total_neutral": 472.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "09788fc53491651e63421216e6f5893ce45befe41ffa7bfde5d7e9e7871e4eb8",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 98,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "37e82f8c221c432835fefcb6a01b09284e429c15f3340a04c38760c70c0afeef",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F40Li52S6",
+   "target_fraction": 0.7
+  },
+  {
+   "actual_fraction": 0.7070452438352214,
+   "case": "LiF_070pct_registry1",
+   "cell": [
+    4.06209,
+    5.744663,
+    41.362538
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 40,
+    "Li": 52,
+    "S": 6
+   },
+   "electrons_total_neutral": 472.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "dc6077f323401bf4ed80453e3310363b239f7e233423adac0615214722175c42",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 98,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "d247858d147ec930fea95a337ed09a514c38043d10ee3c98ff1b73bfa463dd9d",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F40Li52S6",
+   "target_fraction": 0.7
+  },
+  {
+   "actual_fraction": 0.7070452438352214,
+   "case": "LiF_070pct_registry2",
+   "cell": [
+    4.06209,
+    5.744663,
+    41.362538
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 40,
+    "Li": 52,
+    "S": 6
+   },
+   "electrons_total_neutral": 472.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "59b0a67ae5e68ff5df8279257e1626603403f0904006157bbd9c75767aeafb51",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 98,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "06c558a2a01fcfaf82c474b12f89133812bece8828e4a637dd34fad865d0ca97",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F40Li52S6",
+   "target_fraction": 0.7
+  },
+  {
+   "actual_fraction": 0.7943061562015491,
+   "case": "LiF_080pct_registry0",
+   "cell": [
+    4.06209,
+    5.744663,
+    58.596526
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 64,
+    "Li": 76,
+    "S": 6
+   },
+   "electrons_total_neutral": 712.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "df5345cae180abf48c260b711bc4c39f2af08c86a12cd48cbc46c2257e0d4b6e",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 146,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "536e39588e247c69faad360af2b056b82942da181f151a1f2826967e2f798212",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F64Li76S6",
+   "target_fraction": 0.8
+  },
+  {
+   "actual_fraction": 0.7943061562015491,
+   "case": "LiF_080pct_registry1",
+   "cell": [
+    4.06209,
+    5.744663,
+    58.596526
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 64,
+    "Li": 76,
+    "S": 6
+   },
+   "electrons_total_neutral": 712.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "99a112377cb2cf538d68a9e6d4ec50b9ccaf2dd150333505f28bd71aa1635810",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 146,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "4323d71f8d6a2f6620800b6189c2fa93474cca8c58528f8cc6645713d866d059",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F64Li76S6",
+   "target_fraction": 0.8
+  },
+  {
+   "actual_fraction": 0.7943061562015491,
+   "case": "LiF_080pct_registry2",
+   "cell": [
+    4.06209,
+    5.744663,
+    58.596526
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 64,
+    "Li": 76,
+    "S": 6
+   },
+   "electrons_total_neutral": 712.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "cd531b4300a860c28fd95727a04aadcc5b4fe6229641325bb1472eac9363c067",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 146,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "64346f79d1c4ab1d8cd5b2751cdad5968000b57cf12ec1479b28267157c38fa7",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F64Li76S6",
+   "target_fraction": 0.8
+  },
+  {
+   "actual_fraction": 0.8913738649608098,
+   "case": "LiF_090pct_registry0",
+   "cell": [
+    4.06209,
+    5.744663,
+    110.298489
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 136,
+    "Li": 148,
+    "S": 6
+   },
+   "electrons_total_neutral": 1432.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "a3de7216459ff9c5b157178f80d538173318b7791930a279288bb085d3994db7",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 290,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "490a5f1fd5c6de230676bcd16faedd7d1884337c565ca278ab662e5cfa39c8c0",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F136Li148S6",
+   "target_fraction": 0.9
+  },
+  {
+   "actual_fraction": 0.8913738649608098,
+   "case": "LiF_090pct_registry1",
+   "cell": [
+    4.06209,
+    5.744663,
+    110.298489
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 136,
+    "Li": 148,
+    "S": 6
+   },
+   "electrons_total_neutral": 1432.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "25dbf3fd18b4be6b0bebb5511be820cded73b9204bdfa292d0682bd666752080",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 290,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "6d2fe2db8e050befeccbdca7a9447d801b9154dd4203fada21b9a69119b573ec",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F136Li148S6",
+   "target_fraction": 0.9
+  },
+  {
+   "actual_fraction": 0.8913738649608098,
+   "case": "LiF_090pct_registry2",
+   "cell": [
+    4.06209,
+    5.744663,
+    110.298489
+   ],
+   "cell_angles": [
+    90.0,
+    90.0,
+    90.0
+   ],
+   "counts": {
+    "F": 136,
+    "Li": 148,
+    "S": 6
+   },
+   "electrons_total_neutral": 1432.0,
+   "files": {
+    "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+    "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+    "POSCAR": "55dc0deb65a29d703f07eab3100aad143c50d293b641db7027c1e31ddbd1c968",
+    "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+   },
+   "min_d_ge_1A": true,
+   "min_pair_dist_A": 2.031,
+   "n_atoms": 290,
+   "protocol": "2026-11-10 single-point: NSW=0, EDIFF=1e-07, ENCUT=1050, GGA=Pe, ISMEAR=0 SIGMA=0.05, ISYM=0, LREAL=False, Gamma 6x4x1 (bundle template)",
+   "source_sha256": "00e1a458df5f7b2b0fcb7d6e9128b75f6d4f87fc9a3c46de906c7267e6cac962",
+   "species_line": [
+    "Li",
+    "S",
+    "F"
+   ],
+   "species_line_matches_first_appearance": true,
+   "symbols": "F136Li148S6",
+   "target_fraction": 0.9
+  }
+ ],
+ "created_utc": "2026-11-27T22:09:02.654393+00:00",
+ "deployment": "<P40_SERVER_ROOT>/sei_inverse_design/deployment/phase1_holdout_dft_labels_prep_ext_20261128",
+ "min_distance_gate_A": 1.0,
+ "n_cases": 9,
+ "n_verified": 9,
+ "template_sha256": {
+  "INCAR": "a0b4bb8d8d09a68812637dd5ecf97855b58a992ce8712d7adc31e08b4ccf8775",
+  "KPOINTS": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264",
+  "POTCAR": "7082b6a470cccfad0a405873393e457da9286361ec5b29767af9efe46d7db64c"
+ },
+ "verified_all": true
+}

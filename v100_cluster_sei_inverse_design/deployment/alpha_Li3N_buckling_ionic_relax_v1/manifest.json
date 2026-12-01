@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "case": "alpha_Li3N_buckling_ionic_relax_v1",
+    "phase": "alpha_Li3N_buckling_candidate",
+    "atoms": 4,
+    "charge_e": 0,
+    "NELECT": 14,
+    "expected_paw_valence": {
+      "Li": 3,
+      "N": 5
+    },
+    "source_displacement_A": 0.03,
+    "source_parent_scope": "original strict alpha neutral cell, joint1150/k17x17x15",
+    "limitation": "Fixed-cell, all-ion ISYM0 symmetry-breaking relaxation only. A new phase requires subsequent cell/stress, phonon and finite-temperature checks; no old transport label transferred."
+  },
+  "records": [
+    {
+      "endpoint": "ionic_relaxation",
+      "folder": "ionic_relaxation",
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    }
+  ],
+  "calculation_kind": "neutral_ionic_relaxation",
+  "force_acceptance_eV_A": 0.0001,
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "combined/Li_sv_N/POTCAR",
+  "expected_PAW_sha256": "68a5f5aec161715d3e809258d8888dbda8d62ab6f1474ecc895dbe15ebd22772",
+  "required_softmode_precision": {
+    "source_job": "alpha_Li3N_softmode_precision_V100_v1_20261106",
+    "source_package_manifest_sha256": "80482b75dd5abb2ee0b02c75743beb46eba9ca0e361a8b95ec2d713746a3c36f",
+    "helper_manifest_sha256": "a7c2c576cd7c2f80ff805735e4f4763b9762b289b51ebf96d504442f88d6705d"
+  },
+  "production_transport_admitted": false,
+  "files": {
+    "ionic_relaxation/INCAR": "c071204e4fe758d16a0acef16123d5e97113aa6a53d7a2bd61ec97588c269bec",
+    "ionic_relaxation/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "ionic_relaxation/POSCAR": "e979c4f6f05217aa0ccdd836481ad889b85d3a3b21c5bd51d9aad31c0341cabd"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "case": "native_GPU_elastic_qualification_v1",
+    "phase": "Li2S",
+    "charge_e": 0,
+    "NELECT": 12,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6,
+      "Ag": 11
+    }
+  },
+  "records": [
+    {
+      "endpoint": "Li2S",
+      "folder": "Li2S",
+      "NELECT": 12,
+      "reference_Cij_GPa": [
+        [
+          85.52485000000001,
+          19.36626,
+          19.36626,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          19.36626,
+          85.52485000000001,
+          19.36626,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          19.36626,
+          19.36626,
+          85.52485000000001,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          0.0,
+          -0.0,
+          33.96179,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          33.96179,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          33.96179
+        ]
+      ],
+      "source_CPU_archive": {
+        "phase": "Li2S",
+        "file": "Li2S_20261105T042538Z.zip",
+        "bytes": 746115,
+        "sha256": "069f79f872a09878515968b914aa199b9df8f938c7adec981666b6c7c726deac",
+        "files": 119
+      },
+      "source_CPU_XML_sha256": "4df6ed6c8e9dcf671e89210af62d089a964de0286cd6d5d7c746960f9c778a21",
+      "source_CPU_OUTCAR_sha256": "2b36666e469293ae75ede4be4737d0fa7faa8dd048b4074c33980be66f4ffdda",
+      "source_input_sha256": {
+        "INCAR": "26e681bcc1c4933e8a246565787c3b1dde1f70d4445e3f12f9a1515a313aa7ca",
+        "POSCAR": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+        "KPOINTS": "a7a853e875282d883a590e9e5cb6112f018202ab35514e44a42278e7b64a7f86"
+      },
+      "reference_POTIM": 0.015,
+      "executed_POTIM": 0.015
+    }
+  ],
+  "calculation_kind": "native_elastic_backend_certification",
+  "workflow": {
+    "IBRION": 6,
+    "ISIF": 3,
+    "NFREE": 2,
+    "XC": "PBE"
+  },
+  "PAW_source_kind": "base_runtime",
+  "private_PAW_source": "parity_inputs/charged_vacancy_endpoint/POTCAR",
+  "expected_PAW_metadata": [
+    {
+      "species": "Li_sv",
+      "sha256": "201875120238865c2f235e24081bce20639c4ae21bc4e97e31f9e3b7cc8fb95b",
+      "titel": "PAW_PBE Li_sv 10Sep2004",
+      "ENMAX_eV": 499.034
+    },
+    {
+      "species": "S",
+      "sha256": "a0db583a5582a6ea7248e439ca0fc308947aa01f78aa2c9fae40f93d335218de",
+      "titel": "PAW_PBE S 06Sep2000",
+      "ENMAX_eV": 258.689
+    }
+  ],
+  "native_tensor_relative_limit": 0.005,
+  "native_tensor_maximum_absolute_limit_GPa": 0.1,
+  "native_certificate_file": "runtime/native_elastic_workflow_approved_v1.json",
+  "force_acceptance_eV_A": 0.025,
+  "training_admitted": false,
+  "production_transport_admitted": false,
+  "scope": "Host-specific PBE native elastic workflow parity",
+  "files": {
+    "sei.py": "6276526917cc6ac7ef377ce188a87e04fa2333af4212ee4a262968963e381a86",
+    "Li2S/INCAR": "ef61bda5f8610bde6b312536e5268c62546fcf9dc5a877c52e7924a3a799c4c6",
+    "Li2S/KPOINTS": "b54745262090d70c667ad9d3e69fb8273545834fe4b3d090c949721f8d03a1a6",
+    "Li2S/POSCAR": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "Li2S/reference_CPU_OUTCAR": "2b36666e469293ae75ede4be4737d0fa7faa8dd048b4074c33980be66f4ffdda",
+    "Li2S/reference_CPU_vasprun.xml": "4df6ed6c8e9dcf671e89210af62d089a964de0286cd6d5d7c746960f9c778a21"
+  }
+}

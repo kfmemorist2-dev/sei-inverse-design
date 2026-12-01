@@ -1,0 +1,91 @@
+{
+ "label": "band_gap_caveats_production_v2",
+ "created_utc": "2026-11-27T23:04:53Z",
+ "source": "results/phase1_band_gap_v2_pilot_crossval_20261128.json",
+ "rows": [
+  {
+   "phase": "Ag2S",
+   "gap_v2_median_eV": 1.0811,
+   "method_AB_delta_median_eV": 0.0,
+   "occupancy_anomaly": false,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 0,
+   "min_E_CBM_B_minus_EF_eV": 0.8203,
+   "caveat": "method B (NELECT band-index) median 1.0811 eV across 24 statics; method A/B delta median 0.0; no near-metallic flag",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "AgF",
+   "gap_v2_median_eV": -0.2974,
+   "method_AB_delta_median_eV": -1.4043,
+   "occupancy_anomaly": true,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 24,
+   "min_E_CBM_B_minus_EF_eV": -0.3904,
+   "caveat": "PBE band-overlap/near-metallic: conduction band dips below E_F (min E(CBM_B)-E_F = -0.3904 eV over 24 statics); occ>0.5 gap NOT a valid insulator gap; consistent with elastic-instability flag. Production audit must re-confirm (spectral function / metal-projected DOS).",
+   "usable_for_insulation_ranking": false
+  },
+  {
+   "phase": "Li2O",
+   "gap_v2_median_eV": 5.2681,
+   "method_AB_delta_median_eV": 0.0,
+   "occupancy_anomaly": false,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 0,
+   "min_E_CBM_B_minus_EF_eV": 4.8982,
+   "caveat": "method B (NELECT band-index) median 5.2681 eV across 24 statics; method A/B delta median 0.0; no near-metallic flag",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li2S",
+   "gap_v2_median_eV": 3.6627,
+   "method_AB_delta_median_eV": 0.0,
+   "occupancy_anomaly": false,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 0,
+   "min_E_CBM_B_minus_EF_eV": 3.2945,
+   "caveat": "method B (NELECT band-index) median 3.6627 eV across 24 statics; method A/B delta median 0.0; no near-metallic flag",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li3N",
+   "gap_v2_median_eV": 1.1014,
+   "method_AB_delta_median_eV": 0.0,
+   "occupancy_anomaly": false,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 0,
+   "min_E_CBM_B_minus_EF_eV": 0.7019,
+   "caveat": "method B (NELECT band-index) median 1.1014 eV across 24 statics; method A/B delta median 0.0; no near-metallic flag",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "Li3PO4",
+   "gap_v2_median_eV": 5.9618,
+   "method_AB_delta_median_eV": 0.0,
+   "occupancy_anomaly": false,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 0,
+   "min_E_CBM_B_minus_EF_eV": 5.5084,
+   "caveat": "method B (NELECT band-index) median 5.9618 eV across 24 statics; method A/B delta median 0.0; no near-metallic flag",
+   "usable_for_insulation_ranking": true
+  },
+  {
+   "phase": "LiF",
+   "gap_v2_median_eV": 8.8678,
+   "method_AB_delta_median_eV": 0.0,
+   "occupancy_anomaly": false,
+   "n_groups": 1,
+   "n_statics": 24,
+   "n_cb_below_fermi": 0,
+   "min_E_CBM_B_minus_EF_eV": 8.4075,
+   "caveat": "method B (NELECT band-index) median 8.8678 eV across 24 statics; method A/B delta median 0.0; no near-metallic flag",
+   "usable_for_insulation_ranking": true
+  }
+ ]
+}

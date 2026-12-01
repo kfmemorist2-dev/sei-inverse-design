@@ -1,0 +1,8 @@
+{
+  "archive": "results/20261108_round17_Li2S_size_frozen_path_convergence_corrected_20261108T112125Z.tar.gz",
+  "archive_sha256": "b85d04695d47f79916d4abea0c88e16e2d445f066bad82127639348719eb2612",
+  "archive_bytes": 351317,
+  "analysis_sha256": "63757e8674c24ac875de458de94b494b7712f243c0bcdf529ad1fe4ebb90c36a",
+  "analysis_path": "results/frozen_path_convergence_corrected_20261108T112125Z/analysis.json",
+  "generated_utc": "2026-11-08T11:21:25.496440+00:00"
+}

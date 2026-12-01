@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "case": "alpha_Li3N_softmode_precision_v1",
+    "phase": "alpha_Li3N",
+    "atoms": 4,
+    "charge_e": 0,
+    "NELECT": 14,
+    "expected_paw_valence": {
+      "Li": 3,
+      "N": 5
+    },
+    "source_scan_report_sha256": "8184056512f09a67f1bfafdf6014d4472d2682b45196367d59fc2ea0d83a1acf",
+    "source_package_manifest_sha256": "2270bf6aa843ea346407001148776694ef4b904d984341fb0e6c6ccf5888b0f2",
+    "source_amplitude_A": 0.03,
+    "direction_max_atom_normalized": [
+      [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "reference_energy_curvature_eV_A2": -0.24315555555413465,
+    "reference_force_curvature_eV_A2": -0.23388733333333334,
+    "curvature_relative_limit": 0.1,
+    "curvature_absolute_limit_eV_A2": 0.02,
+    "energy_odd_component_limit_eV": 2e-06,
+    "source_parent_scope": "strict original alpha neutral4atom cell; not beta or the31atom charged transport model",
+    "limitation": "Frozen center/+/-0.03A curvature precision, including fresh backend reference and joint stronger settings. Not a new relaxed phase, full phonon stability, finite-temperature stability, or transport label."
+  },
+  "records": [
+    {
+      "endpoint": "reference_center",
+      "folder": "reference_center",
+      "setting": "reference",
+      "amplitude_A": 0.0,
+      "source_scan_index": 0,
+      "NELECT": 14,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        13,
+        13,
+        11
+      ]
+    },
+    {
+      "endpoint": "reference_minus",
+      "folder": "reference_minus",
+      "setting": "reference",
+      "amplitude_A": -0.03,
+      "source_scan_index": 3,
+      "NELECT": 14,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        13,
+        13,
+        11
+      ]
+    },
+    {
+      "endpoint": "reference_plus",
+      "folder": "reference_plus",
+      "setting": "reference",
+      "amplitude_A": 0.03,
+      "source_scan_index": 4,
+      "NELECT": 14,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        13,
+        13,
+        11
+      ]
+    },
+    {
+      "endpoint": "cutoff_center",
+      "folder": "cutoff_center",
+      "setting": "cutoff",
+      "amplitude_A": 0.0,
+      "source_scan_index": 0,
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        13,
+        13,
+        11
+      ]
+    },
+    {
+      "endpoint": "cutoff_minus",
+      "folder": "cutoff_minus",
+      "setting": "cutoff",
+      "amplitude_A": -0.03,
+      "source_scan_index": 3,
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        13,
+        13,
+        11
+      ]
+    },
+    {
+      "endpoint": "cutoff_plus",
+      "folder": "cutoff_plus",
+      "setting": "cutoff",
+      "amplitude_A": 0.03,
+      "source_scan_index": 4,
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        13,
+        13,
+        11
+      ]
+    },
+    {
+      "endpoint": "kfine_center",
+      "folder": "kfine_center",
+      "setting": "kfine",
+      "amplitude_A": 0.0,
+      "source_scan_index": 0,
+      "NELECT": 14,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    },
+    {
+      "endpoint": "kfine_minus",
+      "folder": "kfine_minus",
+      "setting": "kfine",
+      "amplitude_A": -0.03,
+      "source_scan_index": 3,
+      "NELECT": 14,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    },
+    {
+      "endpoint": "kfine_plus",
+      "folder": "kfine_plus",
+      "setting": "kfine",
+      "amplitude_A": 0.03,
+      "source_scan_index": 4,
+      "NELECT": 14,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    },
+    {
+      "endpoint": "joint_center",
+      "folder": "joint_center",
+      "setting": "joint",
+      "amplitude_A": 0.0,
+      "source_scan_index": 0,
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    },
+    {
+      "endpoint": "joint_minus",
+      "folder": "joint_minus",
+      "setting": "joint",
+      "amplitude_A": -0.03,
+      "source_scan_index": 3,
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    },
+    {
+      "endpoint": "joint_plus",
+      "folder": "joint_plus",
+      "setting": "joint",
+      "amplitude_A": 0.03,
+      "source_scan_index": 4,
+      "NELECT": 14,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        17,
+        17,
+        15
+      ]
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "combined/Li_sv_N/POTCAR",
+  "expected_PAW_sha256": "68a5f5aec161715d3e809258d8888dbda8d62ab6f1474ecc895dbe15ebd22772",
+  "force_acceptance_eV_A": 0.005,
+  "production_transport_admitted": false,
+  "files": {
+    "cutoff_center/INCAR": "8a077d0e7d3d4cb6b785bc7674f7a88b970fec4ea059bb70fab81512788f0b5c",
+    "cutoff_center/KPOINTS": "1e537e7460fbbaf9921fc66bf149e53e75cbae92481706b0860960aae97c280e",
+    "cutoff_center/POSCAR": "ad90cb43c3865957b7fa189572d70b1e0f3f2bb8a5858b2828975f0985d83735",
+    "cutoff_minus/INCAR": "8a077d0e7d3d4cb6b785bc7674f7a88b970fec4ea059bb70fab81512788f0b5c",
+    "cutoff_minus/KPOINTS": "1e537e7460fbbaf9921fc66bf149e53e75cbae92481706b0860960aae97c280e",
+    "cutoff_minus/POSCAR": "2f8584f5bde4120d7888e64482918e74831e3fcb2578e5c7d62bf80ee9933086",
+    "cutoff_plus/INCAR": "8a077d0e7d3d4cb6b785bc7674f7a88b970fec4ea059bb70fab81512788f0b5c",
+    "cutoff_plus/KPOINTS": "1e537e7460fbbaf9921fc66bf149e53e75cbae92481706b0860960aae97c280e",
+    "cutoff_plus/POSCAR": "e979c4f6f05217aa0ccdd836481ad889b85d3a3b21c5bd51d9aad31c0341cabd",
+    "joint_center/INCAR": "8a077d0e7d3d4cb6b785bc7674f7a88b970fec4ea059bb70fab81512788f0b5c",
+    "joint_center/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "joint_center/POSCAR": "ad90cb43c3865957b7fa189572d70b1e0f3f2bb8a5858b2828975f0985d83735",
+    "joint_minus/INCAR": "8a077d0e7d3d4cb6b785bc7674f7a88b970fec4ea059bb70fab81512788f0b5c",
+    "joint_minus/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "joint_minus/POSCAR": "2f8584f5bde4120d7888e64482918e74831e3fcb2578e5c7d62bf80ee9933086",
+    "joint_plus/INCAR": "8a077d0e7d3d4cb6b785bc7674f7a88b970fec4ea059bb70fab81512788f0b5c",
+    "joint_plus/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "joint_plus/POSCAR": "e979c4f6f05217aa0ccdd836481ad889b85d3a3b21c5bd51d9aad31c0341cabd",
+    "kfine_center/INCAR": "a86340c8fd16b36b898a33b24b95203472f7c1fa2105b5ebadf89dc37d5170c2",
+    "kfine_center/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "kfine_center/POSCAR": "ad90cb43c3865957b7fa189572d70b1e0f3f2bb8a5858b2828975f0985d83735",
+    "kfine_minus/INCAR": "a86340c8fd16b36b898a33b24b95203472f7c1fa2105b5ebadf89dc37d5170c2",
+    "kfine_minus/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "kfine_minus/POSCAR": "2f8584f5bde4120d7888e64482918e74831e3fcb2578e5c7d62bf80ee9933086",
+    "kfine_plus/INCAR": "a86340c8fd16b36b898a33b24b95203472f7c1fa2105b5ebadf89dc37d5170c2",
+    "kfine_plus/KPOINTS": "6150a4857f9594d390b2532e6a3bb32250d26b2c29ea8892cf3c1f71ad97283a",
+    "kfine_plus/POSCAR": "e979c4f6f05217aa0ccdd836481ad889b85d3a3b21c5bd51d9aad31c0341cabd",
+    "reference_center/INCAR": "a86340c8fd16b36b898a33b24b95203472f7c1fa2105b5ebadf89dc37d5170c2",
+    "reference_center/KPOINTS": "1e537e7460fbbaf9921fc66bf149e53e75cbae92481706b0860960aae97c280e",
+    "reference_center/POSCAR": "ad90cb43c3865957b7fa189572d70b1e0f3f2bb8a5858b2828975f0985d83735",
+    "reference_minus/INCAR": "a86340c8fd16b36b898a33b24b95203472f7c1fa2105b5ebadf89dc37d5170c2",
+    "reference_minus/KPOINTS": "1e537e7460fbbaf9921fc66bf149e53e75cbae92481706b0860960aae97c280e",
+    "reference_minus/POSCAR": "2f8584f5bde4120d7888e64482918e74831e3fcb2578e5c7d62bf80ee9933086",
+    "reference_plus/INCAR": "a86340c8fd16b36b898a33b24b95203472f7c1fa2105b5ebadf89dc37d5170c2",
+    "reference_plus/KPOINTS": "1e537e7460fbbaf9921fc66bf149e53e75cbae92481706b0860960aae97c280e",
+    "reference_plus/POSCAR": "e979c4f6f05217aa0ccdd836481ad889b85d3a3b21c5bd51d9aad31c0341cabd"
+  }
+}

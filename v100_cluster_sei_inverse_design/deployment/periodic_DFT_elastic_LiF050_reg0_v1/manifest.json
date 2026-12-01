@@ -1,0 +1,82 @@
+{
+  "case": "LiF_050pct_registry0",
+  "atoms": 50,
+  "NELECT": 232,
+  "charge_e": 0,
+  "expected_paw_valence": [
+    3,
+    6,
+    7
+  ],
+  "private_PAW_source": "combined/Li_sv_S_F/POTCAR",
+  "source_XML_sha256": "0fecf12a6b6c7a56aaab3649b96cd43aa272d2f57342eba2728732903227cb2d",
+  "source_raw_archive_sha256": "abcd953ed47fd028827e0592ea71eedbe3a9d068b2ce793e224984d859d44c90",
+  "static_settings": [
+    {
+      "name": "reference1250",
+      "ENCUT_eV": 1250,
+      "kmesh": [
+        8,
+        6,
+        2
+      ]
+    },
+    {
+      "name": "cut1450",
+      "ENCUT_eV": 1450,
+      "kmesh": [
+        8,
+        6,
+        2
+      ]
+    },
+    {
+      "name": "kfine1250",
+      "ENCUT_eV": 1250,
+      "kmesh": [
+        10,
+        8,
+        3
+      ]
+    }
+  ],
+  "thresholds": {
+    "energy_eV_atom": 0.001,
+    "stress_GPa": 0.05,
+    "force_difference_eV_A": 0.01,
+    "relaxed_fmax_eV_A": 0.005,
+    "relaxed_stress_component_GPa": 0.05,
+    "tensor_relative_displacement_difference": 0.05,
+    "tensor_asymmetry_GPa": 0.1
+  },
+  "variable_cell_relaxation": {
+    "IBRION": 2,
+    "ISIF": 3,
+    "EDIFFG": -0.005,
+    "NSW": 200,
+    "POTIM": 0.2
+  },
+  "native_workflow": {
+    "IBRION": 6,
+    "ISIF": 3,
+    "NFREE": 2,
+    "XC": "PBE"
+  },
+  "native_displacement_A": [
+    0.015,
+    0.0075
+  ],
+  "native_certificate_file": "runtime/native_elastic_workflow_approved_v1.json",
+  "initial_geometry_status": "frozen_model_minimum_with_measured_DFT_residual_force",
+  "relaxation_mobile_atoms": "all; no slab vacuum or fixed layers",
+  "source_family": "LiF_Li2S_coherent_periodic_laminate_holdout",
+  "selection_reason": "Smallest already-labelled neutral multiphase periodic case; no best-ratio claim",
+  "training_admitted": false,
+  "production_MD_admitted": false,
+  "limitation": "One coherent 50-atom laminate, not isotropic nanopolycrystal, fracture toughness or conductivity",
+  "files": {
+    "INCAR": "6b660950853ea68843b11c914c7158d991f5d95683bc472122677c304d6321b3",
+    "POSCAR": "ac345338ec7fa7d80535eb4f6450f449b973eb3ade87f020f261f1dcfbac2af2",
+    "sei.py": "6276526917cc6ac7ef377ce188a87e04fa2333af4212ee4a262968963e381a86"
+  }
+}

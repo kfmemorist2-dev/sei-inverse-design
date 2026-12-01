@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "case": "Li2O_frozen_checks_v1",
+    "phase": "Li2O",
+    "atoms": 23,
+    "charge_e": -1,
+    "NELECT": 94,
+    "expected_paw_valence": {
+      "Li": 3,
+      "O": 6
+    },
+    "source_trajectory_sha256": "135116248d6695821b187046a9f474568e7558a30ce0cf242f599dfbe255cd73",
+    "reference_pilot_barrier_eV": 0.29197917000000473,
+    "frozen_difference_target_eV": 0.01,
+    "limitation": "Frozen original-pilot initial/saddle; target10meV is specific to the ~0.292eV Li2O path. Not a reoptimized strong-setting path or conductivity."
+  },
+  "records": [
+    {
+      "endpoint": "reference_initial",
+      "folder": "reference_initial",
+      "setting": "reference",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 94,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "reference_saddle",
+      "folder": "reference_saddle",
+      "setting": "reference",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 94,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "cut1350_initial",
+      "folder": "cut1350_initial",
+      "setting": "cut1350",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 94,
+      "ENCUT_eV": 1350,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "cut1350_saddle",
+      "folder": "cut1350_saddle",
+      "setting": "cut1350",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 94,
+      "ENCUT_eV": 1350,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "kfine_initial",
+      "folder": "kfine_initial",
+      "setting": "kfine",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 94,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "endpoint": "kfine_saddle",
+      "folder": "kfine_saddle",
+      "setting": "kfine",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 94,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement_components",
+  "private_PAW_components": [
+    {
+      "file": "potpaw_PBE/Li_sv/POTCAR",
+      "sha256": "201875120238865c2f235e24081bce20639c4ae21bc4e97e31f9e3b7cc8fb95b"
+    },
+    {
+      "file": "potpaw_PBE/O/POTCAR",
+      "sha256": "8a74b9a1f5fdb3d0c3e0183c7873177abdbef07d407b310b7edcd9ed0a3eea64"
+    }
+  ],
+  "expected_PAW_sha256": "0eb8aea32adfc038ed0a198ffdfd37e3422b2b5cd36f360e7adac7024ed1c469",
+  "force_acceptance_eV_A": 0.025,
+  "production_transport_admitted": false,
+  "files": {
+    "cut1350_initial/INCAR": "324f8e808284fa30dbaa2c89c0e63251febd3986545499951922a9a977a96149",
+    "cut1350_initial/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "cut1350_initial/POSCAR": "f9e1bc05cbc68758b2ee57a492977235cb2d7bc5ae3b851aeab220b90378ec05",
+    "cut1350_saddle/INCAR": "324f8e808284fa30dbaa2c89c0e63251febd3986545499951922a9a977a96149",
+    "cut1350_saddle/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "cut1350_saddle/POSCAR": "38795497310ddd97eb99bf9d10177f39ecba3735cf70abbcc4eb975a632adac7",
+    "kfine_initial/INCAR": "001a462a124bcd7161a7dda8ac81a904606d11fcdce3e13704da8737aff9f5a7",
+    "kfine_initial/KPOINTS": "d0966aa692e5391510d381ef519a2a694cb656aa67ff254e8f4f7595a1f95427",
+    "kfine_initial/POSCAR": "f9e1bc05cbc68758b2ee57a492977235cb2d7bc5ae3b851aeab220b90378ec05",
+    "kfine_saddle/INCAR": "001a462a124bcd7161a7dda8ac81a904606d11fcdce3e13704da8737aff9f5a7",
+    "kfine_saddle/KPOINTS": "d0966aa692e5391510d381ef519a2a694cb656aa67ff254e8f4f7595a1f95427",
+    "kfine_saddle/POSCAR": "38795497310ddd97eb99bf9d10177f39ecba3735cf70abbcc4eb975a632adac7",
+    "reference_initial/INCAR": "001a462a124bcd7161a7dda8ac81a904606d11fcdce3e13704da8737aff9f5a7",
+    "reference_initial/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "reference_initial/POSCAR": "f9e1bc05cbc68758b2ee57a492977235cb2d7bc5ae3b851aeab220b90378ec05",
+    "reference_saddle/INCAR": "001a462a124bcd7161a7dda8ac81a904606d11fcdce3e13704da8737aff9f5a7",
+    "reference_saddle/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "reference_saddle/POSCAR": "38795497310ddd97eb99bf9d10177f39ecba3735cf70abbcc4eb975a632adac7"
+  }
+}

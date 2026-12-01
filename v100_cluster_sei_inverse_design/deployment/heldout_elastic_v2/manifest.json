@@ -1,0 +1,157 @@
+{
+  "phases": [
+    {
+      "phase": "Li2O",
+      "structure_file": "Li2O.extxyz",
+      "structure_file_sha256": "f6f9274ece32df2a4265b502df1366c3a3324da5b587758402c085f9359714b1",
+      "reference_CONTCAR_sha256": "68326ef1d310847c62d2c1a560b8c071ab0b7a96576a6829c50c55a13a5f76c0",
+      "DFT_QA_sha256": "54100c9ff4e821c5847f3667703eb66fa93122e756aa67cf341ec032aa08ce6f",
+      "C_DFT_GPa": [
+        [
+          204.5919,
+          19.544210000000003,
+          19.544210000000003,
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          19.544210000000003,
+          204.5919,
+          19.544210000000003,
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          19.544210000000003,
+          19.544210000000003,
+          204.5919,
+          0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          56.017070000000004,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          56.017070000000004,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          -0.0,
+          56.017070000000004
+        ]
+      ],
+      "properties_DFT": {
+        "B_voigt_GPa": 81.22677333333334,
+        "B_reuss_GPa": 81.22677333333334,
+        "G_voigt_GPa": 70.61978,
+        "G_reuss_GPa": 66.51487689487776,
+        "B_GPa": 81.22677333333334,
+        "G_GPa": 68.56732844743888,
+        "B_over_G": 1.1846279441322949,
+        "E_GPa": 160.53131500616803,
+        "poisson": 0.1706108334760722,
+        "min_stiffness_eigenvalue_GPa": 56.017070000000004
+      },
+      "DFT_tensor_halfstep_difference": 0.00029221024307838473,
+      "relation": "Held out from this LiF/Li2S fine-tune; foundation pretraining overlap unknown"
+    },
+    {
+      "phase": "Li3N",
+      "structure_file": "Li3N.extxyz",
+      "structure_file_sha256": "c13946b6750a280f0cc70250e7e6374e3f49dd6d75d0bfd3928e3e30a497f251",
+      "reference_CONTCAR_sha256": "21b23ef45ca6eb398840df6471886fb6fab844eb4d5053a2567acf4790cf77f3",
+      "DFT_QA_sha256": "c1cb1c40ee14194497f29ddefb3299ecb5c2fccb02b614280c2e663c0195aeaa",
+      "C_DFT_GPa": [
+        [
+          123.10758000000001,
+          32.068599999999996,
+          7.178640000000001,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          32.068599999999996,
+          123.10758000000001,
+          7.178640000000001,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          7.178640000000001,
+          7.178640000000001,
+          145.99579000000003,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          17.75919,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          17.75919,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          45.519490000000005
+        ]
+      ],
+      "properties_DFT": {
+        "B_voigt_GPa": 53.895856666666674,
+        "B_reuss_GPa": 53.89372872231113,
+        "G_voigt_GPa": 39.259912,
+        "G_reuss_GPa": 29.257892386035458,
+        "B_GPa": 53.8947926944889,
+        "G_GPa": 34.25890219301773,
+        "B_over_G": 1.5731616965085686,
+        "E_GPa": 84.80713327475841,
+        "poisson": 0.23773862917362917,
+        "min_stiffness_eigenvalue_GPa": 17.75919
+      },
+      "DFT_tensor_halfstep_difference": 0.0010396172688699934,
+      "relation": "Held out from this LiF/Li2S fine-tune; foundation pretraining overlap unknown"
+    }
+  ],
+  "sei_py_sha256": "2c32c3b95ebb1fdcd67582a0438f8b0694fbb3ba5a231e9ac4784c964bc05492",
+  "delta_engineering_strain": 0.005,
+  "ionic_fmax_eV_A": 0.001,
+  "ionic_steps_max": 100,
+  "screen_limits": {
+    "relative_tensor": 0.15,
+    "relative_E": 0.15,
+    "relative_B_over_G": 0.2,
+    "max_tensor_asymmetry_GPa": 0.5
+  },
+  "scope": "Frozen model derivatives vs independently verified native elastic tensors; not MD domain admission"
+}

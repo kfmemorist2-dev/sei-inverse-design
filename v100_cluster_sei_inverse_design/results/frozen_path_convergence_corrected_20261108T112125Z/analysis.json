@@ -1,0 +1,144 @@
+{
+  "schema": "frozen_path_static_convergence_v1_corrected",
+  "generated_utc": "2026-11-08T11:21:25.496440+00:00",
+  "job": "Li2S_size_remaining_V100_v2_20261108",
+  "supersedes": "results/20261108_round16_Li2S_size_frozen_path_convergence_20261108T111633Z.tar.gz",
+  "precision_note": "Final OUTCAR TOTEN energies used, superseding the earlier OSZICAR F= scientific-notation parse.",
+  "source_result": {
+    "path": "queue/Li2S_size_remaining_V100_v2_20261108/result.json",
+    "sha256": "a974fd27749d61da27d39d5865e17a473b0c9780e4228686b2989302dc4fc53a"
+  },
+  "calculation_records": {
+    "reference_initial": {
+      "label": "reference_initial",
+      "raw_zip_path": "queue/Li2S_size_frozen_checks_V100_v1_20261107/reference_initial_raw.zip",
+      "raw_zip_sha256": "9062897faca8454012f000fcad6d132605f04a35b72b3bcd2ea70e1ed22ab7a2",
+      "energy_eV": -317.21965229,
+      "ENCUT_eV": 750.0,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    "reference_saddle": {
+      "label": "reference_saddle",
+      "raw_zip_path": "queue/Li2S_size_frozen_checks_V100_v1_20261107/reference_saddle_raw.zip",
+      "raw_zip_sha256": "2900c1777ba617668340d20d028252a9b7d21bb2060fe8853625ab981f3dc14b",
+      "energy_eV": -316.91432847,
+      "ENCUT_eV": 750.0,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    "cut950_initial": {
+      "label": "cut950_initial",
+      "raw_zip_path": "queue/Li2S_size_frozen_checks_V100_v1_20261107/cut950_initial_raw.zip",
+      "raw_zip_sha256": "e3e88306e31522312424c9e4984bc7b3a0a55c7df677bc76d4db873152043209",
+      "energy_eV": -317.22402504,
+      "ENCUT_eV": 950.0,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    "cut950_saddle": {
+      "label": "cut950_saddle",
+      "raw_zip_path": "queue/Li2S_size_frozen_checks_V100_v1_20261107/cut950_saddle_raw.zip",
+      "raw_zip_sha256": "1615a1ffa93b5aa2764236c9e9ea0a41ece522f9e92ec315855e5582d1a77539",
+      "energy_eV": -316.91910345,
+      "ENCUT_eV": 950.0,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    "kfine_initial": {
+      "label": "kfine_initial",
+      "raw_zip_path": "queue/Li2S_size_frozen_checks_V100_v1_20261107/kfine_initial_raw.zip",
+      "raw_zip_sha256": "edca514c1d874cec81bcaf00fedcfa624b321687993ca76841df3bc33427bb4c",
+      "energy_eV": -317.22016814,
+      "ENCUT_eV": 750.0,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    "kfine_saddle": {
+      "label": "kfine_saddle",
+      "raw_zip_path": "queue/Li2S_size_remaining_V100_v2_20261108/kfine_saddle_raw.zip",
+      "raw_zip_sha256": "c4523f43fc6bdc487315576d362de4284dce78aec92e08d2d225194dad977df6",
+      "energy_eV": -316.91484669,
+      "ENCUT_eV": 750.0,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "barriers_eV": {
+    "reference": 0.30532382000001235,
+    "cut950": 0.3049215899999922,
+    "kfine": 0.3053214500000081
+  },
+  "barrier_differences_eV": {
+    "cut950_minus_reference": -0.00040223000002015397,
+    "kfine_minus_reference": -2.3700000042481406e-06,
+    "reference_minus_prior_CI_NEB_pilot": 7.499999696847226e-07
+  },
+  "frozen_difference_target_eV": 0.001,
+  "frozen_path_convergence_target_met": true,
+  "interpretation": "Static frozen-geometry barrier stability only; not a stronger-setting reoptimized path and not production admission.",
+  "production_transport_admitted": false,
+  "NEB_ready": false,
+  "vacancy_identity_verified": true,
+  "metadata": {
+    "case": "Li2S_size_remaining_v2",
+    "phase": "Li2S",
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 80,
+    "charge_e": -1,
+    "NELECT": 322,
+    "vacancy_site_in_perfect": 0,
+    "final_vacancy_site_in_perfect": 39,
+    "moving_atom_after_removal": 38,
+    "hop_distance_A": 2.8497508647895398,
+    "imposed_vacancy_fraction": 0.018518518518518517,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6
+    },
+    "ENCUT_eV": 750,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "comparison_case": "Li2S_2x2x2_23atom_qminus1_ENCUT750_k4",
+    "comparison_note": "Larger cell and slightly denser reciprocal sampling; k convergence is a separate check",
+    "neutral_defect_or_equilibrium_carrier_population": false,
+    "ionic_conductivity_S_cm": null,
+    "source_raw_audit": "results/dedicated_NEB_raw_audits/20261107T211531Z/Li2S_size_NEB_V100_v2_20261105/audit.json",
+    "source_raw_audit_sha256": "bb12ae0cf6ebc26fb8273f2dd10e516be6ba9547afee81808cfbc2daf4f1a739",
+    "source_trajectory_sha256": "0888d7b39ea961567afc17b420f1f1933935723d07949ab20957d6b57fdaef0a",
+    "reference_pilot_barrier_eV": 0.30532307000004266,
+    "frozen_difference_target_eV": 0.001,
+    "fresh_reference_EDIFF_eV": 1e-08,
+    "source_path_EDIFF_eV": 1e-07,
+    "old23atom_controls_reused": false,
+    "limitation": "Six fresh fixed80atom geometry calls atEDIFF1e-8. Tests source SCF/cut/k sensitivity; no stronger-setting reoptimized path, finite-size convergence, full Hessian/network or conductivity admission.",
+    "interrupted_source_job": "Li2S_size_frozen_checks_V100_v1_20261107",
+    "retained_five_call_audit": "results/frozen_barrier_raw_audits/20261108T090922Z/Li2S_size_frozen_checks_v1/analysis.json"
+  }
+}

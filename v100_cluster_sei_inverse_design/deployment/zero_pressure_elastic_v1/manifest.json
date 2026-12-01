@@ -1,0 +1,112 @@
+{
+  "phases": [
+    {
+      "phase": "LiF",
+      "file": "LiF.extxyz",
+      "source_archive": "LiF_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/LiF/relax/CONTCAR",
+      "source_archive_sha256": "8d98806e2cd60b4bd3455850b85af222293bfb5075a326b66d7bcd687bf63126",
+      "source_CONTCAR_sha256": "b20db892444c8dcf29d2427701fac180a2faa37482b3cb06c7d41f71b3f5f1d5",
+      "source_is_neutral": true,
+      "crystal_note": null
+    },
+    {
+      "phase": "Li2S",
+      "file": "Li2S.extxyz",
+      "source_archive": "Li2S_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/Li2S/relax/CONTCAR",
+      "source_archive_sha256": "069f79f872a09878515968b914aa199b9df8f938c7adec981666b6c7c726deac",
+      "source_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+      "source_is_neutral": true,
+      "crystal_note": null
+    },
+    {
+      "phase": "Li2O",
+      "file": "Li2O.extxyz",
+      "source_archive": "Li2O_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/Li2O/relax/CONTCAR",
+      "source_archive_sha256": "ef01405e54f9fc70d6c0cd6b236eb41982370df71084ce1970ee79ce4b3363d6",
+      "source_CONTCAR_sha256": "68326ef1d310847c62d2c1a560b8c071ab0b7a96576a6829c50c55a13a5f76c0",
+      "source_is_neutral": true,
+      "crystal_note": null
+    },
+    {
+      "phase": "Li3N",
+      "file": "Li3N.extxyz",
+      "source_archive": "Li3N_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/Li3N/relax/CONTCAR",
+      "source_archive_sha256": "c8a0c5cd56b163a3b1ee9678b40c8818a1be8c7d0ac8003b503f82301ebf0f38",
+      "source_CONTCAR_sha256": "21b23ef45ca6eb398840df6471886fb6fab844eb4d5053a2567acf4790cf77f3",
+      "source_is_neutral": true,
+      "crystal_note": "alpha_Li3N_SG191_not_paper_SG194"
+    },
+    {
+      "phase": "Ag2S",
+      "file": "Ag2S.extxyz",
+      "source_archive": "Ag2S_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/Ag2S/relax/CONTCAR",
+      "source_archive_sha256": "5d097f405767597332e4e805980c75814f1ab7c19dc3dfbe10760e3720b934d6",
+      "source_CONTCAR_sha256": "f2b0622b6b32ca0fcaec536cf5b4ca53a0fbb287fa8669b286cd6543547424d8",
+      "source_is_neutral": true,
+      "crystal_note": null
+    },
+    {
+      "phase": "AgF",
+      "file": "AgF.extxyz",
+      "source_archive": "AgF_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/AgF/relax/CONTCAR",
+      "source_archive_sha256": "d0e6ae9432aad63170d4d8a42fd4343686920284fd63620ce677804b6d393aa0",
+      "source_CONTCAR_sha256": "827d6cd0113131b705471e7c91d7fea0d67d856bc7c22efc3767d744b012fa9c",
+      "source_is_neutral": true,
+      "crystal_note": null
+    },
+    {
+      "phase": "Li2CO3",
+      "file": "Li2CO3.extxyz",
+      "source_archive": "Li2CO3_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/Li2CO3/relax/CONTCAR",
+      "source_archive_sha256": "292fc53518ff783dc840924272592e1d2465ee89d87b365b272127af23503f86",
+      "source_CONTCAR_sha256": "b4c0b12afcdac06418d2e0094d6dda65927dcd8288d7f6f0b6424153b9d38444",
+      "source_is_neutral": true,
+      "crystal_note": null
+    },
+    {
+      "phase": "Li3PO4",
+      "file": "Li3PO4.extxyz",
+      "source_archive": "Li3PO4_20261104T213133Z.zip",
+      "source_member": "campaigns/bulk_pilot_v1/Li3PO4/relax/CONTCAR",
+      "source_archive_sha256": "94ad489cafa9da5e205093eba43038341a6473a494535e39e3258063fcc924e4",
+      "source_CONTCAR_sha256": "45f6ad625411b8fbc844e9cb1e36f9b4b6c8d4349cdec5a04f6066ad2369f87e",
+      "source_is_neutral": true,
+      "crystal_note": null
+    }
+  ],
+  "files": {
+    "Ag2S.extxyz": "e0acaf827a09264d154f378fba32d2b5b830cf08965bf6ae1de3d33661436efe",
+    "AgF.extxyz": "20a9496db5f0e825526d13ca131a1c9388f8bcb74dfa0c2370067f56843c354d",
+    "Li2CO3.extxyz": "c19925d0ef1c89788d6682e717957575b0b21bf08b12aaef97184ae1ad3b7477",
+    "Li2O.extxyz": "f6f9274ece32df2a4265b502df1366c3a3324da5b587758402c085f9359714b1",
+    "Li2S.extxyz": "768518f86a7611515b2fbc2c60d25381c56d3dae2ef829681034379d3005fc9f",
+    "Li3N.extxyz": "c13946b6750a280f0cc70250e7e6374e3f49dd6d75d0bfd3928e3e30a497f251",
+    "Li3PO4.extxyz": "efacdd6f512f257b1a9894809d7e248a4960fb8a70fbf2e983ba97596baa53af",
+    "LiF.extxyz": "00d87d3488efc982f40075f3f74f5a1eafe5d1f1e8a4ba6d2853c3f0cdb6dc3a",
+    "sei.py": "2c32c3b95ebb1fdcd67582a0438f8b0694fbb3ba5a231e9ac4784c964bc05492"
+  },
+  "engineering_strains": [
+    0.005,
+    0.01
+  ],
+  "strain_measure": "Green_Lagrange_with_engineering_shear",
+  "stress_measure": "second_Piola",
+  "fmax_eV_A": 0.001,
+  "baseline_stress_limit_GPa": 0.02,
+  "cell_steps": 400,
+  "ionic_steps": 200,
+  "range_sensitivity_limit": 0.15,
+  "asymmetry_limit_GPa": 0.5,
+  "method_source": "de Jong 2015 related method, not established Nature direct citation",
+  "source_doi": "10.1038/sdata.2015.9",
+  "production_MD_admitted": false,
+  "DFT_labels_created": 0,
+  "author_checkpoint_version_known": false
+}

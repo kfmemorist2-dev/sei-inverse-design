@@ -1,0 +1,438 @@
+{
+  "phases": [
+    {
+      "phase": "LiF_010pct_registry0",
+      "file": "LiF_010pct_registry0.extxyz",
+      "source_sha256": "f1897880f05e2946902f090299375bc25708ec4c0d5ecd188757a2a83ee3539f",
+      "target_fraction": 0.1,
+      "actual_fraction": 0.10768049482685349,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_010pct_registry1",
+      "file": "LiF_010pct_registry1.extxyz",
+      "source_sha256": "f2a29148cccaeed50153424b0c12def03d7d8bb49f30d08fa2f15cec5d1b1ade",
+      "target_fraction": 0.1,
+      "actual_fraction": 0.10768049482685349,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_010pct_registry2",
+      "file": "LiF_010pct_registry2.extxyz",
+      "source_sha256": "a9cf43bcc5ba7ec0cd4799b0a4271012f9d427526aefff2fa5d0200157093ac3",
+      "target_fraction": 0.1,
+      "actual_fraction": 0.10768049482685349,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_020pct_registry0",
+      "file": "LiF_020pct_registry0.extxyz",
+      "source_sha256": "cd34fc59ede99520ec08308fb8fa104282a23124bf8d070212a51f77a7014054",
+      "target_fraction": 0.2,
+      "actual_fraction": 0.2084164420793982,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_020pct_registry1",
+      "file": "LiF_020pct_registry1.extxyz",
+      "source_sha256": "46a5b13b6b566190e78f4e042dbfcb7e58b72913e1254039e1c8fd55f06af0e4",
+      "target_fraction": 0.2,
+      "actual_fraction": 0.2084164420793982,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_020pct_registry2",
+      "file": "LiF_020pct_registry2.extxyz",
+      "source_sha256": "ed052f359652c3d3522b81c1df57e09f823504dfa9f314e8fafd7a3d700f727f",
+      "target_fraction": 0.2,
+      "actual_fraction": 0.2084164420793982,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_030pct_registry0",
+      "file": "LiF_030pct_registry0.extxyz",
+      "source_sha256": "77a958cbb15bedf84c6ce7755813e64728e4ae4c816436d76fc52ebf9134ad53",
+      "target_fraction": 0.3,
+      "actual_fraction": 0.29265747744120935,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_030pct_registry1",
+      "file": "LiF_030pct_registry1.extxyz",
+      "source_sha256": "f7332ae7974eb41a202ce70039d18cf4325d48366bda027fabee4e11eaab8b01",
+      "target_fraction": 0.3,
+      "actual_fraction": 0.29265747744120935,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_030pct_registry2",
+      "file": "LiF_030pct_registry2.extxyz",
+      "source_sha256": "3cc71386da5e4fd99489d0a1b2dc5385cdb914863d86af35f8f2ea1d8db0dcce",
+      "target_fraction": 0.3,
+      "actual_fraction": 0.29265747744120935,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_040pct_registry0",
+      "file": "LiF_040pct_registry0.extxyz",
+      "source_sha256": "f88a81688abc8cf2e06ffc282bdfb262e89f9d0449575facf36125f90005dc11",
+      "target_fraction": 0.4,
+      "actual_fraction": 0.3915791024899857,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_040pct_registry1",
+      "file": "LiF_040pct_registry1.extxyz",
+      "source_sha256": "a93a31004927a63ec4b1376fb06252181fb5b7df7fe149f926a2ed9650259dab",
+      "target_fraction": 0.4,
+      "actual_fraction": 0.3915791024899857,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_040pct_registry2",
+      "file": "LiF_040pct_registry2.extxyz",
+      "source_sha256": "09e3fc30229b23e756fce2e1d92309d867f6b0ea1881bc5078f3bf816d29468e",
+      "target_fraction": 0.4,
+      "actual_fraction": 0.3915791024899857,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_050pct_registry0",
+      "file": "LiF_050pct_registry0.extxyz",
+      "source_sha256": "438b2c09902274724cdcfedd77d3fea6c85337ad9c815331bd80d5d2fde04c96",
+      "target_fraction": 0.5,
+      "actual_fraction": 0.4911973458234698,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_050pct_registry1",
+      "file": "LiF_050pct_registry1.extxyz",
+      "source_sha256": "bbf4e551a77270c276ae4beb026742f3435007e98b91d3b91e532a6a53b219a3",
+      "target_fraction": 0.5,
+      "actual_fraction": 0.4911973458234698,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_050pct_registry2",
+      "file": "LiF_050pct_registry2.extxyz",
+      "source_sha256": "534f9782e06e7944522579c818590ed1826bc525c0fcc40ca5a2e4a6b2d6605f",
+      "target_fraction": 0.5,
+      "actual_fraction": 0.4911973458234698,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_060pct_registry0",
+      "file": "LiF_060pct_registry0.extxyz",
+      "source_sha256": "455e9ccbf6a97a6eab3a7257764d946a421d59e6baa5a753c504449b7d6cd710",
+      "target_fraction": 0.6,
+      "actual_fraction": 0.5915195919507977,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_060pct_registry1",
+      "file": "LiF_060pct_registry1.extxyz",
+      "source_sha256": "b0fe826b771dc091292a548a541794fc4aea166a2c4de30985a0e46d72715387",
+      "target_fraction": 0.6,
+      "actual_fraction": 0.5915195919507977,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_060pct_registry2",
+      "file": "LiF_060pct_registry2.extxyz",
+      "source_sha256": "8d74865aaf2370201df07e596233bb67c96202efac826584cfc4f5bad4c66284",
+      "target_fraction": 0.6,
+      "actual_fraction": 0.5915195919507977,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_070pct_registry0",
+      "file": "LiF_070pct_registry0.extxyz",
+      "source_sha256": "37e82f8c221c432835fefcb6a01b09284e429c15f3340a04c38760c70c0afeef",
+      "target_fraction": 0.7,
+      "actual_fraction": 0.7070452438352214,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_070pct_registry1",
+      "file": "LiF_070pct_registry1.extxyz",
+      "source_sha256": "d247858d147ec930fea95a337ed09a514c38043d10ee3c98ff1b73bfa463dd9d",
+      "target_fraction": 0.7,
+      "actual_fraction": 0.7070452438352214,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_070pct_registry2",
+      "file": "LiF_070pct_registry2.extxyz",
+      "source_sha256": "06c558a2a01fcfaf82c474b12f89133812bece8828e4a637dd34fad865d0ca97",
+      "target_fraction": 0.7,
+      "actual_fraction": 0.7070452438352214,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_080pct_registry0",
+      "file": "LiF_080pct_registry0.extxyz",
+      "source_sha256": "536e39588e247c69faad360af2b056b82942da181f151a1f2826967e2f798212",
+      "target_fraction": 0.8,
+      "actual_fraction": 0.7943061562015491,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_080pct_registry1",
+      "file": "LiF_080pct_registry1.extxyz",
+      "source_sha256": "4323d71f8d6a2f6620800b6189c2fa93474cca8c58528f8cc6645713d866d059",
+      "target_fraction": 0.8,
+      "actual_fraction": 0.7943061562015491,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_080pct_registry2",
+      "file": "LiF_080pct_registry2.extxyz",
+      "source_sha256": "64346f79d1c4ab1d8cd5b2751cdad5968000b57cf12ec1479b28267157c38fa7",
+      "target_fraction": 0.8,
+      "actual_fraction": 0.7943061562015491,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_090pct_registry0",
+      "file": "LiF_090pct_registry0.extxyz",
+      "source_sha256": "490a5f1fd5c6de230676bcd16faedd7d1884337c565ca278ab662e5cfa39c8c0",
+      "target_fraction": 0.9,
+      "actual_fraction": 0.8913738649608098,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_090pct_registry1",
+      "file": "LiF_090pct_registry1.extxyz",
+      "source_sha256": "6d2fe2db8e050befeccbdca7a9447d801b9154dd4203fada21b9a69119b573ec",
+      "target_fraction": 0.9,
+      "actual_fraction": 0.8913738649608098,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    },
+    {
+      "phase": "LiF_090pct_registry2",
+      "file": "LiF_090pct_registry2.extxyz",
+      "source_sha256": "00e1a458df5f7b2b0fcb7d6e9128b75f6d4f87fc9a3c46de906c7267e6cac962",
+      "target_fraction": 0.9,
+      "actual_fraction": 0.8913738649608098,
+      "chemical_phases": [
+        "LiF",
+        "Li2S"
+      ],
+      "periodic_unlike_interfaces": 2,
+      "source_is_neutral": true,
+      "label_scope": "Prospective MLIP static mechanical prediction, not DFT or production MD"
+    }
+  ],
+  "files": {
+    "LiF_010pct_registry0.extxyz": "2ab6d5af52853a882012974107456f883e72874ad1e2206c4d986c348a510bf9",
+    "LiF_010pct_registry1.extxyz": "f903728b1e37312375af5f89eaa623f7036662468c5b1a4b59d39fa664669530",
+    "LiF_010pct_registry2.extxyz": "ae8a00fc43be532358570f914c67119d0b3ccb14365ed98d4523788859e670e6",
+    "LiF_020pct_registry0.extxyz": "c8c91979d9bebd6899557676c52af2d062d15434733bfda07302facd82d4f71c",
+    "LiF_020pct_registry1.extxyz": "967e54562e431d1f851ecf521fabd55d2723381a861ebca663d4189b62b46dc3",
+    "LiF_020pct_registry2.extxyz": "c9458014a899150b103217f5636e144c8d4b0ec50e24991031e798d2a64b2d1e",
+    "LiF_030pct_registry0.extxyz": "b204f084777edb4296ee02a100483e96810f9b86fddce24008f619b23c970206",
+    "LiF_030pct_registry1.extxyz": "574c1ab442a728b60addc87a4dd37fc8db28a83fea7e96e5f65a0d83547dade2",
+    "LiF_030pct_registry2.extxyz": "5e2e5571b8f10ee62b9e6ec914ecd2d892a6c1c9bf15ee296f4d294a43c714f0",
+    "LiF_040pct_registry0.extxyz": "72e787d5ea5af318c05db40bfe02993fe93492a4f10662483a0d4e5104d4654e",
+    "LiF_040pct_registry1.extxyz": "06a79a70d2ae7adfd6e1dd251adfc247ea23fa40a12bc6d453e5bcdbe556e246",
+    "LiF_040pct_registry2.extxyz": "4e57bedfcfa0869733697a3827edd7eef597fc612685b85a0eb0cc8ecd6373ed",
+    "LiF_050pct_registry0.extxyz": "1856c97d0c1f5257f23e26b81f10bb8c36674c19a70ec7ffa17a090833b1ce83",
+    "LiF_050pct_registry1.extxyz": "5550e813baa8125f16dbf5832b1cbecdea2d59c92e9bc1ab806748dfb6db6bf8",
+    "LiF_050pct_registry2.extxyz": "d862bdef2fcdb0900b26116d6fb807166ffff2493c588f044a9879a9375670f8",
+    "LiF_060pct_registry0.extxyz": "05b43d289d88273341b9cd9b73ee31a3cfecfcacaf3eec1cab7a7569b4556ca4",
+    "LiF_060pct_registry1.extxyz": "541b22cb95fb80295b5bcb3bef5eeed375ec28fcfb1cc4935e165473bfb48c1a",
+    "LiF_060pct_registry2.extxyz": "bebd63eb4a5bce7b4f3603834dc8582119cbe67b2754cecf9f6a4f723aabf1c1",
+    "LiF_070pct_registry0.extxyz": "d9f9ab447a291dafa7050614a36023f7d33b4683d9a270c00a45cbf5bf6397c1",
+    "LiF_070pct_registry1.extxyz": "712f4272ebc068498a294841e0b60ac8e735d7ef40f4fbe4ab8fd4fb5b891b57",
+    "LiF_070pct_registry2.extxyz": "b5d893ea1cebf05d9695dbe14a57de373b10a6777f5d050290edf6804a0f98a7",
+    "LiF_080pct_registry0.extxyz": "9d55e5196ddcccbf30c3603b0c6af9e4ebdd2cf79f78885cf34e3997bbd35aee",
+    "LiF_080pct_registry1.extxyz": "e35a1ecbd3070991e8b5b3372427de66b17409465ded07db5ca405579c0563f7",
+    "LiF_080pct_registry2.extxyz": "efe6f20bedd23bceafd690f96c35ff620e01d2a347baea1a81d29e3830b60b46",
+    "LiF_090pct_registry0.extxyz": "2ccfc1355ee5f9627b11e1820b11cce6b8ced86413068d48687c71bda0e9a8d4",
+    "LiF_090pct_registry1.extxyz": "56d86875fd2e0012bd30949a8ae84cfe33750c280fab6526f6037f0c6ad0d78d",
+    "LiF_090pct_registry2.extxyz": "f2d11b4d31c30f7d821913fb75402ebab891285d3da177d7493e269ca8d84bf0",
+    "sei.py": "6276526917cc6ac7ef377ce188a87e04fa2333af4212ee4a262968963e381a86"
+  },
+  "engineering_strains": [
+    0.005,
+    0.01
+  ],
+  "strain_measure": "Green_Lagrange_with_engineering_shear",
+  "stress_measure": "second_Piola",
+  "fmax_eV_A": 0.001,
+  "baseline_stress_limit_GPa": 0.02,
+  "cell_steps": 400,
+  "ionic_steps": 200,
+  "range_sensitivity_limit": 0.15,
+  "asymmetry_limit_GPa": 0.5,
+  "directional_elasticity": true,
+  "model_only_static_pilot": true,
+  "DFT_labels_created": 0,
+  "production_MD_admitted": false,
+  "source_doi": "10.1038/sdata.2015.9",
+  "method_source": "Related strain-stress method applied to a periodic laminate; not original author structure",
+  "source_geometry_manifest": {
+    "structures": 27,
+    "file_sha256": "9df47fd961403c5069c1b58e0d75bc05391ba61f8b26191ef0b22a804eb8aadc",
+    "source_manifest_sha256": "820537f05a9d1f3862920ae778167444b4e26bf7d361799b4f01ea9998c58fc2",
+    "masks_include_both_periodic_interfaces": true,
+    "reference_DFT_labels": 0,
+    "scope": "DFT query priority only; not property ranking"
+  }
+}

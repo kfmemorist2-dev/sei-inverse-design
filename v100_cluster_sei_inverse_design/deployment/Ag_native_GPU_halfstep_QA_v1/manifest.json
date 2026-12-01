@@ -1,0 +1,118 @@
+{
+  "metadata": {
+    "case": "Ag_native_GPU_halfstep_QA_v1",
+    "phase": "Ag",
+    "charge_e": 0,
+    "NELECT": 11,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6,
+      "Ag": 11
+    }
+  },
+  "records": [
+    {
+      "endpoint": "Ag",
+      "folder": "Ag",
+      "NELECT": 11,
+      "reference_Cij_GPa": [
+        [
+          112.8867,
+          79.69662,
+          79.69662,
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          79.69662,
+          112.8867,
+          79.69662,
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          79.69662,
+          79.69662,
+          112.8867,
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          48.00555,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          -0.0,
+          0.0,
+          48.00555,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          -0.0,
+          48.00555
+        ]
+      ],
+      "source_CPU_archive": {
+        "phase": "Ag",
+        "file": "Ag_20261105T042538Z.zip",
+        "bytes": 10464348,
+        "sha256": "3c7de9b533edd3fe437943c4e9c652d850cbdd9db21eecb8ee49b58d91a9a788",
+        "files": 218
+      },
+      "source_CPU_XML_sha256": "bdc5e36cba029d5fada9f308c6a739c9db23c3e48e8a6aca481967afc2712889",
+      "source_CPU_OUTCAR_sha256": "4c7fa5845dcf2e61f476f5f92a21feac62b66c2fdeb189ba3a84238994c3556a",
+      "source_input_sha256": {
+        "INCAR": "601c6c3529d7789c73d436a90507ed9ce8969140fb5452913daa3ec3699eeaee",
+        "POSCAR": "9e569dd4f90c742b5e2b6e3f7ae9c34ae5ceadbb01cc0ec9db488aa76ed33eaf",
+        "KPOINTS": "cb8cb5d145f1410a56cef32dc9620e743023996bd4015a522c7a18657723ffc4"
+      },
+      "reference_POTIM": 0.015,
+      "executed_POTIM": 0.0075
+    }
+  ],
+  "calculation_kind": "native_elastic_halfstep_QA",
+  "workflow": {
+    "IBRION": 6,
+    "ISIF": 3,
+    "NFREE": 2,
+    "XC": "PBE"
+  },
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "potpaw_PBE/Ag/POTCAR",
+  "expected_PAW_metadata": [
+    {
+      "species": "Ag",
+      "sha256": "d2e399fa2a358bf13ab57d58824fd42a4ef5f6695a3a1eeeacbf07fc02dc5b5b",
+      "titel": "PAW_PBE Ag 02Apr2005",
+      "ENMAX_eV": 249.844
+    }
+  ],
+  "native_tensor_relative_limit": 0.05,
+  "native_tensor_maximum_absolute_limit_GPa": null,
+  "native_certificate_file": "runtime/native_elastic_workflow_approved_v1.json",
+  "force_acceptance_eV_A": 0.025,
+  "training_admitted": false,
+  "production_transport_admitted": false,
+  "scope": "Ag reference halfstep displacement QA, with independently qualified GPU backend",
+  "files": {
+    "sei.py": "6276526917cc6ac7ef377ce188a87e04fa2333af4212ee4a262968963e381a86",
+    "Ag/INCAR": "dd85685cfef522bcfe1dc5720d361bc073138be4b0e633c2e5edc930552c7513",
+    "Ag/KPOINTS": "cb8cb5d145f1410a56cef32dc9620e743023996bd4015a522c7a18657723ffc4",
+    "Ag/POSCAR": "9e569dd4f90c742b5e2b6e3f7ae9c34ae5ceadbb01cc0ec9db488aa76ed33eaf",
+    "Ag/reference_CPU_OUTCAR": "4c7fa5845dcf2e61f476f5f92a21feac62b66c2fdeb189ba3a84238994c3556a",
+    "Ag/reference_CPU_vasprun.xml": "bdc5e36cba029d5fada9f308c6a739c9db23c3e48e8a6aca481967afc2712889"
+  }
+}

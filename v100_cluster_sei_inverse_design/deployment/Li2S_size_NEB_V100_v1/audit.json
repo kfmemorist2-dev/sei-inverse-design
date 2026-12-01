@@ -1,0 +1,74 @@
+{
+  "ready_for_pilot_NEB": true,
+  "metadata": {
+    "case": "Li2S_3x3x3_VLi_minus1_LF_v2",
+    "phase": "Li2S",
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 80,
+    "charge_e": -1,
+    "NELECT": 322,
+    "vacancy_site_in_perfect": 0,
+    "final_vacancy_site_in_perfect": 39,
+    "moving_atom_after_removal": 38,
+    "hop_distance_A": 2.8497508647895398,
+    "imposed_vacancy_fraction": 0.018518518518518517,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6
+    },
+    "ENCUT_eV": 750,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "comparison_case": "Li2S_2x2x2_23atom_qminus1_ENCUT750_k4",
+    "comparison_note": "Larger cell and slightly denser reciprocal sampling; k convergence is a separate check",
+    "neutral_defect_or_equilibrium_carrier_population": false,
+    "ionic_conductivity_S_cm": null
+  },
+  "endpoints": {
+    "initial": {
+      "endpoint_accepted": true,
+      "CONTCAR_sha256": "addc4ba9299837490d725269af67fd8563e94b52034c1753394f54253432df50",
+      "XML_sha256": "cc08fd1e99c9c45179da91b996a18c3314d377711a1ebc79388a9c0414da2227",
+      "actual_vacancy": {
+        "vacancy_site_in_pristine": 0,
+        "Li_assignment_RMS_A": 0.06914998358978762,
+        "Li_assignment_max_A": 0.1944308550157682,
+        "framework_translation_A": [
+          -1.2092273642529214e-08,
+          -8.149884930179513e-08,
+          -8.6528356529136e-08
+        ]
+      },
+      "max_force_eV_A": 0.018899815372317795,
+      "source_audit_sha256": "4819924a5cbc5f5c48af8d4943e126c1dcc14cfaea3b82ced3792396f51094cd"
+    },
+    "final": {
+      "endpoint_accepted": true,
+      "CONTCAR_sha256": "eadd2d2c70e99aa3dc1270f0b270c85f16f9de6a05e070fa1077fca51a8caf86",
+      "XML_sha256": "6902a2d4aefe21254ebbaf1b8465642089c3cbc7339291bc7a1553acb87b7104",
+      "actual_vacancy": {
+        "vacancy_site_in_pristine": 39,
+        "Li_assignment_RMS_A": 0.06930979435209583,
+        "Li_assignment_max_A": 0.1949406468107712,
+        "framework_translation_A": [
+          2.554330503092777e-09,
+          2.2440301778737787e-08,
+          5.8096101122182956e-08
+        ]
+      },
+      "max_force_eV_A": 0.01589675106042112,
+      "source_audit_sha256": "88f133ed7fa74cad62e3c113386699b8df3ee7957a58a09f0f4c549395eb29de"
+    }
+  },
+  "endpoint_energy_difference_eV": 5.56699999947341e-05,
+  "quantum_geometry_identity_verified": true,
+  "production_transport_admitted": false
+}

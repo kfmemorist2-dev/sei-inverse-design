@@ -1,0 +1,356 @@
+{
+  "stage": "phase1_metal_surface_conv_audit_v1_20261128",
+  "created_utc": "2026-11-28T03:22:01.679322+00:00",
+  "tol_J_m2": {
+    "k": 0.02,
+    "vacuum": 0.02,
+    "thickness": 0.05
+  },
+  "bulk_e_source_note": "bulk E0 re-derived from raw OUTCAR (primary); result.json cross-check recorded per row",
+  "results": [
+    {
+      "phase": "Li",
+      "case": "Li_100",
+      "gamma_pilot_J_m2": 0.5320012195159123,
+      "gamma_k7_J_m2": null,
+      "gamma_k9_J_m2": null,
+      "gamma_vac12_J_m2": null,
+      "gamma_vac20_J_m2": null,
+      "gamma_thick4_J_m2": null,
+      "max_dk_J_m2": null,
+      "max_dvac_J_m2": null,
+      "dthick_J_m2": null,
+      "tol_k_J_m2": 0.02,
+      "tol_vac_J_m2": 0.02,
+      "tol_thick_J_m2": 0.05,
+      "production_admitted": false,
+      "status": "incomplete_audit_data",
+      "bulk_e_per_atom_eV": -1.908075455,
+      "bulk_e_source": "raw_outcar",
+      "bulk_crosscheck_ref_delta_eV": 0.0,
+      "variants": {
+        "pilot": {
+          "status": "ok",
+          "gamma_J_m2": 0.5320012195159123,
+          "energy_eV": -10.67357448,
+          "natoms": 6,
+          "area_A2": 11.668129515515874,
+          "excess_eV": 0.7748782500000004,
+          "OUTCAR_sha256": "a4574958456a6b6cce5d31de7850ad47925b940c1e052a624e0c0ac8834554ec"
+        },
+        "k7": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "k9": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac12": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac20": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "thick4": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        }
+      }
+    },
+    {
+      "phase": "Li",
+      "case": "Li_110",
+      "gamma_pilot_J_m2": 0.5328099671053501,
+      "gamma_k7_J_m2": null,
+      "gamma_k9_J_m2": null,
+      "gamma_vac12_J_m2": null,
+      "gamma_vac20_J_m2": null,
+      "gamma_thick4_J_m2": null,
+      "max_dk_J_m2": null,
+      "max_dvac_J_m2": null,
+      "dthick_J_m2": null,
+      "tol_k_J_m2": 0.02,
+      "tol_vac_J_m2": 0.02,
+      "tol_thick_J_m2": 0.05,
+      "production_admitted": false,
+      "status": "incomplete_audit_data",
+      "bulk_e_per_atom_eV": -1.908075455,
+      "bulk_e_source": "raw_outcar",
+      "bulk_crosscheck_ref_delta_eV": 0.0,
+      "variants": {
+        "pilot": {
+          "status": "ok",
+          "gamma_J_m2": 0.5328099671053501,
+          "energy_eV": -10.3509435,
+          "natoms": 6,
+          "area_A2": 16.501227008368357,
+          "excess_eV": 1.09750923,
+          "OUTCAR_sha256": "2776db87fe33ae41ff02bc266c447862f6cc4d7d44bdd68f085b0fe91a2d31a8"
+        },
+        "k7": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "k9": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac12": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac20": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "thick4": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        }
+      }
+    },
+    {
+      "phase": "Li",
+      "case": "Li_111",
+      "gamma_pilot_J_m2": 0.617974854559724,
+      "gamma_k7_J_m2": null,
+      "gamma_k9_J_m2": null,
+      "gamma_vac12_J_m2": null,
+      "gamma_vac20_J_m2": null,
+      "gamma_thick4_J_m2": null,
+      "max_dk_J_m2": null,
+      "max_dvac_J_m2": null,
+      "dthick_J_m2": null,
+      "tol_k_J_m2": 0.02,
+      "tol_vac_J_m2": 0.02,
+      "tol_thick_J_m2": 0.05,
+      "production_admitted": false,
+      "status": "incomplete_audit_data",
+      "bulk_e_per_atom_eV": -1.908075455,
+      "bulk_e_source": "raw_outcar",
+      "bulk_crosscheck_ref_delta_eV": 0.0,
+      "variants": {
+        "pilot": {
+          "status": "ok",
+          "gamma_J_m2": 0.617974854559724,
+          "energy_eV": -9.88943062,
+          "natoms": 6,
+          "area_A2": 20.20979315016752,
+          "excess_eV": 1.559022109999999,
+          "OUTCAR_sha256": "f7f22ad73eaf0e77392ad4a138c8c668a799b4a05633228bcd43b74ac6f15542"
+        },
+        "k7": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "k9": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac12": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac20": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "thick4": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        }
+      }
+    },
+    {
+      "phase": "Ag",
+      "case": "Ag_100",
+      "gamma_pilot_J_m2": 0.8444502934958317,
+      "gamma_k7_J_m2": null,
+      "gamma_k9_J_m2": null,
+      "gamma_vac12_J_m2": null,
+      "gamma_vac20_J_m2": null,
+      "gamma_thick4_J_m2": null,
+      "max_dk_J_m2": null,
+      "max_dvac_J_m2": null,
+      "dthick_J_m2": null,
+      "tol_k_J_m2": 0.02,
+      "tol_vac_J_m2": 0.02,
+      "tol_thick_J_m2": 0.05,
+      "production_admitted": false,
+      "status": "incomplete_audit_data",
+      "bulk_e_per_atom_eV": -2.7136614925,
+      "bulk_e_source": "raw_outcar",
+      "bulk_crosscheck_ref_delta_eV": 0.0,
+      "variants": {
+        "pilot": {
+          "status": "ok",
+          "gamma_J_m2": 0.8444502934958317,
+          "energy_eV": -30.75034367,
+          "natoms": 12,
+          "area_A2": 17.204673485611927,
+          "excess_eV": 1.8135942400000005,
+          "OUTCAR_sha256": "4eddf723377312d22fccfe1db10583de19496639c02822e6f036209fceb499cc"
+        },
+        "k7": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "k9": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac12": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac20": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "thick4": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        }
+      }
+    },
+    {
+      "phase": "Ag",
+      "case": "Ag_110",
+      "gamma_pilot_J_m2": 0.8818578825766388,
+      "gamma_k7_J_m2": null,
+      "gamma_k9_J_m2": null,
+      "gamma_vac12_J_m2": null,
+      "gamma_vac20_J_m2": null,
+      "gamma_thick4_J_m2": null,
+      "max_dk_J_m2": null,
+      "max_dvac_J_m2": null,
+      "dthick_J_m2": null,
+      "tol_k_J_m2": 0.02,
+      "tol_vac_J_m2": 0.02,
+      "tol_thick_J_m2": 0.05,
+      "production_admitted": false,
+      "status": "incomplete_audit_data",
+      "bulk_e_per_atom_eV": -2.7136614925,
+      "bulk_e_source": "raw_outcar",
+      "bulk_crosscheck_ref_delta_eV": 0.0,
+      "variants": {
+        "pilot": {
+          "status": "ok",
+          "gamma_J_m2": 0.8818578825766388,
+          "energy_eV": -29.88551201,
+          "natoms": 12,
+          "area_A2": 24.33108257955318,
+          "excess_eV": 2.6784259000000006,
+          "OUTCAR_sha256": "0235576e59ea9f37c46ea2cf9bbeca2460f185130eacb9d1ec941349987a4334"
+        },
+        "k7": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "k9": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac12": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac20": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "thick4": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        }
+      }
+    },
+    {
+      "phase": "Ag",
+      "case": "Ag_111",
+      "gamma_pilot_J_m2": 0.7645949949672352,
+      "gamma_k7_J_m2": null,
+      "gamma_k9_J_m2": null,
+      "gamma_vac12_J_m2": null,
+      "gamma_vac20_J_m2": null,
+      "gamma_thick4_J_m2": null,
+      "max_dk_J_m2": null,
+      "max_dvac_J_m2": null,
+      "dthick_J_m2": null,
+      "tol_k_J_m2": 0.02,
+      "tol_vac_J_m2": 0.02,
+      "tol_thick_J_m2": 0.05,
+      "production_admitted": false,
+      "status": "incomplete_audit_data",
+      "bulk_e_per_atom_eV": -2.7136614925,
+      "bulk_e_source": "raw_outcar",
+      "bulk_crosscheck_ref_delta_eV": 0.0,
+      "variants": {
+        "pilot": {
+          "status": "ok",
+          "gamma_J_m2": 0.7645949949672352,
+          "energy_eV": -29.71975112,
+          "natoms": 12,
+          "area_A2": 29.79936860471299,
+          "excess_eV": 2.8441867899999984,
+          "OUTCAR_sha256": "782151cd00cac9bda8b91631a70099717803227e5abb999b00969d612c9b84cb"
+        },
+        "k7": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "k9": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac12": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "vac20": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        },
+        "thick4": {
+          "status": "pending_audit_data",
+          "gamma_J_m2": null,
+          "energy_eV": null
+        }
+      }
+    }
+  ],
+  "production_admitted": [],
+  "notes": []
+}

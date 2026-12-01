@@ -1,0 +1,400 @@
+{
+  "stage": "phase1_metal_surface_conv_audit_v1_20261128",
+  "created_utc": "2026-11-28T02:29:50.007433+00:00",
+  "protocol": {
+    "ENCUT_eV": 700.0,
+    "EDIFF": 1e-06,
+    "GGA": "Pe",
+    "NSW": 0,
+    "ISMEAR": 1,
+    "SIGMA": 0.2,
+    "kmesh_pilot": [
+      5,
+      5,
+      1
+    ],
+    "vacuum_pilot_A": 15.0,
+    "layers_pilot": 3,
+    "fix_bottom_levels": 2
+  },
+  "variants": {
+    "k7": [
+      7,
+      7,
+      1
+    ],
+    "k9": [
+      9,
+      9,
+      1
+    ],
+    "vac12": {
+      "vacuum_A": 12.0,
+      "layers": 3
+    },
+    "vac20": {
+      "vacuum_A": 20.0,
+      "layers": 3
+    },
+    "thick4": {
+      "vacuum_A": 15.0,
+      "layers": 4
+    }
+  },
+  "cases": {
+    "Li_100": {
+      "hkl": [
+        1,
+        0,
+        0
+      ],
+      "variants": {
+        "k7": {
+          "kind": "kpoint",
+          "kmesh": [
+            7,
+            7,
+            1
+          ],
+          "POSCAR_sha256": "1dfcc825d99593cd0810bcf568ec00c960e2ea07a16205f670b19410d916d92a",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "k9": {
+          "kind": "kpoint",
+          "kmesh": [
+            9,
+            9,
+            1
+          ],
+          "POSCAR_sha256": "1dfcc825d99593cd0810bcf568ec00c960e2ea07a16205f670b19410d916d92a",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "vac12": {
+          "kind": "vacuum",
+          "vacuum_A": 12.0,
+          "layers": 3,
+          "natoms": 6,
+          "POSCAR_sha256": "3a5658c407cb632868a66b7d2aa5ba60963d382150e4494cc101f97cbbe1f470",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "1dfcc825d99593cd0810bcf568ec00c960e2ea07a16205f670b19410d916d92a"
+        },
+        "vac20": {
+          "kind": "vacuum",
+          "vacuum_A": 20.0,
+          "layers": 3,
+          "natoms": 6,
+          "POSCAR_sha256": "26001bf6e8af4e845ec66c6df1d53e138230cbc43ab77a96b02dd5b7168948c7",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "1dfcc825d99593cd0810bcf568ec00c960e2ea07a16205f670b19410d916d92a"
+        },
+        "thick4": {
+          "kind": "thickness",
+          "vacuum_A": 15.0,
+          "layers": 4,
+          "natoms": 8,
+          "POSCAR_sha256": "672b080d7de17abe27c5c359e0af879f00e9af651f3c21c4a62c62af8c4becb6",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "1dfcc825d99593cd0810bcf568ec00c960e2ea07a16205f670b19410d916d92a"
+        }
+      },
+      "pilot_poscar_sha256": "1dfcc825d99593cd0810bcf568ec00c960e2ea07a16205f670b19410d916d92a"
+    },
+    "Li_110": {
+      "hkl": [
+        1,
+        1,
+        0
+      ],
+      "variants": {
+        "k7": {
+          "kind": "kpoint",
+          "kmesh": [
+            7,
+            7,
+            1
+          ],
+          "POSCAR_sha256": "66c2750011d71b72b2e1e7038c46344fa80c274bcd7efe41c75eaaac5f209da1",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "k9": {
+          "kind": "kpoint",
+          "kmesh": [
+            9,
+            9,
+            1
+          ],
+          "POSCAR_sha256": "66c2750011d71b72b2e1e7038c46344fa80c274bcd7efe41c75eaaac5f209da1",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "vac12": {
+          "kind": "vacuum",
+          "vacuum_A": 12.0,
+          "layers": 3,
+          "natoms": 6,
+          "POSCAR_sha256": "0b9d60769ed04297d7242152744f2d40dfa56a3d5d4bc38da34743587d80c61a",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "66c2750011d71b72b2e1e7038c46344fa80c274bcd7efe41c75eaaac5f209da1"
+        },
+        "vac20": {
+          "kind": "vacuum",
+          "vacuum_A": 20.0,
+          "layers": 3,
+          "natoms": 6,
+          "POSCAR_sha256": "3d116daf9783c617d9152356e19f4e68ca0faef2a4b63aa26358596028b8a250",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "66c2750011d71b72b2e1e7038c46344fa80c274bcd7efe41c75eaaac5f209da1"
+        },
+        "thick4": {
+          "kind": "thickness",
+          "vacuum_A": 15.0,
+          "layers": 4,
+          "natoms": 8,
+          "POSCAR_sha256": "60397c149b4d04a116a3c6ac1ee1a2075fe06259b4521950a2bea85f61017214",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "66c2750011d71b72b2e1e7038c46344fa80c274bcd7efe41c75eaaac5f209da1"
+        }
+      },
+      "pilot_poscar_sha256": "66c2750011d71b72b2e1e7038c46344fa80c274bcd7efe41c75eaaac5f209da1"
+    },
+    "Li_111": {
+      "hkl": [
+        1,
+        1,
+        1
+      ],
+      "variants": {
+        "k7": {
+          "kind": "kpoint",
+          "kmesh": [
+            7,
+            7,
+            1
+          ],
+          "POSCAR_sha256": "871df56abc83942b9f77bd1d79aaf2d9755ec9893c4fe4945c4e2368f59be4e1",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "k9": {
+          "kind": "kpoint",
+          "kmesh": [
+            9,
+            9,
+            1
+          ],
+          "POSCAR_sha256": "871df56abc83942b9f77bd1d79aaf2d9755ec9893c4fe4945c4e2368f59be4e1",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "vac12": {
+          "kind": "vacuum",
+          "vacuum_A": 12.0,
+          "layers": 3,
+          "natoms": 6,
+          "POSCAR_sha256": "09c68883282bd89b336d8f11a7d247ec9f0db4762c8d14911a0c89638f308005",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "871df56abc83942b9f77bd1d79aaf2d9755ec9893c4fe4945c4e2368f59be4e1"
+        },
+        "vac20": {
+          "kind": "vacuum",
+          "vacuum_A": 20.0,
+          "layers": 3,
+          "natoms": 6,
+          "POSCAR_sha256": "170ac8928116a4342c7ffff89b8dbf7fdf4b2c674336e3278eac9ddcee4dca70",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "871df56abc83942b9f77bd1d79aaf2d9755ec9893c4fe4945c4e2368f59be4e1"
+        },
+        "thick4": {
+          "kind": "thickness",
+          "vacuum_A": 15.0,
+          "layers": 4,
+          "natoms": 8,
+          "POSCAR_sha256": "3cdde12a23fe2b4ea86a09031b2462443acc803fb910997a6553f51a67d0c152",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "871df56abc83942b9f77bd1d79aaf2d9755ec9893c4fe4945c4e2368f59be4e1"
+        }
+      },
+      "pilot_poscar_sha256": "871df56abc83942b9f77bd1d79aaf2d9755ec9893c4fe4945c4e2368f59be4e1"
+    },
+    "Ag_100": {
+      "hkl": [
+        1,
+        0,
+        0
+      ],
+      "variants": {
+        "k7": {
+          "kind": "kpoint",
+          "kmesh": [
+            7,
+            7,
+            1
+          ],
+          "POSCAR_sha256": "cb966f09b7d46895f504bd4f88aab15d740050220c0a6d11b83e51ab8577c67d",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "k9": {
+          "kind": "kpoint",
+          "kmesh": [
+            9,
+            9,
+            1
+          ],
+          "POSCAR_sha256": "cb966f09b7d46895f504bd4f88aab15d740050220c0a6d11b83e51ab8577c67d",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "vac12": {
+          "kind": "vacuum",
+          "vacuum_A": 12.0,
+          "layers": 3,
+          "natoms": 12,
+          "POSCAR_sha256": "a1ebdc219dea8892a1a1fa7fa0042840246b1aa7e37142c346b9245a4a4b3cf5",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "cb966f09b7d46895f504bd4f88aab15d740050220c0a6d11b83e51ab8577c67d"
+        },
+        "vac20": {
+          "kind": "vacuum",
+          "vacuum_A": 20.0,
+          "layers": 3,
+          "natoms": 12,
+          "POSCAR_sha256": "ecaf2fccb633f3b5cd9bb2821bb45b4902429f9789a11d2a341b83dfdaf5f02b",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "cb966f09b7d46895f504bd4f88aab15d740050220c0a6d11b83e51ab8577c67d"
+        },
+        "thick4": {
+          "kind": "thickness",
+          "vacuum_A": 15.0,
+          "layers": 4,
+          "natoms": 16,
+          "POSCAR_sha256": "61f3de0f5a5e1e7274fbacf619d9ab20739c61ec9b83f94ae482104da498f5b4",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "cb966f09b7d46895f504bd4f88aab15d740050220c0a6d11b83e51ab8577c67d"
+        }
+      },
+      "pilot_poscar_sha256": "cb966f09b7d46895f504bd4f88aab15d740050220c0a6d11b83e51ab8577c67d"
+    },
+    "Ag_110": {
+      "hkl": [
+        1,
+        1,
+        0
+      ],
+      "variants": {
+        "k7": {
+          "kind": "kpoint",
+          "kmesh": [
+            7,
+            7,
+            1
+          ],
+          "POSCAR_sha256": "d7e716713d2fdc22c8d1966caec874812eda3eb8e5ac9d462f434334c50185f0",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "k9": {
+          "kind": "kpoint",
+          "kmesh": [
+            9,
+            9,
+            1
+          ],
+          "POSCAR_sha256": "d7e716713d2fdc22c8d1966caec874812eda3eb8e5ac9d462f434334c50185f0",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "vac12": {
+          "kind": "vacuum",
+          "vacuum_A": 12.0,
+          "layers": 3,
+          "natoms": 12,
+          "POSCAR_sha256": "83bc6e4a4fb51f93b0fe2fc2d2d849da3d827e41484cea1e9d1763315fc58a15",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "d7e716713d2fdc22c8d1966caec874812eda3eb8e5ac9d462f434334c50185f0"
+        },
+        "vac20": {
+          "kind": "vacuum",
+          "vacuum_A": 20.0,
+          "layers": 3,
+          "natoms": 12,
+          "POSCAR_sha256": "468491eba6c63124bf7a3ced40c42b7462909ac54c80c37827cd58dcca2d4c27",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "d7e716713d2fdc22c8d1966caec874812eda3eb8e5ac9d462f434334c50185f0"
+        },
+        "thick4": {
+          "kind": "thickness",
+          "vacuum_A": 15.0,
+          "layers": 4,
+          "natoms": 16,
+          "POSCAR_sha256": "3bfd0935e9178d9fb23c084b2d15158ea4debb8f8a6001ad53006da7166e8959",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "d7e716713d2fdc22c8d1966caec874812eda3eb8e5ac9d462f434334c50185f0"
+        }
+      },
+      "pilot_poscar_sha256": "d7e716713d2fdc22c8d1966caec874812eda3eb8e5ac9d462f434334c50185f0"
+    },
+    "Ag_111": {
+      "hkl": [
+        1,
+        1,
+        1
+      ],
+      "variants": {
+        "k7": {
+          "kind": "kpoint",
+          "kmesh": [
+            7,
+            7,
+            1
+          ],
+          "POSCAR_sha256": "3e0a24cb1791949faaf3ef1deacbcb0efff162f684861ca17407835f1fe473a5",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "k9": {
+          "kind": "kpoint",
+          "kmesh": [
+            9,
+            9,
+            1
+          ],
+          "POSCAR_sha256": "3e0a24cb1791949faaf3ef1deacbcb0efff162f684861ca17407835f1fe473a5",
+          "geometry_source": "pilot_POSCAR_copy",
+          "pilot_poscar_sha256_match": true
+        },
+        "vac12": {
+          "kind": "vacuum",
+          "vacuum_A": 12.0,
+          "layers": 3,
+          "natoms": 12,
+          "POSCAR_sha256": "ddb5140bc2c6fb819a47c3a401d198506048b03b3698875ac6b4c89edc4ea1fd",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "3e0a24cb1791949faaf3ef1deacbcb0efff162f684861ca17407835f1fe473a5"
+        },
+        "vac20": {
+          "kind": "vacuum",
+          "vacuum_A": 20.0,
+          "layers": 3,
+          "natoms": 12,
+          "POSCAR_sha256": "e9cba80c5198bc527f98e7d3a4fee9f9f8cfcd89806d64f495740c424eb1b8c6",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "3e0a24cb1791949faaf3ef1deacbcb0efff162f684861ca17407835f1fe473a5"
+        },
+        "thick4": {
+          "kind": "thickness",
+          "vacuum_A": 15.0,
+          "layers": 4,
+          "natoms": 16,
+          "POSCAR_sha256": "695fb8a17b30a2405bdc640b95a323cfe6561a6f72a321dbe2f77e14fe9654fc",
+          "geometry_source": "ASE_surface_rebuild",
+          "PILOT_sha256": "3e0a24cb1791949faaf3ef1deacbcb0efff162f684861ca17407835f1fe473a5"
+        }
+      },
+      "pilot_poscar_sha256": "3e0a24cb1791949faaf3ef1deacbcb0efff162f684861ca17407835f1fe473a5"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "source_array": "194820",
+  "source_before": [
+    {
+      "job": "194820_0",
+      "state": "PENDING",
+      "reason": "Resources"
+    },
+    {
+      "job": "194820_1",
+      "state": "PENDING",
+      "reason": "Resources"
+    },
+    {
+      "job": "194820_2",
+      "state": "PENDING",
+      "reason": "Resources"
+    }
+  ],
+  "source_held": [
+    {
+      "job": "194820_0",
+      "state": "PENDING",
+      "reason": "JobHeldUser"
+    },
+    {
+      "job": "194820_1",
+      "state": "PENDING",
+      "reason": "JobHeldUser"
+    },
+    {
+      "job": "194820_2",
+      "state": "PENDING",
+      "reason": "JobHeldUser"
+    }
+  ],
+  "all_source_tasks_pending_and_held": true,
+  "source_inputs_read_back_and_verified": [
+    {
+      "case": "LiF_050pct_registry0",
+      "file": "POSCAR",
+      "sha256": "ac345338ec7fa7d80535eb4f6450f449b973eb3ade87f020f261f1dcfbac2af2"
+    },
+    {
+      "case": "LiF_050pct_registry0",
+      "file": "INCAR",
+      "sha256": "3e8a7e3a67d4f2cadb28b9a47b80dc20423a6f9ab0e374d41e8f97ad4a44a980"
+    },
+    {
+      "case": "LiF_050pct_registry0",
+      "file": "KPOINTS",
+      "sha256": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264"
+    },
+    {
+      "case": "LiF_050pct_registry1",
+      "file": "POSCAR",
+      "sha256": "f7bcad36d0c9d12c1a66481af003d208834be2941375e5877823eca2bf1541ac"
+    },
+    {
+      "case": "LiF_050pct_registry1",
+      "file": "INCAR",
+      "sha256": "3e8a7e3a67d4f2cadb28b9a47b80dc20423a6f9ab0e374d41e8f97ad4a44a980"
+    },
+    {
+      "case": "LiF_050pct_registry1",
+      "file": "KPOINTS",
+      "sha256": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264"
+    },
+    {
+      "case": "LiF_070pct_registry0",
+      "file": "POSCAR",
+      "sha256": "c27ff9d045327669d5733a7bead98b7f35292900bd29e7db37f39ef75efce2d1"
+    },
+    {
+      "case": "LiF_070pct_registry0",
+      "file": "INCAR",
+      "sha256": "dc3363a004ac6562b746286f25b481e4aab965647990d9a949e8eb0790e7ddba"
+    },
+    {
+      "case": "LiF_070pct_registry0",
+      "file": "KPOINTS",
+      "sha256": "552afe0f1a2cc0977edcff8090b08d16711f6c79b66add639a04907f06854264"
+    }
+  ],
+  "package_manifest_sha256": "42136d315a9db15780d8caf000e9d465eb211a119a727a2befe678b083625f40",
+  "created_utc": "2026-11-05T04:35:44.508727+00:00",
+  "destination_JOB": "periodic_neutral_DFT_V100_v1_20261105",
+  "destination_host": "<V100_CLUSTER_HOST>",
+  "running_or_completed_source_tasks_cancelled": false
+}

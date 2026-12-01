@@ -1,0 +1,20 @@
+{
+  "archive": "results/20261108_round19_LiF_tight_path_frozen_checks_complete_20261108T211814Z.tar.gz",
+  "archive_sha256": "43503dcc61a8a53681f288e12240a224cb9bcbaabccc01955e10f759a1c49f41",
+  "archive_bytes": 343504,
+  "job": "LiF_tight_path_frozen_checks_V100_v1_20261108",
+  "stage": "complete_requires_frozen_path_convergence_analysis",
+  "finished_utc": "2026-11-08T20:55:06.745980+00:00",
+  "barriers_eV": {
+    "reference": 0.6544800599999974,
+    "cut1150": 0.6540889200000208,
+    "kfine": 0.6544792100000052
+  },
+  "barrier_differences_eV": {
+    "cut1150_minus_reference": -0.0003911399999765308,
+    "kfine_minus_reference": -8.499999921696144e-07
+  },
+  "frozen_difference_target_eV": 0.001,
+  "target_met": true,
+  "production_transport_admitted": false
+}

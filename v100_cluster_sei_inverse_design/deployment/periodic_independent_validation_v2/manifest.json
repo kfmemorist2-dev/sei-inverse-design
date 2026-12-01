@@ -1,0 +1,48 @@
+{
+  "data_file": "frames.extxyz",
+  "data_sha256": "5a6f2bd3bfcd3efc34b51eb21eb647413a8c3422e6d717aecc9f448e943cfa4a",
+  "frames": 3,
+  "cases": [
+    {
+      "case": "LiF_050pct_registry0",
+      "complete_SCF_frames": 1,
+      "admitted_frames": 1,
+      "issues": [],
+      "actual_charge_e": 0.0,
+      "XML_document_closed": true,
+      "XML_sha256": "0fecf12a6b6c7a56aaab3649b96cd43aa272d2f57342eba2728732903227cb2d",
+      "ENCUT_eV": 1050.0
+    },
+    {
+      "case": "LiF_050pct_registry1",
+      "complete_SCF_frames": 1,
+      "admitted_frames": 1,
+      "issues": [],
+      "actual_charge_e": 0.0,
+      "XML_document_closed": true,
+      "XML_sha256": "b6372af386b5939ecc9b121cfc6c5286d9e60f9d80380f8e3c92a9eca6a4d6ae",
+      "ENCUT_eV": 1050.0
+    },
+    {
+      "case": "LiF_070pct_registry0",
+      "complete_SCF_frames": 1,
+      "admitted_frames": 1,
+      "issues": [],
+      "actual_charge_e": 0.0,
+      "XML_document_closed": true,
+      "XML_sha256": "ac14dbadafd138a81712c0a9db5498e1e18749e9971634603cc7905161bed878",
+      "ENCUT_eV": 1050.0
+    }
+  ],
+  "independent_chemical_families": 1,
+  "chemical_system": "Li_F_S",
+  "same_bulk_parents_and_laminate_family": true,
+  "random_same_family_frame_split_allowed": false,
+  "fixed_atoms": 0,
+  "actual_charge_e": 0,
+  "training_admitted": false,
+  "production_MD_admitted": false,
+  "independent_relaxed_DFT_minimum": false,
+  "independent_elastic_tensor": false,
+  "source_provenance_sha256": "45b3aa82b6b45dddc79e1b6bbebc7bac15e196980db78c609964733fda911f16"
+}

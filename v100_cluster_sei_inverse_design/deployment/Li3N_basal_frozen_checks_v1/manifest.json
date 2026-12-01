@@ -1,0 +1,128 @@
+{
+  "metadata": {
+    "case": "Li3N_basal_frozen_checks_v1",
+    "phase": "Li3N",
+    "atoms": 31,
+    "charge_e": -1,
+    "NELECT": 110,
+    "expected_paw_valence": {
+      "Li": 3,
+      "N": 5
+    },
+    "source_trajectory_sha256": "03ea648df4c2d7a39c0299c94775ed3986d847a7457411d89947ba36579de1c8",
+    "reference_pilot_barrier_eV": 0.010579409999991185,
+    "frozen_difference_target_eV": 0.0005,
+    "limitation": "Frozen coarse-pilot initial/saddle; not a reoptimized strong-setting path or conductivity"
+  },
+  "records": [
+    {
+      "endpoint": "reference_initial",
+      "folder": "reference_initial",
+      "setting": "reference",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 110,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "endpoint": "reference_saddle",
+      "folder": "reference_saddle",
+      "setting": "reference",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 110,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut1150_initial",
+      "folder": "cut1150_initial",
+      "setting": "cut1150",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 110,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut1150_saddle",
+      "folder": "cut1150_saddle",
+      "setting": "cut1150",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 110,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "endpoint": "kfine_initial",
+      "folder": "kfine_initial",
+      "setting": "kfine",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 110,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "endpoint": "kfine_saddle",
+      "folder": "kfine_saddle",
+      "setting": "kfine",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 110,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        5,
+        5,
+        4
+      ]
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "combined/Li_sv_N/POTCAR",
+  "force_acceptance_eV_A": 0.025,
+  "production_transport_admitted": false,
+  "files": {
+    "cut1150_initial/INCAR": "3c15aaa7fde70c598345db0d38b8618a478c660261439b9ed855ccaba3dbf0ee",
+    "cut1150_initial/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "cut1150_initial/POSCAR": "14b07d623ec3c90b410adf9cab3e3095091fe8d9ba6eed16d8e17afc4dca7ced",
+    "cut1150_saddle/INCAR": "3c15aaa7fde70c598345db0d38b8618a478c660261439b9ed855ccaba3dbf0ee",
+    "cut1150_saddle/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "cut1150_saddle/POSCAR": "7a7f5d8f655597bf381e3d657b7dc1a5287b40cc0ae1bc9407713d50aa934726",
+    "kfine_initial/INCAR": "1705dd6278828c43fc2aca9ae12d2d79c1d387ebb88d82caf4e79d79f4c982d8",
+    "kfine_initial/KPOINTS": "b040ef6fe5b7c673a7d23f74a3bd250233b02760fbdab5c9c598ee31420fcf4a",
+    "kfine_initial/POSCAR": "14b07d623ec3c90b410adf9cab3e3095091fe8d9ba6eed16d8e17afc4dca7ced",
+    "kfine_saddle/INCAR": "1705dd6278828c43fc2aca9ae12d2d79c1d387ebb88d82caf4e79d79f4c982d8",
+    "kfine_saddle/KPOINTS": "b040ef6fe5b7c673a7d23f74a3bd250233b02760fbdab5c9c598ee31420fcf4a",
+    "kfine_saddle/POSCAR": "7a7f5d8f655597bf381e3d657b7dc1a5287b40cc0ae1bc9407713d50aa934726",
+    "reference_initial/INCAR": "1705dd6278828c43fc2aca9ae12d2d79c1d387ebb88d82caf4e79d79f4c982d8",
+    "reference_initial/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "reference_initial/POSCAR": "14b07d623ec3c90b410adf9cab3e3095091fe8d9ba6eed16d8e17afc4dca7ced",
+    "reference_saddle/INCAR": "1705dd6278828c43fc2aca9ae12d2d79c1d387ebb88d82caf4e79d79f4c982d8",
+    "reference_saddle/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "reference_saddle/POSCAR": "7a7f5d8f655597bf381e3d657b7dc1a5287b40cc0ae1bc9407713d50aa934726"
+  }
+}

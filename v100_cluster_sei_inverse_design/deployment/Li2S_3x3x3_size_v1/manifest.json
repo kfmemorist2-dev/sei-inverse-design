@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "case": "Li2S_3x3x3_VLi_minus1",
+    "phase": "Li2S",
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 80,
+    "charge_e": -1,
+    "NELECT": 322,
+    "vacancy_site_in_perfect": 0,
+    "final_vacancy_site_in_perfect": 39,
+    "moving_atom_after_removal": 38,
+    "hop_distance_A": 2.8497508647895398,
+    "imposed_vacancy_fraction": 0.018518518518518517,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6
+    },
+    "ENCUT_eV": 750,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "comparison_case": "Li2S_2x2x2_23atom_qminus1_ENCUT750_k4",
+    "comparison_note": "Larger cell and slightly denser reciprocal sampling; k convergence is a separate check",
+    "neutral_defect_or_equilibrium_carrier_population": false,
+    "ionic_conductivity_S_cm": null
+  },
+  "records": [
+    {
+      "endpoint": "initial",
+      "folder": "initial"
+    },
+    {
+      "endpoint": "final",
+      "folder": "final"
+    }
+  ],
+  "files": {
+    "metadata.json": "7e342d446e9d1e9f8023ae10cd4c78d91eded54a8b7fef97292605ff28c45642",
+    "perfect_reference_POSCAR": "fa5ed521461a204fdda0e36f03e134ee1cf0dca7fefaac5e4ff131586d87e1e1",
+    "final/INCAR": "b4d4eaaa462f023edbbcd209e305f16378b670a7bb3af44aeced3b7a73546802",
+    "final/KPOINTS": "b30c358f3b0d875134c9a854ab25dc38d4921ae926269f82ad762a3a20da8b90",
+    "final/POSCAR": "ca016aaff24cc42fddbab3a9a542ab0e6a9160a6a1ec8734b81e45434ae66f04",
+    "initial/INCAR": "b4d4eaaa462f023edbbcd209e305f16378b670a7bb3af44aeced3b7a73546802",
+    "initial/KPOINTS": "b30c358f3b0d875134c9a854ab25dc38d4921ae926269f82ad762a3a20da8b90",
+    "initial/POSCAR": "df3dc8984d359a17ad3172a1d3530f6bd7399cc95159a57ccd9f2b96bab39ea6"
+  },
+  "private_PAW_source": "parity_inputs/charged_vacancy_endpoint/POTCAR",
+  "force_acceptance_eV_A": 0.025,
+  "requires_actual_GPU_backend_parity": true,
+  "production_transport_admitted": false
+}

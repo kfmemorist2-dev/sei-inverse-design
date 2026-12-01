@@ -1,0 +1,14 @@
+{
+  "models": {
+    "foundation": "models/foundation.pth",
+    "bulk_finetune": "models/bulk_finetune.pth"
+  },
+  "files": {
+    "probes.extxyz": "099b876185c04dfd26ec843a25ad651b60185708a852a9ca3ca540e555850e9c",
+    "portable_model_probe.py": "53d27d25055647a69f7d9eefb137ed240cd6df145c849035942068418d0c8027",
+    "models/foundation.pth": "7052cb42b7b3be42b40b97fa0d21077a48c54b5548948fc4dcf346629f813c36",
+    "models/bulk_finetune.pth": "f3c3e787468ce5f76d977f2c700b1146b3f7b7e98f500d5f00fcbddb98d8bf82",
+    "reference_cpu.json": "e74e16e9409d24f77c9042ae71dad792eb213eb74a00289e8a3d2b2581be9743"
+  },
+  "scientific_scope": "cross-machine model parity; input geometries are not new DFT labels"
+}

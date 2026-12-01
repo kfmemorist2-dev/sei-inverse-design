@@ -1,0 +1,490 @@
+{
+ "created_utc": "2026-11-27T21:17:18Z",
+ "protocol_note": "holdout INCAR NSW=0 EDIFF=1e-7 ENCUT=1050 ISMEAR=0 SIGMA=0.05 ISYM=0 LREAL=F GGA=Pe (2026-11-10 protocol); geometry/electron pre-flight, no VASP.",
+ "holdout_tier1": {
+  "base": "<P40_SERVER_ROOT>/sei_inverse_design/deployment/phase1_holdout_dft_labels_prep_20261128",
+  "cases": {
+   "LiF_010pct_registry1": {
+    "exists": true,
+    "n_atoms": 176,
+    "formula": "F16Li112S48",
+    "volume_A3": 2537.994,
+    "cell": [
+     4.0621,
+     5.7447,
+     108.7618
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 4040,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "a3a47e8f36ca5d57",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 736
+   },
+   "LiF_020pct_registry1": {
+    "exists": true,
+    "n_atoms": 98,
+    "formula": "F16Li60S22",
+    "volume_A3": 1315.408,
+    "cell": [
+     4.0621,
+     5.7447,
+     56.3698
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 2454,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "bce8d86bcd5e8170",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 424
+   },
+   "LiF_030pct_registry1": {
+    "exists": true,
+    "n_atoms": 74,
+    "formula": "F16Li44S14",
+    "volume_A3": 939.228,
+    "cell": [
+     4.0621,
+     5.7447,
+     40.2492
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 1966,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "c30e255616eb28dc",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 328
+   },
+   "LiF_040pct_registry1": {
+    "exists": true,
+    "n_atoms": 118,
+    "formula": "F32Li68S18",
+    "volume_A3": 1395.425,
+    "cell": [
+     4.0621,
+     5.7447,
+     59.7988
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 3458,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "a561708b78b082aa",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 536
+   },
+   "LiF_050pct_registry1": {
+    "exists": true,
+    "n_atoms": 50,
+    "formula": "F16Li28S6",
+    "volume_A3": 563.048,
+    "cell": [
+     4.0621,
+     5.7447,
+     24.1286
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 1478,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "1b06b08fbb2023a5",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 232
+   },
+   "LiF_060pct_registry1": {
+    "exists": true,
+    "n_atoms": 66,
+    "formula": "F24Li36S6",
+    "volume_A3": 697.101,
+    "cell": [
+     4.0621,
+     5.7447,
+     29.8732
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 2102,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "d5ed2ca49c38a6b1",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 312
+   }
+  }
+ },
+ "holdout_tier2": {
+  "base": "<P40_SERVER_ROOT>/sei_inverse_design/deployment/phase1_stratified_holdout_dft_labels_prep_20261128",
+  "cases": {
+   "LiF_020pct_registry0": {
+    "exists": true,
+    "n_atoms": 98,
+    "formula": "F16Li60S22",
+    "volume_A3": 1315.408,
+    "cell": [
+     4.0621,
+     5.7447,
+     56.3698
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 2424,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "fc00f20f7340f5ef",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 424
+   },
+   "LiF_030pct_registry0": {
+    "exists": true,
+    "n_atoms": 74,
+    "formula": "F16Li44S14",
+    "volume_A3": 939.228,
+    "cell": [
+     4.0621,
+     5.7447,
+     40.2492
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 1936,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "0bac0d444c243c46",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 328
+   },
+   "LiF_020pct_registry2": {
+    "exists": true,
+    "n_atoms": 98,
+    "formula": "F16Li60S22",
+    "volume_A3": 1315.408,
+    "cell": [
+     4.0621,
+     5.7447,
+     56.3698
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 2424,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "69b6a482af9d5267",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 424
+   },
+   "LiF_030pct_registry2": {
+    "exists": true,
+    "n_atoms": 74,
+    "formula": "F16Li44S14",
+    "volume_A3": 939.228,
+    "cell": [
+     4.0621,
+     5.7447,
+     40.2492
+    ],
+    "min_d_A": 2.031,
+    "pairs_1.5_2.5A": 1936,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "8e7e241dd8627a65",
+    "incar": {
+     "EDIFF": "1e-07",
+     "ENCUT": "1050.0",
+     "GGA": "Pe",
+     "IBRION": "-1",
+     "ISMEAR": "0",
+     "ISYM": "0",
+     "LREAL": "False",
+     "NSW": "0",
+     "SIGMA": "0.05"
+    },
+    "kpoints": [
+     "Automatic kpoint scheme",
+     "0",
+     "Gamma",
+     "6 4 1"
+    ],
+    "zval_total": 16.0,
+    "POTCAR_sha16": "7082b6a470cccfad",
+    "zval_per_species": {
+     "Li": 3.0,
+     "S": 6.0,
+     "F": 7.0
+    },
+    "electrons_total": 328
+   }
+  }
+ },
+ "neb_endpoints": {
+  "Li3PO4_strict_parent_NEB_P40_v1": {
+   "initial": {
+    "n_atoms": 31,
+    "formula": "Li11O16P4",
+    "volume_A3": 316.391,
+    "cell": [
+     12.2754,
+     5.269,
+     4.8917
+    ],
+    "min_d_A": 1.5567,
+    "pairs_1.5_2.5A": 705,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "a70fb0cce56c0c77"
+   },
+   "final": {
+    "n_atoms": 31,
+    "formula": "Li11O16P4",
+    "volume_A3": 316.391,
+    "cell": [
+     12.2754,
+     5.269,
+     4.8917
+    ],
+    "min_d_A": 1.5567,
+    "pairs_1.5_2.5A": 705,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "9c5007d663f0cd99"
+   }
+  },
+  "Li3PO4_strict_parent_NEB_P40_v1_2x2x1": {
+   "initial": {
+    "n_atoms": 63,
+    "formula": "Li23O32P8",
+    "volume_A3": 632.781,
+    "cell": [
+     12.2754,
+     10.538,
+     4.8917
+    ],
+    "min_d_A": 1.5567,
+    "pairs_1.5_2.5A": 1457,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "18436a4de54e5a33"
+   },
+   "final": {
+    "n_atoms": 63,
+    "formula": "Li23O32P8",
+    "volume_A3": 632.781,
+    "cell": [
+     12.2754,
+     10.538,
+     4.8917
+    ],
+    "min_d_A": 1.5567,
+    "pairs_1.5_2.5A": 1457,
+    "pairs_<1.0A": 0,
+    "pairs_1.0_1.5A": 0,
+    "POSCAR_sha": "4775f1daca662851"
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "files": {
+    "audit_softmode_precision_job.py": "4fbe5870419f4e0c6dd8d9548026b894d86292dfd35872a6fc411d7e3849becc",
+    "softmode_curvature_contract.py": "9704bf07bcb327c29a480a8d54859de51150e9a5a79353983a056478435b7802"
+  },
+  "scope": "Frozen metadata analysis only; no quantum calculation or stable-phase certificate"
+}

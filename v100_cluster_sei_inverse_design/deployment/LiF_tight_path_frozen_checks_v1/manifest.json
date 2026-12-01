@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "phase": "LiF",
+    "charge_e": -1,
+    "NELECT": 268,
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 53,
+    "pristine_Li_sites": 27,
+    "imposed_vacancy_fraction": 0.037037037037037035,
+    "vacancy_site_in_perfect": 0,
+    "moving_site_in_perfect": 18,
+    "final_vacancy_site_in_perfect": 18,
+    "moving_atom_after_removal": 17,
+    "moving_displacement_A": [
+      -2.031044931492549,
+      -2.031044931492548,
+      3.3823692704868776e-16
+    ],
+    "hop_distance_A": 2.8723312879058955,
+    "selected_parent_Li_orbit": 0,
+    "path": "nearest_Li_same_orbit",
+    "parent_CONTCAR_sha256": "b20db892444c8dcf29d2427701fac180a2faa37482b3cb06c7d41f71b3f5f1d5",
+    "parent_archive": "LiF_20261104T213133Z.zip",
+    "ENCUT_eV": 1050,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "expected_paw_valence": {
+      "Li": 3,
+      "F": 7
+    },
+    "limitations": [
+      "Single imposed charged vacancy and uniform compensating background",
+      "No equilibrium defect/carrier population or conductivity inferred",
+      "Supercell, k mesh, charge state and other paths require independent checks",
+      "Fixed pristine bulk lattice; endpoint minima and vacancy identities must be audited before NEB"
+    ],
+    "transport_production_admitted": false,
+    "ionic_conductivity_S_cm": null,
+    "case": "LiF_tight_path_frozen_checks_v1",
+    "source_actual_graph_audit": "results/LiF_actual_periodic_graph_audits/20261107T015902Z/analysis.json",
+    "source_actual_graph_audit_sha256": "62d64a2bf761314cb7ff433a818a60dba4d9657d892d1a760b4797f3cbd6fa68",
+    "source_trajectory_sha256": "f6e93a96ed36d06eb707a0c00052c1acd4249849ce91d9233aed69633eeb87d0",
+    "source_neutral_parent_unchanged": true,
+    "scope": "Six fresh same-geometry tighter-path controls; neither reoptimized higher-precision NEB nor defect size/network/carrier-concentration convergence",
+    "stable_endpoint_minima_proven": false,
+    "full_Hessian_verified": false,
+    "source_raw_audit": "results/LiF_tight_seeded_NEB_complete_raw_audit_v1.json",
+    "source_raw_audit_sha256": "bde527071e8eeb69fdf6a48cc83688f2de5ee69a4ee72b91d11a52ddc9bcb84a",
+    "reference_pilot_barrier_eV": 0.6544800500000179,
+    "frozen_difference_target_eV": 0.001,
+    "fresh_reference_EDIFF_eV": 1e-09,
+    "source_path_EDIFF_eV": 1e-09,
+    "old_coarser_path_controls_reused": false
+  },
+  "records": [
+    {
+      "endpoint": "reference_initial",
+      "folder": "reference_initial",
+      "setting": "reference",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "reference_saddle",
+      "folder": "reference_saddle",
+      "setting": "reference",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut1150_initial",
+      "folder": "cut1150_initial",
+      "setting": "cut1150",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 268,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut1150_saddle",
+      "folder": "cut1150_saddle",
+      "setting": "cut1150",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 268,
+      "ENCUT_eV": 1150,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "kfine_initial",
+      "folder": "kfine_initial",
+      "setting": "kfine",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "kfine_saddle",
+      "folder": "kfine_saddle",
+      "setting": "kfine",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 268,
+      "ENCUT_eV": 1050,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement_components",
+  "private_PAW_components": [
+    {
+      "file": "potpaw_PBE/Li_sv/POTCAR",
+      "sha256": "201875120238865c2f235e24081bce20639c4ae21bc4e97e31f9e3b7cc8fb95b"
+    },
+    {
+      "file": "potpaw_PBE/F/POTCAR",
+      "sha256": "ec55d2d2ba9b66dab8054d479e8aa803f576915d541bf26f5d1ecce77f4e501c"
+    }
+  ],
+  "expected_PAW_sha256": "a93b5b2f2a8fa7dc39056afe00f39063e04c2a35c3393f161284c5e93132f0a4",
+  "required_GPU_binary_sha256": "43aff5967f03503e0ad38fc52fc92ad97f09bad8d1ad4fbb4e4246b8e46fcce2",
+  "force_acceptance_eV_A": 0.025,
+  "production_transport_admitted": false,
+  "training_admitted": false,
+  "files": {
+    "queue_LiF_tight_path_frozen_checks_v1.py": "3a92badbc9bd114ba81b27939020a53e960fd336d58207eb022b2e63b738dc1f",
+    "source_climb.traj": "f6e93a96ed36d06eb707a0c00052c1acd4249849ce91d9233aed69633eeb87d0",
+    "cut1150_initial/INCAR": "0e7662cde5eeb7b1d344e40b6e5d1b132a1234c2a25f3c46b2dacfa63e28ce3e",
+    "cut1150_initial/input_text_encoding.json": "241cd7d6835d37053162982671f866dad8c78eddfe6ecf11d151700af0e858fa",
+    "cut1150_initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "cut1150_initial/POSCAR": "c993b9f802c86ec70689becdbf9f0598be2b4b53ced6db07c7d1187f9cca8617",
+    "cut1150_saddle/INCAR": "0e7662cde5eeb7b1d344e40b6e5d1b132a1234c2a25f3c46b2dacfa63e28ce3e",
+    "cut1150_saddle/input_text_encoding.json": "7d71d8a89cbfe8cbb28ad0975fe6474116156094220e8b4bff8bbbc908e58e6a",
+    "cut1150_saddle/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "cut1150_saddle/POSCAR": "ca685ffca0a0305a3415be2a8b0d916f51e4537f6d0771cc6957b6aff0093105",
+    "kfine_initial/INCAR": "dd9958e1318e2d8ba04d5061dfbc3beddb5a747a3027e33ac8fd8106b747f523",
+    "kfine_initial/input_text_encoding.json": "c6568efcac5bc0e7dad9a4d5d9eb3c09fcfebddc6d81f7a72957dfda3abb2f7f",
+    "kfine_initial/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "kfine_initial/POSCAR": "c993b9f802c86ec70689becdbf9f0598be2b4b53ced6db07c7d1187f9cca8617",
+    "kfine_saddle/INCAR": "dd9958e1318e2d8ba04d5061dfbc3beddb5a747a3027e33ac8fd8106b747f523",
+    "kfine_saddle/input_text_encoding.json": "aa2d3852a0da9ee3a30ed4e61bfb9550fe4b8b38d9fa4b4775ecd624509a858b",
+    "kfine_saddle/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "kfine_saddle/POSCAR": "ca685ffca0a0305a3415be2a8b0d916f51e4537f6d0771cc6957b6aff0093105",
+    "reference_initial/INCAR": "dd9958e1318e2d8ba04d5061dfbc3beddb5a747a3027e33ac8fd8106b747f523",
+    "reference_initial/input_text_encoding.json": "75d5f104d2a8f69baf1f677a6e0ef335620ccb1710e21dc69cea9acc09d7de6b",
+    "reference_initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "reference_initial/POSCAR": "c993b9f802c86ec70689becdbf9f0598be2b4b53ced6db07c7d1187f9cca8617",
+    "reference_saddle/INCAR": "dd9958e1318e2d8ba04d5061dfbc3beddb5a747a3027e33ac8fd8106b747f523",
+    "reference_saddle/input_text_encoding.json": "c3a41a20202dd777d7fa4525eb4238eec9939b65fe6ec60db36ecf36832defba",
+    "reference_saddle/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "reference_saddle/POSCAR": "ca685ffca0a0305a3415be2a8b0d916f51e4537f6d0771cc6957b6aff0093105"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "conversion": "CRLF_to_LF_only",
+  "numeric_text_and_geometry_unchanged": true,
+  "files": {
+    "POSCAR": {
+      "source_sha256": "71d3f838891fb9c993fba6c2fd462e5034bf8981dce11e67eb817d18c29d6a3d",
+      "executed_sha256": "51d3f3f7d6fa6d202b99be9143ba2d7e029a6d723d57469a64ea301d32c6b9d3",
+      "CRLF_converted": true
+    },
+    "INCAR": {
+      "source_sha256": "0e014049983d805ee8ee1cddc6b68ccf90d3473486ac4155a7db118cc27ed20b",
+      "executed_sha256": "9372dec40569a10b0f6d5ad834ca0be1a39e9a72b3bb51a07ff96abde5d53378",
+      "CRLF_converted": true
+    },
+    "KPOINTS": {
+      "source_sha256": "b30c358f3b0d875134c9a854ab25dc38d4921ae926269f82ad762a3a20da8b90",
+      "executed_sha256": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+      "CRLF_converted": true
+    }
+  },
+  "POTCAR_touched": false
+}

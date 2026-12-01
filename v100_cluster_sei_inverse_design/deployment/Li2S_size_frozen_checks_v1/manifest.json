@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "case": "Li2S_size_frozen_checks_v1",
+    "phase": "Li2S",
+    "supercell": [
+      3,
+      3,
+      3
+    ],
+    "atoms": 80,
+    "charge_e": -1,
+    "NELECT": 322,
+    "vacancy_site_in_perfect": 0,
+    "final_vacancy_site_in_perfect": 39,
+    "moving_atom_after_removal": 38,
+    "hop_distance_A": 2.8497508647895398,
+    "imposed_vacancy_fraction": 0.018518518518518517,
+    "expected_paw_valence": {
+      "Li": 3,
+      "S": 6
+    },
+    "ENCUT_eV": 750,
+    "kmesh": [
+      3,
+      3,
+      3
+    ],
+    "parent_CONTCAR_sha256": "cd738ab8199514fe1ce86057c056c20d116ea1d34f5f7819051d25aabab3445b",
+    "comparison_case": "Li2S_2x2x2_23atom_qminus1_ENCUT750_k4",
+    "comparison_note": "Larger cell and slightly denser reciprocal sampling; k convergence is a separate check",
+    "neutral_defect_or_equilibrium_carrier_population": false,
+    "ionic_conductivity_S_cm": null,
+    "source_raw_audit": "results/dedicated_NEB_raw_audits/20261107T211531Z/Li2S_size_NEB_V100_v2_20261105/audit.json",
+    "source_raw_audit_sha256": "bb12ae0cf6ebc26fb8273f2dd10e516be6ba9547afee81808cfbc2daf4f1a739",
+    "source_trajectory_sha256": "0888d7b39ea961567afc17b420f1f1933935723d07949ab20957d6b57fdaef0a",
+    "reference_pilot_barrier_eV": 0.30532307000004266,
+    "frozen_difference_target_eV": 0.001,
+    "fresh_reference_EDIFF_eV": 1e-08,
+    "source_path_EDIFF_eV": 1e-07,
+    "old23atom_controls_reused": false,
+    "limitation": "Six fresh fixed80atom geometry calls atEDIFF1e-8. Tests source SCF/cut/k sensitivity; no stronger-setting reoptimized path, finite-size convergence, full Hessian/network or conductivity admission."
+  },
+  "records": [
+    {
+      "endpoint": "reference_initial",
+      "folder": "reference_initial",
+      "setting": "reference",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 322,
+      "ENCUT_eV": 750,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "reference_saddle",
+      "folder": "reference_saddle",
+      "setting": "reference",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 322,
+      "ENCUT_eV": 750,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut950_initial",
+      "folder": "cut950_initial",
+      "setting": "cut950",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 322,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "cut950_saddle",
+      "folder": "cut950_saddle",
+      "setting": "cut950",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 322,
+      "ENCUT_eV": 950,
+      "kmesh": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "endpoint": "kfine_initial",
+      "folder": "kfine_initial",
+      "setting": "kfine",
+      "geometry": "initial",
+      "image_index": 0,
+      "NELECT": 322,
+      "ENCUT_eV": 750,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "endpoint": "kfine_saddle",
+      "folder": "kfine_saddle",
+      "setting": "kfine",
+      "geometry": "saddle",
+      "image_index": 3,
+      "NELECT": 322,
+      "ENCUT_eV": 750,
+      "kmesh": [
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "calculation_kind": "static_path_convergence",
+  "PAW_source_kind": "private_supplement_components",
+  "private_PAW_components": [
+    {
+      "file": "potpaw_PBE/Li_sv/POTCAR",
+      "sha256": "201875120238865c2f235e24081bce20639c4ae21bc4e97e31f9e3b7cc8fb95b"
+    },
+    {
+      "file": "potpaw_PBE/S/POTCAR",
+      "sha256": "a0db583a5582a6ea7248e439ca0fc308947aa01f78aa2c9fae40f93d335218de"
+    }
+  ],
+  "expected_PAW_sha256": "101be7415b33f9e31833ce9e43e905f3cb5d5e88881e2987218227b747be4181",
+  "required_GPU_binary_sha256": "43aff5967f03503e0ad38fc52fc92ad97f09bad8d1ad4fbb4e4246b8e46fcce2",
+  "force_acceptance_eV_A": 0.025,
+  "production_transport_admitted": false,
+  "training_admitted": false,
+  "files": {
+    "queue_Li2S_size_frozen_checks_v1.py": "3a92badbc9bd114ba81b27939020a53e960fd336d58207eb022b2e63b738dc1f",
+    "cut950_initial/INCAR": "9b9094dcd6a9102ac6b74211e9020a477fa77744a9a55e3108501b8c4ac000cf",
+    "cut950_initial/input_text_encoding.json": "cc6cb5902d981aca3f77166d0fadaa44d9847aa0cd1f37b0f08ff5752a4e9ba0",
+    "cut950_initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "cut950_initial/POSCAR": "51d3f3f7d6fa6d202b99be9143ba2d7e029a6d723d57469a64ea301d32c6b9d3",
+    "cut950_saddle/INCAR": "9b9094dcd6a9102ac6b74211e9020a477fa77744a9a55e3108501b8c4ac000cf",
+    "cut950_saddle/input_text_encoding.json": "16b275577316f97604725ff14903363394fabac2299108d2c69c51a7c455f46b",
+    "cut950_saddle/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "cut950_saddle/POSCAR": "771e299f9df94b20780a71673daeec37fe5bb619e3975bee9bf24885ca2c78b7",
+    "kfine_initial/INCAR": "9372dec40569a10b0f6d5ad834ca0be1a39e9a72b3bb51a07ff96abde5d53378",
+    "kfine_initial/input_text_encoding.json": "cff59a4a657f8c9d877944bade54c9dfc488b17cefe448d6583bcc47233b32bf",
+    "kfine_initial/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "kfine_initial/POSCAR": "51d3f3f7d6fa6d202b99be9143ba2d7e029a6d723d57469a64ea301d32c6b9d3",
+    "kfine_saddle/INCAR": "9372dec40569a10b0f6d5ad834ca0be1a39e9a72b3bb51a07ff96abde5d53378",
+    "kfine_saddle/input_text_encoding.json": "ce8afb8bee3cf9febbdd6afd309effb22a1e4103a14a956c417864c1c6219d3c",
+    "kfine_saddle/KPOINTS": "2515b5456f547772c565a3c3fecd5286d2de0eaedc841948edbd763b4681d734",
+    "kfine_saddle/POSCAR": "771e299f9df94b20780a71673daeec37fe5bb619e3975bee9bf24885ca2c78b7",
+    "reference_initial/INCAR": "9372dec40569a10b0f6d5ad834ca0be1a39e9a72b3bb51a07ff96abde5d53378",
+    "reference_initial/input_text_encoding.json": "a274953974120213794f2f421d6fb2532c794f057e630d97f9003a727f8d43c0",
+    "reference_initial/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "reference_initial/POSCAR": "51d3f3f7d6fa6d202b99be9143ba2d7e029a6d723d57469a64ea301d32c6b9d3",
+    "reference_saddle/INCAR": "9372dec40569a10b0f6d5ad834ca0be1a39e9a72b3bb51a07ff96abde5d53378",
+    "reference_saddle/input_text_encoding.json": "591f7f96499d9a139bb5b2a4f5de3efb845f1b12f0233cb949b6f8a24d51eb0b",
+    "reference_saddle/KPOINTS": "cf08b0c7d212b59574d5dd2c507aeeb4e29eeccec0683b1b5931f8576b4ea24d",
+    "reference_saddle/POSCAR": "771e299f9df94b20780a71673daeec37fe5bb619e3975bee9bf24885ca2c78b7"
+  }
+}

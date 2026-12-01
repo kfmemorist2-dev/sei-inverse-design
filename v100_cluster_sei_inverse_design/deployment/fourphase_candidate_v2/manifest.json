@@ -1,0 +1,23 @@
+{
+  "models": {
+    "fourphase_candidate": "candidate.pth"
+  },
+  "files": {
+    "candidate.pth": "5beb2fdb5bb39567d50e4b80e1ad7a383f9777ee4f85ae828a84cd968eb11be0",
+    "provenance.json": "72e6b8b66519c7ddeef8e59f9f3313c75681a5fc7eb9a372626058791b17aabe"
+  },
+  "train_phases": [
+    "LiF",
+    "Li2S",
+    "Li2O",
+    "Li3N"
+  ],
+  "heldout_chemistries": [
+    "all_Ag_phases",
+    "Li2CO3",
+    "Li3PO4"
+  ],
+  "scientific_scope": "Fourphase 165 neutral bulk frames, all Ag and all interfaces held out; validation pending",
+  "training_job": "fourphase_training_v2_20261105",
+  "production_MD_admitted": false
+}

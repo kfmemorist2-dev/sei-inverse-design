@@ -1,0 +1,16 @@
+{
+  "archive": "results/20261108_round18_Li3N_escaped_direction_probe_complete_20261108T143119Z.tar.gz",
+  "archive_sha256": "5409c0ce1d22fb66fc52695e5f60b7ed073822feb5eb67c8b15c7b2a1cc53e0c",
+  "archive_bytes": 263815,
+  "job": "Li3N_escaped_direction_probe_V100_v1_20261108",
+  "stage": "complete_requires_identity_and_size_comparison",
+  "finished_utc": "2026-11-08T14:09:58.221377+00:00",
+  "endpoint_energies_eV": {
+    "center": -119.3738317,
+    "minus0075": -119.37353364,
+    "plus0075": -119.37353713,
+    "minus015": -119.37268078,
+    "plus015": -119.37261472
+  },
+  "production_transport_admitted": false
+}

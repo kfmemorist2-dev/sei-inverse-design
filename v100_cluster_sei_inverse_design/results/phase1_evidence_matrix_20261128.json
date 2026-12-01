@@ -1,0 +1,236 @@
+{
+ "created_utc": "2026-11-27T21:32:18.551344+00:00",
+ "elastic_audit_deployment_phases": [
+  "Ag2S",
+  "AgF",
+  "Li2O",
+  "Li2S",
+  "Li3N",
+  "Li3PO4",
+  "LiF"
+ ],
+ "phases": [
+  {
+   "C11_C22_C33_GPa": [
+    113.34,
+    113.47,
+    113.4
+   ],
+   "C44_GPa": 61.051,
+   "G_VRH_GPa": 48.02,
+   "G_over_K": 0.6993,
+   "K_VRH_GPa": 68.66,
+   "bulk_E0_per_atom_eV": -4.814348,
+   "bulk_maxF_eV_A": 0.0,
+   "bulk_natoms": 2,
+   "contact_validation_status": "production_admission_pending_k_and_vacuum_audits",
+   "dC_0.01_vs_0.005_max_GPa": 0.582,
+   "elastic_audit_staged": true,
+   "elastic_flag": "ok",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [
+    0.65448
+   ],
+   "migration_note": "",
+   "migration_recorded": true,
+   "phase": "LiF"
+  },
+  {
+   "C11_C22_C33_GPa": [
+    205.15,
+    205.14,
+    205.15
+   ],
+   "C44_GPa": 56.702,
+   "G_VRH_GPa": 69.12,
+   "G_over_K": 0.8476,
+   "K_VRH_GPa": 81.54,
+   "bulk_E0_per_atom_eV": -4.777837,
+   "bulk_maxF_eV_A": 0.0,
+   "bulk_natoms": 3,
+   "contact_validation_status": "production_admission_pending_k_and_vacuum_audits",
+   "dC_0.01_vs_0.005_max_GPa": 0.347,
+   "elastic_audit_staged": true,
+   "elastic_flag": "ok",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [
+    0.291071,
+    0.291979
+   ],
+   "migration_note": "",
+   "migration_recorded": true,
+   "phase": "Li2O"
+  },
+  {
+   "C11_C22_C33_GPa": [
+    83.4,
+    83.44,
+    83.48
+   ],
+   "C44_GPa": 35.15,
+   "G_VRH_GPa": 34.13,
+   "G_over_K": 0.855,
+   "K_VRH_GPa": 39.91,
+   "bulk_E0_per_atom_eV": -3.979658,
+   "bulk_maxF_eV_A": 0.0,
+   "bulk_natoms": 3,
+   "contact_validation_status": "production_admission_pending_k_and_vacuum_audits",
+   "dC_0.01_vs_0.005_max_GPa": 0.16,
+   "elastic_audit_staged": true,
+   "elastic_flag": "ok",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [
+    0.305323
+   ],
+   "migration_note": "",
+   "migration_recorded": true,
+   "phase": "Li2S"
+  },
+  {
+   "C11_C22_C33_GPa": [
+    140.53,
+    140.45,
+    149.7
+   ],
+   "C44_GPa": 17.569,
+   "G_VRH_GPa": 38.26,
+   "G_over_K": 0.6892,
+   "K_VRH_GPa": 55.51,
+   "bulk_E0_per_atom_eV": -3.90726,
+   "bulk_maxF_eV_A": 0.0,
+   "bulk_natoms": 4,
+   "contact_validation_status": "production_admission_pending_k_and_vacuum_audits",
+   "dC_0.01_vs_0.005_max_GPa": 0.444,
+   "elastic_audit_staged": true,
+   "elastic_flag": "ok",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [
+    0.0,
+    0.009142,
+    0.010579,
+    0.636021
+   ],
+   "migration_note": "",
+   "migration_recorded": true,
+   "phase": "Li3N"
+  },
+  {
+   "C11_C22_C33_GPa": [
+    288.75,
+    293.49,
+    312.85
+   ],
+   "C44_GPa": 76.797,
+   "G_VRH_GPa": 100.03,
+   "G_over_K": 0.7381,
+   "K_VRH_GPa": 135.52,
+   "bulk_E0_per_atom_eV": -6.297242,
+   "bulk_maxF_eV_A": 0.011206,
+   "bulk_natoms": 16,
+   "contact_validation_status": "production_admission_pending_k_and_vacuum_audits",
+   "dC_0.01_vs_0.005_max_GPa": 0.829,
+   "elastic_audit_staged": true,
+   "elastic_flag": "ok",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [],
+   "migration_note": "staged_GPU_Li3PO4_NEB",
+   "migration_recorded": true,
+   "phase": "Li3PO4"
+  },
+  {
+   "bulk_E0_per_atom_eV": null,
+   "bulk_natoms": null,
+   "contact_validation_status": "not_applicable_yet",
+   "elastic_audit_staged": false,
+   "elastic_flag": "missing",
+   "elastic_pilot_C": false,
+   "migration_barriers_eV": [],
+   "migration_note": "excluded_no_C_PAW",
+   "migration_recorded": false,
+   "phase": "Li2CO3"
+  },
+  {
+   "C11_C22_C33_GPa": [
+    61.87,
+    61.83,
+    61.84
+   ],
+   "C44_GPa": -2.406,
+   "G_VRH_GPa": 0.23,
+   "G_over_K": 0.0037,
+   "K_VRH_GPa": 61.21,
+   "bulk_E0_per_atom_eV": -3.200273,
+   "bulk_maxF_eV_A": 0.0,
+   "bulk_natoms": 2,
+   "contact_validation_status": "not_applicable_yet",
+   "dC_0.01_vs_0.005_max_GPa": 3.489,
+   "elastic_audit_staged": true,
+   "elastic_flag": "AgF_C44_negative",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [],
+   "migration_note": "no_Li_vacancy_LVM_scope",
+   "migration_recorded": false,
+   "phase": "AgF"
+  },
+  {
+   "C11_C22_C33_GPa": [
+    68.59,
+    98.45,
+    96.05
+   ],
+   "C44_GPa": 15.165,
+   "G_VRH_GPa": 20.81,
+   "G_over_K": 0.3789,
+   "K_VRH_GPa": 54.92,
+   "bulk_E0_per_atom_eV": -3.246551,
+   "bulk_maxF_eV_A": 0.003101,
+   "bulk_natoms": 12,
+   "contact_validation_status": "not_applicable_yet",
+   "dC_0.01_vs_0.005_max_GPa": 0.244,
+   "elastic_audit_staged": true,
+   "elastic_flag": "ok",
+   "elastic_pilot_C": true,
+   "elastic_pilot_mag": 0.01,
+   "max_asym_voigt_GPa": -1.0,
+   "migration_barriers_eV": [],
+   "migration_note": "no_Li_vacancy_LVM_scope",
+   "migration_recorded": false,
+   "phase": "Ag2S"
+  },
+  {
+   "bulk_E0_per_atom_eV": null,
+   "bulk_natoms": null,
+   "contact_validation_status": "reference_pending",
+   "elastic_audit_staged": false,
+   "elastic_flag": "missing",
+   "elastic_pilot_C": false,
+   "migration_note": "Li_metal_reference_needed",
+   "migration_recorded": false,
+   "phase": "Li_bulk"
+  },
+  {
+   "bulk_E0_per_atom_eV": null,
+   "bulk_natoms": null,
+   "contact_validation_status": "Ag_surface ref recorded; surface-energy audit pending",
+   "elastic_audit_staged": false,
+   "elastic_flag": "missing",
+   "elastic_pilot_C": false,
+   "migration_note": "",
+   "migration_recorded": false,
+   "phase": "Ag_bulk"
+  }
+ ],
+ "scope": "Pilot-level Phase-1 evidence matrix; elastic values from 2026-11-06 frozen-ion pilots (corrected 2026-11-28); NOT production-admitted; convergence audit + HSE06 + NEB on GPU pending"
+}

@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "case": "Li3N_direct_basal_vertical_v1",
+    "phase": "Li3N",
+    "atoms": 31,
+    "charge_e": -1,
+    "NELECT": 110,
+    "expected_paw_valence": {
+      "Li": 3,
+      "N": 5
+    },
+    "supercell": [
+      2,
+      2,
+      2
+    ],
+    "ENCUT_eV": 950,
+    "kmesh": [
+      4,
+      4,
+      3
+    ],
+    "vacancy_site_in_perfect": 8,
+    "final_vacancy_site_in_perfect": 9,
+    "moving_atom_after_removal": 8,
+    "hop_distance_A": 3.8678303245629087,
+    "moving_displacement_A": [
+      0.0,
+      0.0,
+      3.8678303245629087
+    ],
+    "primitive_edge": {
+      "initial_primitive_site": 1,
+      "final_primitive_site": 1,
+      "image": [
+        0,
+        0,
+        -1
+      ],
+      "distance_A": 3.8678303245629087
+    },
+    "same_symmetry_orbit": true,
+    "parent_CONTCAR_sha256": "21b23ef45ca6eb398840df6471886fb6fab844eb4d5053a2567acf4790cf77f3",
+    "scope": "Longer basal-to-basal interlayer candidate; path must be tested, geometric first-percolating radius is not kinetic completeness",
+    "ionic_conductivity_S_cm": null,
+    "production_transport_admitted": false
+  },
+  "records": [
+    {
+      "endpoint": "initial",
+      "folder": "initial",
+      "NELECT": 110,
+      "input_vacancy_audit": {
+        "vacancy_site_in_pristine": 8,
+        "Li_assignment_RMS_A": 4.0002422866249084e-16,
+        "Li_assignment_max_A": 1.0175362097255202e-15,
+        "framework_translation_A": [
+          -5.0453722820883694e-17,
+          0.0,
+          -2.1470771408365667e-16
+        ]
+      }
+    },
+    {
+      "endpoint": "final",
+      "folder": "final",
+      "NELECT": 110,
+      "input_vacancy_audit": {
+        "vacancy_site_in_pristine": 9,
+        "Li_assignment_RMS_A": 3.891591043008896e-16,
+        "Li_assignment_max_A": 1.0175362097255202e-15,
+        "framework_translation_A": [
+          -5.0453722820883694e-17,
+          0.0,
+          -2.1470771408365667e-16
+        ]
+      }
+    }
+  ],
+  "calculation_kind": "endpoint_relaxation",
+  "PAW_source_kind": "private_supplement",
+  "private_PAW_source": "combined/Li_sv_N/POTCAR",
+  "force_acceptance_eV_A": 0.005,
+  "files": {
+    "perfect_reference_POSCAR": "0c2360bcf1eb9d485fe5f448f260b52e6521483e22676b0868948e75783e7d3c",
+    "final/INCAR": "b736cd9da3df416df82cb6fad48550adc0ea9b9c282890e43e78a402b8877604",
+    "final/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "final/POSCAR": "cd3d1471b040721b5e1ac0992943e51c4c65674aa1018f157f71c31ab56f8ca9",
+    "initial/INCAR": "b736cd9da3df416df82cb6fad48550adc0ea9b9c282890e43e78a402b8877604",
+    "initial/KPOINTS": "73ea8178c87464a921709bff8326a8982a63621419dd14b9b62c0af5c3708304",
+    "initial/POSCAR": "b561a98af1bf5036c4664b671441dabf59cd65cc969d6e68c8c7b4258137fd17"
+  }
+}
