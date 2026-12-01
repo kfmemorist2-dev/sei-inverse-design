@@ -7,5 +7,5 @@ ac194f057368ff69f3ebfa320ec202829ca8707b8e35b10dbe4c147828046488  01_SEI_Curated
 43363a60e761fb7e66b1f43c8c01cdc4ad0f097860cfb1b8b8524b146d9fa7eb  05_SEI_Interfaces_Cleavage_and_Li_Contact_DFT_Raw.tar.gz  (5.05 MB)
 561d96994f93a82f3d618599968f0191baa670d22fe26f0f6bdcefb223d743a2  06_SEI_Composite_Texture_and_Cluster_Workflow_Raw.tar.gz  (377.84 MB)
 aad5b2bd73e642212ebd53111fa20c934449fe1c10be3a7b47b7f200919625b6  07_SEI_Electrolyte_Solvation_and_Interface_MD_Raw.tar.gz  (2224.68 MB)
-7be309bee22fe3f4e7a9f766be52d60e185e0e495d17d138380801692b576869  08_SEI_P40_Cluster_DFT_Raw.tar.gz  (287.45 MB)
+7ef1d223cd57e300f8e149ca191f7ee7411a78d5a2972ef7f54366d19ff2f23a  08_SEI_P40_Cluster_DFT_Raw.tar.xz  (33.32 MB)
 6a75c90274673bbe6f01a78c5bc8a2789d652cb31e810ea4ead494799559981c  09_SEI_V100_Cluster_DFT_Raw.tar.gz  (147.21 MB)
