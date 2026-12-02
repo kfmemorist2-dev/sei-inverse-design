@@ -1,10 +1,14 @@
 """
-Generate Refined Nature-Standard V3 Main Figures 4, 5, 6 and SI Figure S1
-from Real Project Data.
-All pixel-level self-audit fixes applied:
-  - Vertical Z-oriented 3D cutaways & real FVM streamlines in Fig 4a
-  - Explicit axes gutters eliminating ALL axis-label & legend collisions
-  - Native Arial Bold glyphs across all formulas, ticks, and SI matrix symbols
+Generate Nature-Standard V3 Main Figures 4, 5, 6 and SI Plates S1 & S2
+with High-Quality Pure-Python 3D Studio Rendering.
+
+Upgrades included:
+  - Figure 4a: 3x 2x-SSAA Ambient-Occlusion 3D cutaway composite blocks + smooth 3D cylindrical/cone streamlines
+  - Figure 5b: 2,340-atom 3D periodic LiFSI/DME MD box + 2x-SSAA solvation clusters + box RDF + speciation
+  - Figure 5d: 4x 3D isometric ray-casted synthesis stage blocks (Step I -> Step II -> Step III vs Control)
+  - Figure 6:  Top 3-state Python-3D architectural comparison (Spontaneous vs Control vs Target SEI1) + 4-panel validation matrix (zero simulated curves!)
+  - Figure S1: 36-formula database completeness matrix
+  - Figure S2: 24-crystal Python-3D Studio ordered crystal atlas across all SEI chemical families
 """
 import json
 import sqlite3
@@ -15,14 +19,15 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.colors import ListedColormap, to_rgb
-from matplotlib.patches import FancyBboxPatch, Rectangle, Polygon
-from mpl_toolkits.mplot3d.art3d import Poly3DCollection
+from matplotlib.colors import ListedColormap
+from matplotlib.patches import FancyBboxPatch, Rectangle
+from pymatgen.core import Structure
+from pymatgen.symmetry.analyzer import SpacegroupAnalyzer
 
-FIG_DIR = Path(r"d:\博士课题\SEI\figures_v3_nature")
-ORIG_ROOT = Path(r"<USER_HOME>\Documents\电解液筛选\sei_inverse_design")
-REPO_ROOT = Path(r"d:\博士课题\SEI\SEI-Inverse-Design-Reproducibility")
-RETRO_DIR = Path(r"<USER_HOME>\Documents\电解液筛选\sei_retro_synthesis_review")
+FIG_DIR = Path(r"./figures_v3_nature")
+ORIG_ROOT = Path(r"./workspace_sei_inverse_design")
+REPO_ROOT = Path(r".")
+RETRO_DIR = Path(r"./workspace_retro_synthesis")
 
 sys.path.insert(0, str(FIG_DIR))
 sys.path.insert(0, str(ORIG_ROOT / "scripts"))
@@ -31,102 +36,32 @@ from v3_nature_style import (
     ATOM_COLORS, COMPOSITE_COLORS, ACCENT, CMAP_FLUX, CMAP_PHASE_WINDOW,
     DOUBLE_COL_W, apply_v3_style, style_closed_2d_ax, panel_label, fmt_formula, save_v3_plate
 )
-from blinn_phong_3d_engine import ELEMENT_STYLE, render_scene
+from v3_python_3d_studio import (
+    render_crystal_studio,
+    render_voxel_composite_studio,
+    render_md_cluster_studio,
+    render_md_periodic_box_studio,
+    render_sei_stage_block_studio,
+)
 
 apply_v3_style()
-for el, hex_col in ATOM_COLORS.items():
-    old_rad = ELEMENT_STYLE.get(el, ((0.7, 0.7, 0.7), 0.85))[1]
-    ELEMENT_STYLE[el] = (to_rgb(hex_col), old_rad)
 
 
-def parse_pdb_simple(pdb_path: Path):
-    atoms = []
-    for ln in pdb_path.read_text(encoding="utf-8", errors="ignore").splitlines():
-        if ln.startswith(("ATOM", "HETATM")):
-            x, y, z = float(ln[30:38]), float(ln[38:46]), float(ln[46:54])
-            el = ln[76:78].strip()
-            if not el:
-                tok = ln[12:16].strip()
-                el = "".join(c for c in tok if c.isalpha())[:2].capitalize()
-            atoms.append((el, np.array([x, y, z])))
-    if atoms:
-        ctr = np.mean([p for _, p in atoms], axis=0)
-        atoms = [(e, p - ctr) for e, p in atoms]
-    bonds = []
-    for i in range(len(atoms)):
-        for j in range(i + 1, len(atoms)):
-            ei, pi = atoms[i]
-            ej, pj = atoms[j]
-            if "Li" in (ei, ej):
-                continue
-            d = np.linalg.norm(pi - pj)
-            cut = 1.25 if "H" in (ei, ej) else 1.82
-            if 0.65 < d <= cut:
-                bonds.append((pi, pj, (0.50, 0.55, 0.64), 0.10))
-    return atoms, bonds
-
-
-# ==============================================================================
-# FIGURE 4: 3D Mechanics, Ionic Transport and Structure–Property Relationships
-# ==============================================================================
-def render_3d_cutaway_and_streamlines(ax, mask: np.ndarray, jx: np.ndarray, jy: np.ndarray, jz: np.ndarray, title_lbl: str):
-    N = mask.shape[0]
+def trace_3d_streamlines(jx: np.ndarray, jy: np.ndarray, jz: np.ndarray) -> list[tuple[np.ndarray, str]]:
+    N = jx.shape[0]
     Nz = jz.shape[2]
-    ax.set_axis_off()
-
-    li_faces = [
-        [[0, 0, -4], [N, 0, -4], [N, N, -4], [0, N, -4]],
-        [[0, 0, 0],  [N, 0, 0],  [N, N, 0],  [0, N, 0]],
-        [[0, 0, -4], [N, 0, -4], [N, 0, 0],  [0, 0, 0]],
-        [[0, 0, -4], [0, N, -4], [0, N, 0],  [0, 0, 0]],
-    ]
-    ax.add_collection3d(Poly3DCollection(li_faces, facecolors=COMPOSITE_COLORS["li_metal"],
-                                         edgecolors=ACCENT["ink"], linewidths=0.35, alpha=0.90))
-
-    cut_mask = mask.copy().astype(bool)
-    cut_mask[:, :N//3, :] = False
-    padded = np.pad(cut_mask, 1)
-    faces, cols = [], []
-    shifts = np.array([[0, 0], [1, 0], [1, 1], [0, 1]])
-    shades = ("#AE90D4", "#9472BD", "#6B4A96")
-    for dim in range(3):
-        axes = [i for i in range(3) if i != dim]
-        for side in (-1, 1):
-            sl = [slice(1, -1)] * 3
-            sl[dim] = slice(None, -2) if side == -1 else slice(2, None)
-            idx = np.argwhere(cut_mask & ~padded[tuple(sl)])
-            if not len(idx):
-                continue
-            verts = np.repeat(idx[:, None, :], 4, axis=1)
-            verts[:, :, dim] += int(side > 0)
-            verts[:, :, axes] += shifts
-            faces.extend(verts)
-            cols.extend([shades[dim]] * len(verts))
-    if faces:
-        ax.add_collection3d(Poly3DCollection(faces, facecolors=cols, edgecolors="none", alpha=0.84, rasterized=True))
-
-    y_cut = N // 2
-    outer_faces = [
-        [[0, y_cut, N], [N, y_cut, N], [N, N, N], [0, N, N]],
-        [[0, y_cut, Nz], [N, y_cut, Nz], [N, N, Nz], [0, N, Nz]],
-        [[0, y_cut, N], [N, y_cut, N], [N, y_cut, Nz], [0, y_cut, Nz]],
-        [[N, y_cut, N], [N, N, N], [N, N, Nz], [N, y_cut, Nz]],
-    ]
-    ax.add_collection3d(Poly3DCollection(outer_faces, facecolors=COMPOSITE_COLORS["organic_outer"],
-                                         edgecolors=ACCENT["outer_dark"], linewidths=0.35, alpha=0.48))
-
-    seed_xy = [(x, y) for x in np.linspace(4, N - 5, 4) for y in np.linspace(4, N - 5, 4)]
-    j_mag = np.sqrt(jx**2 + jy**2 + jz**2) + 1e-30
+    seed_xy = [(x, y) for x in np.linspace(6, N - 7, 4) for y in np.linspace(6, N - 7, 4)]
     j_bot_mean = float(np.mean(np.abs(jz[:, :, 0]))) + 1e-30
+    streams = []
     for sx, sy in seed_xy:
         px, py, pz = float(sx), float(sy), float(Nz - 0.5)
         traj = [(px, py, pz)]
-        for _ in range(95):
+        for _ in range(105):
             ix = int(np.clip(round(px), 0, N - 1))
             iy = int(np.clip(round(py), 0, N - 1))
             iz = int(np.clip(round(pz), 0, Nz - 1))
             vx, vy, vz = float(jx[ix, iy, iz]), float(jy[ix, iy, iz]), float(jz[ix, iy, iz])
-            vm = np.sqrt(vx*vx + vy*vy + vz*vz) + 1e-30
+            vm = np.sqrt(vx * vx + vy * vy + vz * vz) + 1e-30
             px = (px + 0.65 * vx / vm) % N
             py = (py + 0.65 * vy / vm) % N
             pz = pz + 0.65 * (vz / vm if vz < -0.05 * vm else -0.75)
@@ -135,33 +70,31 @@ def render_3d_cutaway_and_streamlines(ax, mask: np.ndarray, jx: np.ndarray, jy: 
             traj.append((px, py, pz))
             if pz <= 0.4:
                 break
-        if len(traj) >= 5:
+        if len(traj) >= 6:
             tr = np.array(traj)
-            local_ratio = float(np.abs(jz[int(np.clip(tr[-1, 0], 0, N-1)), int(np.clip(tr[-1, 1], 0, N-1)), 0])) / j_bot_mean
+            local_ratio = float(np.abs(jz[int(np.clip(tr[-1, 0], 0, N - 1)), int(np.clip(tr[-1, 1], 0, N - 1)), 0])) / j_bot_mean
             col_s = "#EB6B56" if local_ratio > 8.0 else "#2346C8"
-            ax.plot(tr[:, 0], tr[:, 1], tr[:, 2], color=col_s, lw=1.0, alpha=0.90)
-
-    ax.plot([0, N, N, 0, 0], [0, 0, N, N, 0], [0]*5, color="#8DA9C4", lw=0.5)
-    ax.plot([0, N, N, 0, 0], [0, 0, N, N, 0], [Nz]*5, color="#8DA9C4", lw=0.5)
-    ax.set_xlim(0, N)
-    ax.set_ylim(0, N)
-    ax.set_zlim(-4, Nz + 1)
-    ax.set_box_aspect((1, 1, 1.22))
-    ax.view_init(elev=21, azim=-55)
-    ax.text2D(0.5, -0.05, title_lbl, ha="center", va="top", fontsize=6.0, color=ACCENT["ink"], transform=ax.transAxes)
+            streams.append((tr, col_s))
+    return streams
 
 
+# ==============================================================================
+# FIGURE 4: 3D Mechanics, Ionic Transport and Structure–Property Relationships
+# ==============================================================================
 def build_figure_4():
     ad = REPO_ROOT / "data" / "v100_64cube_multiphysics_atlas"
     fvm_npz = np.load(FIG_DIR / "fig4_3d_fvm_fields.npz")
     v31_dir = ORIG_ROOT / "figures_publication_v3_1"
 
-    fig = plt.figure(figsize=(DOUBLE_COL_W, 8.65))
+    fig = plt.figure(figsize=(DOUBLE_COL_W, 8.70))
 
-    # --- Top Row (a): Left [0.02..0.525] = 3D Cutaways & Streamlines; Right [0.615..0.935] = Same-Composition Comparison ---
-    ax_a_wrap = fig.add_axes([0.020, 0.685, 0.505, 0.275])
+    # --- Top Row (a): Left [0.025..0.535] = 3x Python-3D Studio Cutaways & Streamlines; Right [0.615..0.935] = Same-Composition Comparison ---
+    ax_a_wrap = fig.add_axes([0.025, 0.682, 0.510, 0.280])
     ax_a_wrap.set_axis_off()
-    panel_label(ax_a_wrap, "a", x=0.01, y=1.01)
+    panel_label(ax_a_wrap, "a", x=0.0, y=1.01)
+
+    ax_a_wrap.text(0.50, 0.995, "Fixed 12.5 vol% β-Li$_3$N, 80/20 nm, 25% clogging  (blue: uniform; coral: >8× hotspot)",
+                   ha="center", va="top", fontsize=5.55, color=ACCENT["slate"], transform=ax_a_wrap.transAxes)
 
     three_stream = [
         ("standard_pillars_8", "Straight\n(ASR 10.16)"),
@@ -169,13 +102,25 @@ def build_figure_4():
         ("hourglass_dual_flared_4x4", "Dual-flared SEI1\n(6.48 Ω cm$^2$, 5.9×)"),
     ]
     for si, (k_name, s_lbl) in enumerate(three_stream):
-        sub_s = ax_a_wrap.inset_axes([si * 0.335, 0.11, 0.33, 0.84], projection="3d")
-        render_3d_cutaway_and_streamlines(
-            sub_s, fvm_npz[f"{k_name}_mask"], fvm_npz[f"{k_name}_Jx"],
-            fvm_npz[f"{k_name}_Jy"], fvm_npz[f"{k_name}_Jz"], s_lbl
+        is_s1 = "SEI1" in s_lbl
+        x0_s = si * 0.336
+        ax_a_wrap.add_patch(FancyBboxPatch(
+            (x0_s + 0.004, 0.01), 0.320, 0.91,
+            boxstyle="round,pad=0.004,rounding_size=0.018",
+            facecolor="#FBF9FF" if is_s1 else "#FFFFFF",
+            edgecolor=ACCENT["nitride_dark"] if is_s1 else "#D5DFEA",
+            lw=1.1 if is_s1 else 0.75, transform=ax_a_wrap.transAxes
+        ))
+        streams = trace_3d_streamlines(fvm_npz[f"{k_name}_Jx"], fvm_npz[f"{k_name}_Jy"], fvm_npz[f"{k_name}_Jz"])
+        rgb_cut = render_voxel_composite_studio(
+            fvm_npz[f"{k_name}_mask"], show_outer_layer=True, cutaway_front=True,
+            streamlines_xyz=streams, clean_isolated_specks=True, width=340, height=340
         )
-    ax_a_wrap.text(0.50, 0.99, "Fixed 12.5 vol% β-Li$_3$N, 80/20 nm, 25% clogging",
-                   ha="center", va="top", fontsize=6.0, color=ACCENT["slate"], transform=ax_a_wrap.transAxes)
+        sub_s = ax_a_wrap.inset_axes([x0_s + 0.012, 0.19, 0.304, 0.71])
+        sub_s.imshow(rgb_cut)
+        sub_s.set_axis_off()
+        ax_a_wrap.text(x0_s + 0.164, 0.10, s_lbl, ha="center", va="center", fontsize=5.8,
+                       linespacing=1.15, color=ACCENT["nitride_dark"] if is_s1 else ACCENT["ink"], transform=ax_a_wrap.transAxes)
 
     ax_a_cmp = fig.add_axes([0.615, 0.705, 0.315, 0.245])
     style_closed_2d_ax(ax_a_cmp)
@@ -219,7 +164,7 @@ def build_figure_4():
     ax_a_r.set_ylim(0, 24.0)
     ax_a_cmp.legend([b_asr, b_jpk], ["ASR (≤10)", "Li $J_{\\mathrm{pk}}/J_m$ (≤7)"], loc="upper right", fontsize=5.5, handlelength=1.1)
 
-    # --- Middle Row (b): Left [0.045..0.465] = Flux Hotspots; Right [0.565..0.975] = Orientation Peel Mechanics ---
+    # --- Middle Row (b): Left = Flux Hotspots; Right = Orientation Peel Mechanics ---
     ax_b_flux = fig.add_axes([0.045, 0.365, 0.420, 0.255])
     ax_b_flux.set_axis_off()
     panel_label(ax_b_flux, "b", x=-0.04, y=1.02)
@@ -234,8 +179,8 @@ def build_figure_4():
         style_closed_2d_ax(sub_f)
         sub_f.set_xticks([])
         sub_f.set_yticks([])
-        sub_f.plot([6, 26], [7, 7], color=ACCENT["ink"], lw=2.0)
-        sub_f.text(16, 10, "20 nm", ha="center", va="bottom", fontsize=5.5, color=ACCENT["ink"])
+        sub_f.plot([6, 26], [7, 7], color=ACCENT["ink"], lw=2.1)
+        sub_f.text(16, 10, "20 nm", ha="center", va="bottom", fontsize=5.6, color=ACCENT["ink"])
         ax_b_flux.text(fi * 0.515 + 0.237, 0.175, f_lbl, ha="center", va="center", fontsize=6.0, color=ACCENT["ink"], transform=ax_b_flux.transAxes)
 
     cax_f = ax_b_flux.inset_axes([0.08, 0.045, 0.84, 0.055])
@@ -267,7 +212,6 @@ def build_figure_4():
     ax_b_peel.text(3.44, 54.5, "G6 gate (50 MPa)", ha="right", va="bottom", fontsize=5.7, color=ACCENT["outer_dark"])
     for xi, (pv, ev) in enumerate(zip(peel_vals, ez_vals)):
         if pv < 40.0:
-            # Place inside dark-green bar in white so dashed 50 MPa line above is completely clear!
             ax_b_peel.text(xi, pv * 0.48, f"{pv:.1f}\n($E_z$={ev:.0f})", ha="center", va="center", fontsize=5.4, color="white")
         else:
             ax_b_peel.text(xi, pv + 4.5, f"{pv:.1f}\n($E_z$={ev:.0f})", ha="center", va="bottom", fontsize=5.5, color=ACCENT["ink"])
@@ -278,7 +222,7 @@ def build_figure_4():
     ax_b_peel.text(0.97, 0.94, "1 GPa stack compression", ha="right", va="top",
                    transform=ax_b_peel.transAxes, fontsize=5.6, color=ACCENT["slate"])
 
-    # --- Bottom Row: c1 [0.075..0.315], c2 [0.405..0.645], d [0.755..0.980] — clean wide gutters! ---
+    # --- Bottom Row: c1 (Phase Diagram), c2 (Dimensionless Lambda), d (Sobol Variance Shares) ---
     ax_c = fig.add_axes([0.075, 0.065, 0.240, 0.235])
     style_closed_2d_ax(ax_c)
     panel_label(ax_c, "c", x=-0.22, y=1.03)
@@ -306,7 +250,6 @@ def build_figure_4():
     ax_c.set_xlabel("Outlet clogging (%)")
     ax_c.set_ylabel("Outer $\\sigma_{\\mathrm{wet}}$ ($10^{-6}$ S cm$^{-1}$)")
 
-    # Sub-panel c2: Dimensionless Bottleneck Ratio Lambda
     ax_lam = fig.add_axes([0.405, 0.065, 0.235, 0.235])
     style_closed_2d_ax(ax_lam)
 
@@ -319,7 +262,7 @@ def build_figure_4():
         R_ex = 20e-7 / np.array([r["sigma_outer_S_cm"] for r in recs_t]) + 2.0 * np.array([r["r_int_ohm_cm2"] for r in recs_t])
         lam = R_ex / R_ch
         asr_norm = np.array([r["ASR_ohm_cm2"] for r in recs_t]) / R_ch
-        bins_l = np.geomspace(lam.min()*0.99, lam.max()*1.01, 9)
+        bins_l = np.geomspace(lam.min() * 0.99, lam.max() * 1.01, 9)
         bx, by, blo, bhi = [], [], [], []
         for b0, b1 in zip(bins_l[:-1], bins_l[1:]):
             m_b = (lam >= b0) & (lam < b1)
@@ -340,7 +283,6 @@ def build_figure_4():
     ax_lam.set_ylabel("$\\mathrm{ASR} / R_{\\mathrm{ch}}$")
     ax_lam.legend(loc="upper left", fontsize=5.3, handlelength=1.2)
 
-    # Panel d: First-order variance shares [right: 0.765..0.980 — wide left margin for y-tick labels!]
     ax_d = fig.add_axes([0.765, 0.065, 0.215, 0.235])
     style_closed_2d_ax(ax_d)
     panel_label(ax_d, "d", x=-0.38, y=1.03)
@@ -371,7 +313,7 @@ def build_figure_4():
     ax_d.legend(loc="upper right", bbox_to_anchor=(0.99, 0.42), fontsize=5.0, handlelength=0.95)
 
     save_v3_plate(fig, FIG_DIR, "Figure_4")
-    print("Saved refined Figure_4")
+    print("Saved Python-3D Studio Figure_4")
 
 
 # ==============================================================================
@@ -382,10 +324,10 @@ def build_figure_5():
     water_surv = json.loads((REPO_ROOT / "retrosynthesis" / "gassing_water_channel_survival_20261127.json").read_text(encoding="utf-8"))
     box_rdf = json.loads((FIG_DIR / "fig5_box_rdf.json").read_text(encoding="utf-8"))
 
-    fig = plt.figure(figsize=(DOUBLE_COL_W, 8.25))
+    fig = plt.figure(figsize=(DOUBLE_COL_W, 8.65))
 
     # --- Panel a: 5-Level Retrosynthesis Framework ---
-    ax_a = fig.add_axes([0.04, 0.835, 0.94, 0.13])
+    ax_a = fig.add_axes([0.04, 0.858, 0.94, 0.115])
     ax_a.set_axis_off()
     panel_label(ax_a, "a", x=-0.02, y=1.02)
 
@@ -401,49 +343,53 @@ def build_figure_5():
         rw = 0.189
         ax_a.add_patch(FancyBboxPatch((rx0, 0.06), rw, 0.88, boxstyle="round,pad=0.008,rounding_size=0.02",
                                       facecolor=rbg, edgecolor=rbd, lw=1.0, transform=ax_a.transAxes))
-        ax_a.text(rx0 + rw*0.5, 0.72, rt, ha="center", va="center", fontsize=6.6, color=rbd, transform=ax_a.transAxes)
-        ax_a.text(rx0 + rw*0.5, 0.33, rb, ha="center", va="center", fontsize=5.55, color=ACCENT["ink"],
+        ax_a.text(rx0 + rw * 0.5, 0.72, rt, ha="center", va="center", fontsize=6.5, color=rbd, transform=ax_a.transAxes)
+        ax_a.text(rx0 + rw * 0.5, 0.33, rb, ha="center", va="center", fontsize=5.5, color=ACCENT["ink"],
                   linespacing=1.18, transform=ax_a.transAxes)
         if ri < 4:
-            ax_a.annotate("", xy=((ri + 1)*0.203 - 0.002, 0.50), xytext=(rx0 + rw + 0.002, 0.50),
+            ax_a.annotate("", xy=((ri + 1) * 0.203 - 0.002, 0.50), xytext=(rx0 + rw + 0.002, 0.50),
                           xycoords="axes fraction", arrowprops=dict(arrowstyle="-|>,head_width=0.18,head_length=0.28", color=ACCENT["ink"], lw=1.0))
 
-    # --- Panel b: Left [0.03..0.38] = MD Snapshots; Middle [0.455..0.695] = Box RDF; Right [0.785..0.980] = SSIP/CIP/AGG ---
-    ax_b_md = fig.add_axes([0.030, 0.535, 0.350, 0.245])
+    # --- Panel b: 3D MD Periodic Box + Solvation Shells + Box RDF + Speciation ---
+    ax_b_md = fig.add_axes([0.025, 0.560, 0.415, 0.255])
     ax_b_md.set_axis_off()
-    panel_label(ax_b_md, "b", x=-0.03, y=1.03)
+    panel_label(ax_b_md, "b", x=-0.02, y=1.02)
 
     pdb_dir = REPO_ROOT / "structures" / "md_solvation_benchmarks"
-    for pi, (pdb_fn, pdb_lbl) in enumerate([
-        ("lifsi_dme_cluster_f90000.pdb", "LiFSI / DME\n(CIP/AGG anion shell)"),
-        ("lipf6_ecdmc_cluster_f90000.pdb", "LiPF$_6$ / EC–DMC\n(SSIP solvent shell)"),
-    ]):
-        atoms_m, bonds_m = parse_pdb_simple(pdb_dir / pdb_fn)
-        rgb_m, px_m = render_scene(atoms_m, bonds=bonds_m, width=360, height=320, fixed_angstrom_span=12.8)
-        sub_m = ax_b_md.inset_axes([pi * 0.505, 0.23, 0.485, 0.75])
-        sub_m.imshow(rgb_m)
-        sub_m.set_axis_off()
-        bar_f = min(0.30, (2.0 * px_m) / 360.0)
-        ax_b_md.plot([pi * 0.505 + 0.03, pi * 0.505 + 0.03 + bar_f * 0.485],
-                     [0.21, 0.21], color=ACCENT["ink"], lw=2.0, transform=ax_b_md.transAxes)
-        ax_b_md.text(pi * 0.505 + 0.03, 0.23, "2 Å", fontsize=5.7, color=ACCENT["ink"], transform=ax_b_md.transAxes)
-        ax_b_md.text(pi * 0.505 + 0.242, 0.08, pdb_lbl, ha="center", va="center", fontsize=5.85, color=ACCENT["ink"], transform=ax_b_md.transAxes)
+    box_rgb, box_px = render_md_periodic_box_studio(pdb_dir / "lifsi_dme_B02_box.xyz", width=340, height=310)
+    c1_rgb, c1_px = render_md_cluster_studio(pdb_dir / "lifsi_dme_cluster_f90000.pdb", width=290, height=290, span_A=11.8)
+    c2_rgb, c2_px = render_md_cluster_studio(pdb_dir / "lipf6_ecdmc_cluster_f90000.pdb", width=290, height=290, span_A=11.8)
 
-    ax_b_rdf = fig.add_axes([0.455, 0.545, 0.235, 0.235])
+    md_cards = [
+        (0.0, 0.375, box_rgb, box_px, 340.0, "5 Å", 5.0, "Periodic MD Box\n(2,340 atoms)"),
+        (0.388, 0.298, c1_rgb, c1_px, 290.0, "2 Å", 2.0, "LiFSI / DME\n(CIP / AGG)"),
+        (0.698, 0.298, c2_rgb, c2_px, 290.0, "2 Å", 2.0, "LiPF$_6$ / EC–DMC\n(SSIP shell)"),
+    ]
+    for mx0, mw0, m_img, m_px, m_wpx, s_txt, s_A, m_lbl in md_cards:
+        ax_b_md.add_patch(FancyBboxPatch((mx0, 0.02), mw0, 0.95, boxstyle="round,pad=0.004,rounding_size=0.018",
+                                         facecolor="#FFFFFF", edgecolor="#D5DFEA", lw=0.8, transform=ax_b_md.transAxes))
+        sub_m = ax_b_md.inset_axes([mx0 + 0.01, 0.24, mw0 - 0.02, 0.71])
+        sub_m.imshow(m_img)
+        sub_m.set_axis_off()
+        bf = min(0.36, (s_A * m_px) / m_wpx)
+        ax_b_md.plot([mx0 + 0.025, mx0 + 0.025 + bf * (mw0 - 0.04)], [0.20, 0.20], color=ACCENT["ink"], lw=2.0, transform=ax_b_md.transAxes)
+        ax_b_md.text(mx0 + 0.025, 0.22, s_txt, fontsize=5.3, color=ACCENT["ink"], transform=ax_b_md.transAxes)
+        ax_b_md.text(mx0 + mw0 * 0.5, 0.095, m_lbl, ha="center", va="center", fontsize=5.35, linespacing=1.14, color=ACCENT["ink"], transform=ax_b_md.transAxes)
+
+    ax_b_rdf = fig.add_axes([0.505, 0.575, 0.205, 0.230])
     style_closed_2d_ax(ax_b_rdf)
     r_A = np.array(box_rdf["r_A"])
-    ax_b_rdf.plot(r_A, box_rdf["g_Li_O_DME"], "-", color=ACCENT["lif_dark"], lw=1.5, label="Li–O (DME)")
-    ax_b_rdf.plot(r_A, box_rdf["g_Li_O_FSI"], "-", color=ACCENT["coral_alert"], lw=1.5, label="Li–O (FSI$^-$)")
-    ax_b_rdf.plot(r_A, box_rdf["g_Li_F_FSI"], "--", color=ACCENT["nitride_dark"], lw=1.25, label="Li–F (FSI$^-$)")
+    ax_b_rdf.plot(r_A, box_rdf["g_Li_O_DME"], "-", color=ACCENT["lif_dark"], lw=1.45, label="Li–O (DME)")
+    ax_b_rdf.plot(r_A, box_rdf["g_Li_O_FSI"], "-", color=ACCENT["coral_alert"], lw=1.45, label="Li–O (FSI$^-$)")
+    ax_b_rdf.plot(r_A, box_rdf["g_Li_F_FSI"], "--", color=ACCENT["nitride_dark"], lw=1.2, label="Li–F (FSI$^-$)")
     ax_b_rdf.axvline(2.80, color=ACCENT["slate"], ls=":", lw=0.85)
-    ax_b_rdf.text(2.88, 3.25, "2.8 Å\ncutoff", fontsize=5.3, color=ACCENT["slate"])
     ax_b_rdf.set_xlim(1.5, 5.8)
     ax_b_rdf.set_ylim(0, 4.1)
     ax_b_rdf.set_xlabel("$r$ (Å)")
-    ax_b_rdf.set_ylabel("Box $g(r)$ (LiFSI/DME)")
-    ax_b_rdf.legend(loc="upper right", fontsize=5.3, handlelength=1.2)
+    ax_b_rdf.set_ylabel("Box $g(r)$")
+    ax_b_rdf.legend(loc="upper right", fontsize=5.1, handlelength=1.1)
 
-    ax_b_sp = fig.add_axes([0.780, 0.545, 0.200, 0.235])
+    ax_b_sp = fig.add_axes([0.785, 0.575, 0.195, 0.230])
     style_closed_2d_ax(ax_b_sp)
     solv_sys = [
         ("LiPF$_6$\nEC-DMC", 83.5, 16.5, 0.0),
@@ -459,13 +405,13 @@ def build_figure_5():
     ax_b_sp.bar(xs_s, cip_v, bottom=ssip_v, width=0.56, color=COMPOSITE_COLORS["protective"], edgecolor=ACCENT["ink"], lw=0.7, label="CIP")
     ax_b_sp.bar(xs_s, agg_v, bottom=ssip_v + cip_v, width=0.56, color=COMPOSITE_COLORS["beta_li3n"], edgecolor=ACCENT["ink"], lw=0.7, label="AGG")
     ax_b_sp.set_xticks(xs_s)
-    ax_b_sp.set_xticklabels([s[0] for s in solv_sys], fontsize=5.3)
+    ax_b_sp.set_xticklabels([s[0] for s in solv_sys], fontsize=5.1)
     ax_b_sp.set_ylim(0, 118)
     ax_b_sp.set_ylabel("Solvation (%)")
-    ax_b_sp.legend(loc="upper center", ncol=3, fontsize=5.0, columnspacing=0.45, handlelength=0.85, bbox_to_anchor=(0.5, 1.01))
+    ax_b_sp.legend(loc="upper center", ncol=3, fontsize=4.9, columnspacing=0.4, handlelength=0.8, bbox_to_anchor=(0.5, 1.01))
 
-    # --- Panel c: Left [0.08..0.465] = MILP Volume Budget; Right [0.575..0.980] = H2O Channel Survival ---
-    ax_c_vol = fig.add_axes([0.080, 0.235, 0.385, 0.225])
+    # --- Panel c: MILP Volume Budget & H2O Channel Survival ---
+    ax_c_vol = fig.add_axes([0.080, 0.285, 0.385, 0.215])
     style_closed_2d_ax(ax_c_vol)
     panel_label(ax_c_vol, "c", x=-0.16, y=1.03)
 
@@ -481,20 +427,21 @@ def build_figure_5():
 
     ax_c_vol.bar(xr, lif_h, width=0.48, color=COMPOSITE_COLORS["lif_matrix"], edgecolor=ACCENT["ink"], lw=0.8, label="LiF (693.7 nmol cm$^{-2}$)")
     ax_c_vol.bar(xr, beta_h, bottom=lif_h, width=0.48, color=COMPOSITE_COLORS["beta_li3n"], edgecolor=ACCENT["ink"], lw=0.8, label="β-Li$_3$N (48.1 nmol cm$^{-2}$)")
-    ax_c_vol.bar(xr, ox_h, bottom=np.array(lif_h)+np.array(beta_h), width=0.48, color=ATOM_COLORS["O"], edgecolor=ACCENT["ink"], lw=0.8, label="Li$_2$O coproduct")
+    ax_c_vol.bar(xr, ox_h, bottom=np.array(lif_h) + np.array(beta_h), width=0.48, color=ATOM_COLORS["O"], edgecolor=ACCENT["ink"], lw=0.8, label="Li$_2$O coproduct")
     ax_c_vol.axhline(84.0, color=ACCENT["coral_alert"], ls="--", lw=1.0)
-    ax_c_vol.text(2.40, 86.0, "80 nm + 5% cap", ha="right", fontsize=5.5, color=ACCENT["coral_alert"])
+    ax_c_vol.text(2.38, 86.2, "80 nm + 5% cap", ha="right", fontsize=5.4, color=ACCENT["coral_alert"])
     ax_c_vol.annotate(f"144.2 nmol cm$^{{-2}}$ Li$_2$O\n(+{h_li2o_nitrate:.1f} nm excess!)",
-                      xy=(1, 101.5), xytext=(1.35, 107.0),
+                      xy=(1, 101.5), xytext=(1.32, 107.0),
                       arrowprops=dict(arrowstyle="->", color=ACCENT["coral_alert"], lw=0.9),
                       fontsize=5.4, color=ACCENT["coral_alert"])
+    ax_c_vol.set_xlim(-0.52, 2.52)
     ax_c_vol.set_xticks(xr)
     ax_c_vol.set_xticklabels(routes_cmp, fontsize=5.8)
-    ax_c_vol.set_ylim(0, 126)
+    ax_c_vol.set_ylim(0, 128)
     ax_c_vol.set_ylabel("Dense film thickness (nm)")
-    ax_c_vol.legend(loc="upper left", fontsize=5.3, handlelength=1.1)
+    ax_c_vol.legend(loc="upper left", fontsize=5.2, handlelength=1.1)
 
-    ax_c_h2o = fig.add_axes([0.575, 0.235, 0.405, 0.225])
+    ax_c_h2o = fig.add_axes([0.575, 0.285, 0.405, 0.215])
     style_closed_2d_ax(ax_c_h2o)
 
     ceil_rows = water_surv["critical_water_ceilings_by_electrolyte_loading"]
@@ -518,86 +465,104 @@ def build_figure_5():
     ax_c_h2o.set_ylabel("Max allowable H$_2$O (ppm)")
     ax_c_h2o.legend(loc="upper right", fontsize=5.2, handlelength=1.2)
 
-    # --- Panel d: Stepwise Construction vs Co-Processed Control ---
-    ax_d = fig.add_axes([0.04, 0.030, 0.94, 0.150])
+    # --- Panel d: 4x Python-3D Studio Ray-Casted Stepwise Synthesis vs Matched Control Blocks ---
+    ax_d = fig.add_axes([0.04, 0.025, 0.94, 0.215])
     ax_d.set_axis_off()
-    panel_label(ax_d, "d", x=-0.02, y=1.03)
+    panel_label(ax_d, "d", x=-0.02, y=1.02)
 
     steps_5d = [
-        ("Step I: Controlled Nitridation", "Clean Li$^0$ + N-precursor (≤10 ppm H$_2$O)", "48.1 nmol cm$^{-2}$ anchored β-Li$_3$N", "nitride"),
-        ("Step II: Selective Fluorination", "AGG-rich LiFSI/ether infill", "693.7 nmol cm$^{-2}$ [111]-enriched LiF", "infill"),
-        ("Step III: Compliant Outer Seal", "In-situ oligomer/polymer top coat", "10–20 nm wet layer (σ ≥ 10$^{-6}$ S cm$^{-1}$)", "full"),
-        ("Matched Control (No Scaffold)", "Identical fluorination + outer coat", "Dense LiF without β-Li$_3$N channels", "control"),
+        ("Step I: Controlled Nitridation", "Clean Li$^0$ + N-source (≤10 ppm H$_2$O)", "48.1 nmol cm$^{-2}$ anchored β-Li$_3$N", "step1_nitride"),
+        ("Step II: Selective Fluorination", "AGG-rich LiFSI/ether lateral infill", "693.7 nmol cm$^{-2}$ [111]-enriched LiF", "step2_infill"),
+        ("Step III: Compliant Outer Seal", "In-situ oligomer/polymer top coat", "10–20 nm wet seal (σ ≥ 10$^{-6}$ S cm$^{-1}$)", "step3_full"),
+        ("Matched Control (No Scaffold)", "Identical fluorination + outer coat", "Dense LiF without β-Li$_3$N channels", "control_dense"),
     ]
-    for si, (st_h, st_mid, st_bot, mode) in enumerate(steps_5d):
+    for si, (st_h, st_mid, st_bot, mode_k) in enumerate(steps_5d):
         x0 = si * 0.253
         cw = 0.238
-        is_ctrl = (mode == "control")
-        ax_d.add_patch(FancyBboxPatch((x0, 0.02), cw, 0.94, boxstyle="round,pad=0.006,rounding_size=0.02",
-                                      facecolor="#FFF8F6" if is_ctrl else "#F7FAFC",
+        is_ctrl = (mode_k == "control_dense")
+        ax_d.add_patch(FancyBboxPatch((x0, 0.01), cw, 0.97, boxstyle="round,pad=0.006,rounding_size=0.02",
+                                      facecolor="#FFF8F6" if is_ctrl else "#FFFFFF",
                                       edgecolor=ACCENT["coral_alert"] if is_ctrl else ACCENT["lif_dark"],
                                       lw=0.95, transform=ax_d.transAxes))
-        ax_d.text(x0 + cw*0.5, 0.87, st_h, ha="center", va="center",
-                  fontsize=6.1, color=ACCENT["coral_alert"] if is_ctrl else ACCENT["ink"], transform=ax_d.transAxes)
+        ax_d.text(x0 + cw * 0.5, 0.91, st_h, ha="center", va="center",
+                  fontsize=5.85, color=ACCENT["coral_alert"] if is_ctrl else ACCENT["ink"], transform=ax_d.transAxes)
 
-        mx, mw = x0 + 0.022, cw - 0.044
-        ax_d.add_patch(Rectangle((mx, 0.35), mw, 0.10, facecolor=COMPOSITE_COLORS["li_metal"], edgecolor=ACCENT["ink"], lw=0.6, transform=ax_d.transAxes))
-        if mode in ("infill", "full", "control"):
-            ax_d.add_patch(Rectangle((mx, 0.45), mw, 0.21, facecolor=COMPOSITE_COLORS["lif_matrix"], edgecolor=ACCENT["ink"], lw=0.6, transform=ax_d.transAxes))
-        if mode in ("nitride", "infill", "full"):
-            for cx_rel in (0.22, 0.50, 0.78):
-                cx = mx + mw * cx_rel
-                pts = [(cx-0.015, 0.66), (cx+0.015, 0.66), (cx+0.007, 0.555), (cx+0.014, 0.45), (cx-0.014, 0.45), (cx-0.007, 0.555)]
-                ax_d.add_patch(Polygon(pts, closed=True, facecolor=COMPOSITE_COLORS["beta_li3n"], edgecolor=ACCENT["ink"], lw=0.55, transform=ax_d.transAxes))
-        if mode in ("full", "control"):
-            ax_d.add_patch(Rectangle((mx, 0.66), mw, 0.08, facecolor=COMPOSITE_COLORS["organic_outer"], edgecolor=ACCENT["ink"], lw=0.6, transform=ax_d.transAxes))
+        st_rgb = render_sei_stage_block_studio(mode_k, width=340, height=240, elev=22.0, azim=-46.0)
+        sub_st = ax_d.inset_axes([x0 + 0.014, 0.24, cw - 0.028, 0.61])
+        sub_st.imshow(st_rgb)
+        sub_st.set_axis_off()
 
-        ax_d.text(x0 + cw*0.5, 0.23, st_mid, ha="center", va="center", fontsize=5.4, color=ACCENT["slate"], transform=ax_d.transAxes)
-        ax_d.text(x0 + cw*0.5, 0.095, st_bot, ha="center", va="center", fontsize=5.5,
+        ax_d.text(x0 + cw * 0.5, 0.165, st_mid, ha="center", va="center", fontsize=5.15, color=ACCENT["slate"], transform=ax_d.transAxes)
+        ax_d.text(x0 + cw * 0.5, 0.068, st_bot, ha="center", va="center", fontsize=5.2,
                   color=ACCENT["coral_alert"] if is_ctrl else ACCENT["outer_dark"], transform=ax_d.transAxes)
         if si < 2:
-            ax_d.annotate("", xy=((si+1)*0.253 - 0.003, 0.52), xytext=(x0 + cw + 0.003, 0.52),
-                          xycoords="axes fraction", arrowprops=dict(arrowstyle="->", color=ACCENT["ink"], lw=1.0))
+            ax_d.annotate("", xy=((si + 1) * 0.253 - 0.002, 0.54), xytext=(x0 + cw + 0.002, 0.54),
+                          xycoords="axes fraction", arrowprops=dict(arrowstyle="-|>,head_width=0.18,head_length=0.26", color=ACCENT["ink"], lw=1.05))
 
     save_v3_plate(fig, FIG_DIR, "Figure_5")
-    print("Saved refined Figure_5")
+    print("Saved Python-3D Studio Figure_5")
 
 
 # ==============================================================================
 # FIGURE 6: Experimental Realization and Electrochemical Validation Blueprint
 # ==============================================================================
 def build_figure_6():
-    fig = plt.figure(figsize=(DOUBLE_COL_W, 5.65))
+    fig = plt.figure(figsize=(DOUBLE_COL_W, 7.55))
+
+    fig.text(0.515, 0.972,
+             "Planned Experimental Realization & Validation Blueprint  ·  Zero Simulated Data Curves Shown",
+             ha="center", va="center", fontsize=7.4, color=ACCENT["ink"])
+
+    # --- Top Row (a): Three-State Python-3D Architectural Comparison (Spontaneous vs Control vs Staged SEI1) ---
+    ax_top = fig.add_axes([0.045, 0.695, 0.930, 0.245])
+    ax_top.set_axis_off()
+    panel_label(ax_top, "a", x=-0.02, y=1.00)
+
+    three_states = [
+        ("State 1: Spontaneous Mosaic SEI", "Random electrolyte decomposition\nLi$_2$O chunks · high peel · Li$^0$ dendrites", "spontaneous", ACCENT["coral_alert"], "#FFF8F6"),
+        ("State 2: Scaffold-Free Control", "Co-processed fluorination + wet coat\nDense LiF without β-Li$_3$N channels (high ASR)", "control_dense", ACCENT["ochre_dark"], "#FBF6F0"),
+        ("State 3: Staged Target SEI1", "Pre-anchored β-Li$_3$N + [111]-LiF + wet seal\nSatisfies all XSEI gates G1–G7", "step3_full", ACCENT["outer_dark"], "#F3FAF7"),
+    ]
+    for idx_s, (st_title, st_sub, st_mode, bd_c, bg_c) in enumerate(three_states):
+        sx0 = idx_s * 0.338
+        sw0 = 0.322
+        ax_top.add_patch(FancyBboxPatch((sx0, 0.02), sw0, 0.95, boxstyle="round,pad=0.005,rounding_size=0.02",
+                                        facecolor=bg_c, edgecolor=bd_c, lw=1.05, transform=ax_top.transAxes))
+        ax_top.text(sx0 + sw0 * 0.5, 0.90, st_title, ha="center", va="center", fontsize=6.2, color=bd_c, transform=ax_top.transAxes)
+        s_rgb = render_sei_stage_block_studio(st_mode, width=360, height=250, elev=22.0, azim=-46.0)
+        sub_3 = ax_top.inset_axes([sx0 + 0.02, 0.24, sw0 - 0.04, 0.60])
+        sub_3.imshow(s_rgb)
+        sub_3.set_axis_off()
+        ax_top.text(sx0 + sw0 * 0.5, 0.12, st_sub, ha="center", va="center", fontsize=5.2,
+                    linespacing=1.16, color=ACCENT["ink"], transform=ax_top.transAxes)
+
+    # --- Bottom 2x2 Grid: Panels a, b, c, d Validation Protocol Matrix ---
     gs = fig.add_gridspec(
         2, 2,
-        left=0.055, right=0.975, top=0.885, bottom=0.085,
-        hspace=0.30, wspace=0.22
+        left=0.055, right=0.975, top=0.655, bottom=0.065,
+        hspace=0.26, wspace=0.20
     )
 
-    fig.text(0.515, 0.962,
-             "Planned Experimental Realization & Validation Blueprint  ·  Zero Simulated Data Curves Shown",
-             ha="center", va="center", fontsize=7.5, color=ACCENT["ink"])
-
     panels_6 = [
-        ("a", "3D Architecture & Cryo-EM Verification", "#EDF4FA", ACCENT["lif_dark"], [
+        ("b", "3D Architecture & Cryo-EM Verification", "#EDF4FA", ACCENT["lif_dark"], [
             ("Characterization:", "Cryo-FIB cross-section + Cryo-HRTEM / EELS mapping"),
             ("Target SEI1 observables:", "70–85 nm LiF inner + 10–20 nm organic outer; spanning β-Li$_3$N"),
             ("Orientation check:", "SAED / FFT indexing of [111] vs random LiF grain texture"),
             ("3-State comparison:", "Spontaneous SEI  vs  Scaffold-free control  vs  Staged SEI1"),
         ]),
-        ("b", "Depth-Resolved Phase & Byproduct Inventory", "#F1EDF9", ACCENT["nitride_dark"], [
+        ("c", "Depth-Resolved Phase & Byproduct Inventory", "#F1EDF9", ACCENT["nitride_dark"], [
             ("Characterization:", "Ar$^+$-sputtered XPS depth profiling (F 1s, N 1s, O 1s, Li 1s) + GIXRD"),
             ("Stoichiometric check:", "Retained β-Li$_3$N (~12.5 vol%) without top-crown LiF capping"),
             ("Byproduct gate (G7):", "Verify O 1s Li$_2$O / LiOH fraction ≤ 5 vol% (vs LiNO$_3$ excess)"),
             ("Moisture QC log:", "Karl Fischer electrolyte H$_2$O ≤ 10 ppm before & after assembly"),
         ]),
-        ("c", "Quantitative XSEI Property Acceptance (G1–G6)", "#EBF5F0", ACCENT["outer_dark"], [
+        ("d", "Quantitative XSEI Property Acceptance (G1–G6)", "#EBF5F0", ACCENT["outer_dark"], [
             ("G1 Ionic transport:", "Symmetric blocking/Li EIS → interphase ASR ≤ 10 Ω cm$^2$"),
             ("G2 & G3 Mechanics:", "Liquid-cell peak-force AFM → $E_{\\mathrm{wet}}$ ≤ 55 GPa, $E_{\\mathrm{inner}}$ ≥ 100 GPa"),
             ("G4 Electronic block:", "Potentiostatic polarization (0.1 V) → $J_e$ ≤ 10$^{-5}$ A cm$^{-2}$"),
             ("G5 & G6 Integrity:", "Post-plating cryo-SEM Li flatness & scratch/peel resistance"),
         ]),
-        ("d", "Electrochemical Cell Validation Matrix", "#FBF2EA", ACCENT["ochre_dark"], [
+        ("e", "Electrochemical Cell Validation Matrix", "#FBF2EA", ACCENT["ochre_dark"], [
             ("Coulombic efficiency:", "Li || Cu modified Aurbach protocol (1 & 3 mA cm$^{-2}$, 1 mAh cm$^{-2}$)"),
             ("Critical current & η:", "Li || Li symmetric stepped-$J$ & long-term overpotential stability"),
             ("Lean-electrolyte full cell:", "Li (50 μm) || NMC811 at 25 μL cm$^{-2}$ (N/P ≤ 2.5) cycle retention"),
@@ -613,26 +578,26 @@ def build_figure_6():
         ax.set_facecolor(bg_hex)
         for s in ax.spines.values():
             s.set_color(bd_hex)
-            s.set_linewidth(1.2)
-        panel_label(ax, let, x=-0.06, y=1.03)
+            s.set_linewidth(1.15)
+        panel_label(ax, let, x=-0.06, y=1.02)
 
         ax.add_patch(Rectangle((0.0, 0.81), 1.0, 0.19, facecolor=bd_hex, transform=ax.transAxes))
-        ax.text(0.035, 0.905, heading, color="white", fontsize=7.2, va="center", transform=ax.transAxes)
+        ax.text(0.035, 0.905, heading, color="white", fontsize=6.9, va="center", transform=ax.transAxes)
 
         for ri, (k_bold, v_desc) in enumerate(rows_txt):
             yy = 0.66 - ri * 0.195
             ax.add_patch(FancyBboxPatch((0.03, yy - 0.065), 0.94, 0.155,
                                         boxstyle="round,pad=0.004,rounding_size=0.018",
                                         facecolor="white", edgecolor="#D5DFEA", lw=0.65, transform=ax.transAxes))
-            ax.text(0.05, yy + 0.038, k_bold, color=bd_hex, fontsize=6.0, va="center", transform=ax.transAxes)
-            ax.text(0.05, yy - 0.025, v_desc, color=ACCENT["ink"], fontsize=5.6, va="center", transform=ax.transAxes)
+            ax.text(0.05, yy + 0.038, k_bold, color=bd_hex, fontsize=5.85, va="center", transform=ax.transAxes)
+            ax.text(0.05, yy - 0.025, v_desc, color=ACCENT["ink"], fontsize=5.45, va="center", transform=ax.transAxes)
 
-    fig.text(0.515, 0.025,
+    fig.text(0.515, 0.020,
              "Planned measurements  ·  Target staged SEI1 process vs. single co-processed scaffold-free control",
-             ha="center", va="center", fontsize=6.8, color=ACCENT["slate"])
+             ha="center", va="center", fontsize=6.6, color=ACCENT["slate"])
 
     save_v3_plate(fig, FIG_DIR, "Figure_6")
-    print("Saved refined Figure_6")
+    print("Saved Python-3D Studio Figure_6")
 
 
 # ==============================================================================
@@ -704,7 +669,6 @@ def build_si_figure_s1():
     for c_i in range(len(cols) + 1):
         ax.axvline(c_i - 0.5, color="white", lw=1.4)
 
-    # All 5 status markers exist natively in Arial Bold!
     status_sym = {3: "●", 2: "▲", 1: "○", 0: "–", -1: "×"}
     for r_i in range(len(formulas_36)):
         for c_i in range(len(cols)):
@@ -730,7 +694,98 @@ def build_si_figure_s1():
 
     db.close()
     save_v3_plate(fig, FIG_DIR, "Figure_S1_Database_Completeness_Matrix")
-    print("Saved refined Figure_S1_Database_Completeness_Matrix")
+    print("Saved Figure_S1_Database_Completeness_Matrix")
+
+
+# ==============================================================================
+# SI FIGURE S2: 24-Structure Ordered SEI Crystal Python-3D Studio Atlas
+# ==============================================================================
+def build_si_figure_s2():
+    db = sqlite3.connect(str(REPO_ROOT / "data" / "sei_crystal_phases.sqlite"))
+    atlas_24 = [
+        "LiF", "LiCl", "LiBr", "LiI",
+        "Li2O", "Li2S", "Li3N", "Li3P",
+        "Li3PO4", "Li2CO3", "Li2SO4", "Li2C2O4",
+        "LiOH", "AgF", "Ag2S", "Ag2O",
+        "MgF2", "MgO", "AlF3", "Al2O3",
+        "AlN", "ZnF2", "SnF2", "BiF3",
+    ]
+
+    fig = plt.figure(figsize=(DOUBLE_COL_W, 9.65))
+    ax = fig.add_axes([0.025, 0.020, 0.950, 0.935])
+    ax.set_axis_off()
+
+    fig.text(0.50, 0.975,
+             "Supplementary Atlas of 24 Ordered SEI & Functional Interphase Crystal Structures (Python 3D Studio)",
+             ha="center", va="center", fontsize=7.5, color=ACCENT["ink"])
+
+    n_cols, n_rows = 4, 6
+    cw, ch = 0.238, 0.156
+    xgap, ygap = 0.254, 0.166
+
+    for idx, form in enumerate(atlas_24):
+        col = idx % n_cols
+        row = idx // n_cols
+        x0 = col * xgap
+        y0 = (n_rows - 1 - row) * ygap
+
+        ax.add_patch(FancyBboxPatch(
+            (x0, y0), cw, ch,
+            boxstyle="round,pad=0.003,rounding_size=0.012",
+            facecolor="#FFFFFF", edgecolor="#D4DCE6", lw=0.8, transform=ax.transAxes
+        ))
+
+        # Prefer VASP-relaxed geometry if present, else standardized Level-0 CIF
+        g_row = db.execute("""
+            SELECT g.structure_json FROM calculation_geometry g
+            JOIN calculation_record c ON g.calculation_id = c.id
+            JOIN single_phase s ON c.single_phase_id = s.id
+            WHERE s.formula = ? AND g.role IN ('undisplaced_relaxed_parent', 'actual_relaxed_parent', 'reactants:AgF')
+            ORDER BY CASE WHEN s.id LIKE '%beta_Li3N%' THEN 0 ELSE 1 END, g.id LIMIT 1
+        """, (form,)).fetchone()
+
+        if g_row:
+            sdict = json.loads(g_row[0])
+            st_obj = Structure.from_dict(sdict)
+        else:
+            p_rows = db.execute("""
+                SELECT normalized_path FROM single_phase
+                WHERE formula = ? AND status = 'ordered_level0_only' AND near_equivalent_to IS NULL
+                ORDER BY id
+            """, (form,)).fetchall()
+            # Pick compact ordered polymorph (<= 36 sites) for clearest unit-cell visualization
+            st_obj = None
+            for (np_str,) in p_rows:
+                cand = Structure.from_file(str(ORIG_ROOT / np_str))
+                if st_obj is None or len(cand) < len(st_obj):
+                    st_obj = cand
+            sdict = st_obj.as_dict()
+
+        try:
+            import re as _re
+            spg_raw = SpacegroupAnalyzer(st_obj, symprec=0.1).get_space_group_symbol()
+            spg_sym = _re.sub(r"_(\d)", r"$_{\1}$", spg_raw)
+        except Exception:
+            spg_sym = ""
+
+        rgb, px_A = render_crystal_studio(sdict, width=320, height=220, show_polyhedra=True, show_axes_triad=True)
+        sub_c = ax.inset_axes([x0 + 0.008, y0 + 0.032, cw - 0.016, ch - 0.038])
+        sub_c.imshow(rgb)
+        sub_c.set_axis_off()
+
+        bf = min(0.24, (2.0 * px_A) / 320.0)
+        ax.plot([x0 + 0.014, x0 + 0.014 + bf * (cw - 0.03)], [y0 + 0.028, y0 + 0.028],
+                color=ACCENT["ink"], lw=1.9, transform=ax.transAxes, zorder=10)
+        ax.text(x0 + 0.014, y0 + 0.032, "2 Å", fontsize=5.1, color=ACCENT["ink"],
+                ha="left", va="bottom", transform=ax.transAxes, zorder=10)
+
+        disp_f = "β-Li$_3$N" if form == "Li3N" else ("γ-Li$_3$PO$_4$" if form == "Li3PO4" else fmt_formula(form))
+        ax.text(x0 + cw * 0.54, y0 + 0.014, f"{disp_f} ({spg_sym})",
+                ha="center", va="center", fontsize=5.7, color=ACCENT["ink"], transform=ax.transAxes)
+
+    db.close()
+    save_v3_plate(fig, FIG_DIR, "Figure_S2_Ordered_Crystals_Python_3D_Atlas")
+    print("Saved Figure_S2_Ordered_Crystals_Python_3D_Atlas")
 
 
 if __name__ == "__main__":
@@ -738,3 +793,4 @@ if __name__ == "__main__":
     build_figure_5()
     build_figure_6()
     build_si_figure_s1()
+    build_si_figure_s2()

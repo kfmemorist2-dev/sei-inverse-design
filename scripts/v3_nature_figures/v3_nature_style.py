@@ -38,6 +38,12 @@ ATOM_COLORS = {
     "Br": "#C98A76",
     "I":  "#8A6BBE",
     "B":  "#ECA192",
+    "Mg": "#7FB8A4",
+    "Al": "#9BB8D3",
+    "Zn": "#8CA6C8",
+    "Sn": "#9BA8B5",
+    "Bi": "#B99AC9",
+    "Cu": "#D99568",
 }
 
 # Exact V3 3D Composite Structure Color Palette (Section VII)
@@ -170,23 +176,7 @@ def fmt_formula(f: str) -> str:
 
 def save_v3_plate(fig, out_dir: Path, stem: str, dpi: int = 400):
     out_dir.mkdir(parents=True, exist_ok=True)
-    # Force draw once so tick Text objects are populated before normalizing subscripts!
     fig.canvas.draw()
-    for ax in fig.axes:
-        if hasattr(ax, "get_xticklabels"):
-            xt = [normalize_subscripts_for_arial(t.get_text()) for t in ax.get_xticklabels()]
-            if any(xt):
-                try:
-                    ax.set_xticklabels(xt)
-                except Exception:
-                    pass
-        if hasattr(ax, "get_yticklabels"):
-            yt = [normalize_subscripts_for_arial(t.get_text()) for t in ax.get_yticklabels()]
-            if any(yt):
-                try:
-                    ax.set_yticklabels(yt)
-                except Exception:
-                    pass
     for item in fig.findobj(Text):
         raw = item.get_text()
         if raw:

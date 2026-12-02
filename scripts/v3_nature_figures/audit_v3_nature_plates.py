@@ -16,11 +16,11 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from PIL import Image
 
-FIG_DIR = Path(r"d:\博士课题\SEI\figures_v3_nature")
-REPO_ROOT = Path(r"d:\博士课题\SEI\SEI-Inverse-Design-Reproducibility")
-ORIG_ROOT = Path(r"<USER_HOME>\Documents\电解液筛选\sei_inverse_design")
-RETRO_DIR = Path(r"<USER_HOME>\Documents\电解液筛选\sei_retro_synthesis_review")
-BRAIN_DIR = Path(r"<USER_HOME>\.gemini\antigravity\brain\65bfe6f4-64c6-41ba-9eb6-526c2d4de9c3")
+FIG_DIR = Path(r"./figures_v3_nature")
+REPO_ROOT = Path(r".")
+ORIG_ROOT = Path(r"./workspace_sei_inverse_design")
+RETRO_DIR = Path(r"./workspace_retro_synthesis")
+BRAIN_DIR = Path(r"./artifacts")
 
 PLATES = [
     "Figure_1",
@@ -30,6 +30,11 @@ PLATES = [
     "Figure_5",
     "Figure_6",
     "Figure_S1_Database_Completeness_Matrix",
+    "Figure_S2_Ordered_Crystals_Python_3D_Atlas",
+    "Figure_S3_Elastic_Anisotropy_and_3D_Modulus_Atlas",
+    "Figure_S4_CI_NEB_and_Periodic_Percolation_Atlas",
+    "Figure_S5_Multiphysics_Waves1to4_Sensitivity_Atlas",
+    "Figure_S6_MD_Solvation_and_Retrosynthesis_Atlas",
 ]
 
 SOURCE_FILES = [
