@@ -152,6 +152,12 @@ Open any standalone `.html` file inside [`data/`](data/) directly in Chrome/Edge
 python retrosynthesis/analyze_gassing_water_and_channel_survival.py
 ```
 
+### Step 6 — Explore the Expanded V4 `68`-Formula SEI Crystal & Phase-Rearrangement Discovery Atlas
+See [`discovery_68formulas_v4/`](discovery_68formulas_v4/) and [`STAGE_A_68FORMULA_DISCOVERY_REPORT_V4.md`](discovery_68formulas_v4/STAGE_A_68FORMULA_DISCOVERY_REPORT_V4.md) for the complete `68`-formula ordered SEI crystal screening (`80` CIFs + supplementary `0`-valent elemental references, `$6\times 6$ $C_{ij}$` Pugh $B/G$ ductility, `HNF` 3D hopping rank, `CI-NEB` saddle barriers, `HiGHS` LP `0 V` `Li⁰`-contact grand-canonical phase equilibria, `G4` conductive-metal percolation gate, `42` molecular precursors, and `19` explicit phase-rearrangement reaction energetics):
+```bash
+python -c "import json; d=json.load(open('discovery_68formulas_v4/results/stageA_68formulas_complete_atlas.json', encoding='utf-8')); print('Born-stable:', d['born_stable_count'], '| 0V-stable vs Li0:', d['thermodynamically_0V_stable_count'])"
+```
+
 ---
 
 ## 6. VASP Pseudopotential (`POTCAR`) Compliance & Reproducibility Policy

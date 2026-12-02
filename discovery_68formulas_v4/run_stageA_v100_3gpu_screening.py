@@ -106,11 +106,17 @@ def elastic_metrics_from_cij(C: np.ndarray) -> dict:
 
 
 def load_mlip_calculator(models_dir: Path, device_str: str):
-    """Load SevenNet-0 foundation model if weights present, else CHGNet universal potential on GPU."""
+    """Load SevenNet-0 foundation model if weights present, else SevenNet pretrained / CHGNet on GPU."""
+    import torch
+    # Ensure PyTorch 2.6+ allows SevenNet checkpoint loading if needed
+    os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
     f_pth = models_dir / "foundation.pth"
     if f_pth.exists():
-        from sevenn.calculator import SevenNetCalculator
-        return SevenNetCalculator(model=str(f_pth), device=device_str), "SevenNet-0_foundation"
+        try:
+            from sevenn.calculator import SevenNetCalculator
+            return SevenNetCalculator(model=str(f_pth), device=device_str), "SevenNet-0_foundation"
+        except Exception as exc:
+            print(f"[load_mlip_calculator] foundation.pth fallback ({exc}), trying 7net-0...", flush=True)
     try:
         from sevenn.calculator import SevenNetCalculator
         return SevenNetCalculator(model="7net-0", device=device_str), "SevenNet-0_pretrained"
@@ -135,7 +141,18 @@ def worker_gpu(gpu_id: int, items: list[dict], work_dir: Path):
 
     torch.set_num_threads(4)
     calc, model_name = load_mlip_calculator(work_dir / "models", "cuda:0")
+    neb_calcs = [load_mlip_calculator(work_dir / "models", "cuda:0")[0] for _ in range(4)]
     out_path = work_dir / "results" / f"stageA_shard_gpu{gpu_id}.json"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    cached_ok = {}
+    if out_path.exists():
+        try:
+            prev = json.loads(out_path.read_text(encoding="utf-8")).get("results", [])
+            for pr in prev:
+                if "error" not in pr and "label" in pr:
+                    cached_ok[pr["label"]] = pr
+        except Exception:
+            pass
     results = []
 
     voigt_strains = [
@@ -150,6 +167,10 @@ def worker_gpu(gpu_id: int, items: list[dict], work_dir: Path):
         cif_p = work_dir / "cifs" / entry["cif_file"]
         label = entry.get("formula_slot") or f"REF_{entry['element']}"
         is_ref = "element" in entry
+        if label in cached_ok:
+            results.append(cached_ok[label])
+            print(f"[GPU {gpu_id}] ({idx+1}/{len(items)}) {label:12s} | CACHED_OK", flush=True)
+            continue
         try:
             atoms = ase_read(str(cif_p))
             atoms.calc = calc
@@ -192,7 +213,6 @@ def worker_gpu(gpu_id: int, items: list[dict], work_dir: Path):
                         strained.set_cell(base_cell @ eps, scale_atoms=True)
                         strained.calc = calc
                         FIRE(strained, logfile=None).run(fmax=0.025, steps=60)
-                        # ASE get_stress(voigt=True) = [xx, yy, zz, yz, xz, xy] in eV/A^3 (tensile positive in ASE convention -> check: dE/dV = +sigma_ASE => C = d(sigma_ASE)/d(eps)!)
                         sig_v = strained.get_stress(voigt=True) * EV_A3_TO_GPA
                         s_plus_minus.append(sig_v)
                     C[:, comp_j] = (s_plus_minus[1] - s_plus_minus[0]) / (2.0 * delta)
@@ -206,61 +226,63 @@ def worker_gpu(gpu_id: int, items: list[dict], work_dir: Path):
 
                 neb_em = None
                 hop_dist = None
+                neb_note = None
                 if "Li" in [s.specie.symbol for s in st_rel]:
-                    # Build >= 7.2 A supercell so periodic vacancy images don't self-interact
-                    abc = st_rel.lattice.abc
-                    rep = [max(1, int(math.ceil(7.2 / L))) for L in abc]
-                    sc = st_rel.copy()
-                    sc.make_supercell(rep)
-                    if len(sc) <= 180:
-                        li_ids = [i for i, s in enumerate(sc) if s.specie.symbol == "Li"]
-                        best_pair = None
-                        best_d = 999.0
-                        for i0 in li_ids[:min(8, len(li_ids))]:
-                            for j0 in li_ids:
-                                if i0 == j0:
-                                    continue
-                                d_ij = sc.get_distance(i0, j0)
-                                if 2.05 <= d_ij < best_d:
-                                    best_d = d_ij
-                                    best_pair = (i0, j0)
-                        if best_pair is not None and best_d <= 4.35:
-                            u_idx, v_idx = best_pair
-                            hop_dist = round(float(best_d), 3)
-                            # Initial endpoint: vacancy at v_idx (atom at u_idx hops to v_idx!)
-                            # Wait: keep exact atom ordering by creating vacancy at v_idx, then moving u_idx -> v_idx's position!
-                            pos_v_cart = sc[v_idx].coords.copy()
-                            sc_init = sc.copy()
-                            sc_init.pop(v_idx)
-                            u_in_vac = u_idx if u_idx < v_idx else u_idx - 1
-                            at_init = AseAtomsAdaptor.get_atoms(sc_init)
-                            at_final = at_init.copy()
-                            # Unwrap minimum-image displacement u -> pos_v_cart
-                            cell_sc = at_init.get_cell().array
-                            inv_sc = np.linalg.inv(cell_sc)
-                            df = (pos_v_cart - at_init.positions[u_in_vac]) @ inv_sc
-                            df -= np.round(df)
-                            at_final.positions[u_in_vac] = at_init.positions[u_in_vac] + df @ cell_sc
+                    try:
+                        abc = st_rel.lattice.abc
+                        rep = [max(1, int(math.ceil(7.2 / L))) for L in abc]
+                        sc = st_rel.copy()
+                        sc.make_supercell(rep)
+                        if len(sc) <= 180:
+                            li_ids = [i for i, s in enumerate(sc) if s.specie.symbol == "Li"]
+                            best_pair = None
+                            best_d = 999.0
+                            for i0 in li_ids[:min(8, len(li_ids))]:
+                                for j0 in li_ids:
+                                    if i0 == j0:
+                                        continue
+                                    d_ij = sc.get_distance(i0, j0)
+                                    if 2.05 <= d_ij < best_d:
+                                        best_d = d_ij
+                                        best_pair = (i0, j0)
+                            if best_pair is not None and best_d <= 4.35:
+                                u_idx, v_idx = best_pair
+                                hop_dist = round(float(best_d), 3)
+                                pos_v_cart = sc[v_idx].coords.copy()
+                                sc_init = sc.copy()
+                                sc_init.pop(v_idx)
+                                u_in_vac = u_idx if u_idx < v_idx else u_idx - 1
+                                at_init = AseAtomsAdaptor.get_atoms(sc_init)
+                                at_final = at_init.copy()
+                                cell_sc = at_init.get_cell().array
+                                inv_sc = np.linalg.inv(cell_sc)
+                                df = (pos_v_cart - at_init.positions[u_in_vac]) @ inv_sc
+                                df -= np.round(df)
+                                at_final.positions[u_in_vac] = at_init.positions[u_in_vac] + df @ cell_sc
 
-                            at_init.calc = calc
-                            FIRE(at_init, logfile=None).run(fmax=0.03, steps=45)
-                            e_ini = float(at_init.get_potential_energy())
+                                at_init.calc = calc
+                                FIRE(at_init, logfile=None).run(fmax=0.03, steps=45)
+                                e_ini = float(at_init.get_potential_energy())
 
-                            at_final.calc = calc
-                            FIRE(at_final, logfile=None).run(fmax=0.03, steps=45)
-                            e_fin = float(at_final.get_potential_energy())
+                                at_final.calc = neb_calcs[3]
+                                FIRE(at_final, logfile=None).run(fmax=0.03, steps=45)
+                                e_fin = float(at_final.get_potential_energy())
 
-                            images = [at_init] + [at_init.copy() for _ in range(3)] + [at_final]
-                            neb = NEB(images, climb=True, allow_shared_calculator=False)
-                            neb.interpolate(mic=True)
-                            for im in images[1:-1]:
-                                im.calc = load_mlip_calculator(work_dir / "models", "cuda:0")[0]
-                            FIRE(neb, logfile=None).run(fmax=0.06, steps=55)
-                            e_imgs = [e_ini] + [float(im.get_potential_energy()) for im in images[1:-1]] + [e_fin]
-                            neb_em = round(max(e_imgs) - min(e_ini, e_fin), 4)
+                                images = [at_init] + [at_init.copy() for _ in range(3)] + [at_final]
+                                for k_im, im in enumerate(images[1:-1]):
+                                    im.calc = neb_calcs[k_im]
+                                neb = NEB(images, climb=True, allow_shared_calculator=True)
+                                neb.interpolate(mic=True)
+                                FIRE(neb, logfile=None).run(fmax=0.06, steps=55)
+                                e_imgs = [e_ini] + [float(im.get_potential_energy()) for im in images[1:-1]] + [e_fin]
+                                neb_em = round(max(e_imgs) - min(e_ini, e_fin), 4)
+                    except Exception as neb_exc:
+                        neb_note = str(neb_exc)
 
                 rec["MLIP_NEB_Em_eV"] = neb_em
                 rec["min_Li_Li_hop_A"] = hop_dist
+                if neb_note:
+                    rec["neb_warning"] = neb_note
 
             rec["elapsed_s"] = round(time.time() - t0, 2)
             results.append(rec)
@@ -356,10 +378,62 @@ def analyze_hull_and_rearrangements(work_dir: Path):
         -x.get("elastic", {}).get("Pugh_B_over_G", 0.0),
     ))
 
+    # Explicit solid-state & Li-contact phase-rearrangement reaction energetics (using E_per_reduced_fu_eV)
+    e_by_label = {r["label"]: r["E_per_reduced_fu_eV"] for r in valid}
+    e_by_label["Li"] = e_by_label.get("REF_Li", mu_Li0)
+    for m_el in ("Ag", "Mg", "Al", "Zn", "Sn", "Bi", "Cu", "Ca", "La", "Sb", "Y"):
+        if f"REF_{m_el}" in e_by_label:
+            e_by_label[m_el] = e_by_label[f"REF_{m_el}"]
+
+    rxn_defs = [
+        ("PR_01", "LiOH + LiF -> Li2OHF", {"LiOH": 1, "LiF": 1}, {"Li2OHF": 1}, 6),
+        ("PR_02", "LiOH + LiCl -> Li2OHCl", {"LiOH": 1, "LiCl": 1}, {"Li2OHCl": 1}, 6),
+        ("PR_03", "Li2O + LiCl -> Li3OCl", {"Li2O": 1, "LiCl": 1}, {"Li3OCl": 1}, 5),
+        ("PR_04", "Li2O + LiBr -> Li3OBr", {"Li2O": 1, "LiBr": 1}, {"Li3OBr": 1}, 5),
+        ("PR_06", "Li3N + 2 LiCl -> Li5NCl2", {"Li3N": 1, "LiCl": 2}, {"Li5NCl2": 1}, 8),
+        ("PR_07", "Li3N + 3 LiBr -> Li6NBr3", {"Li3N": 1, "LiBr": 3}, {"Li6NBr3": 1}, 10),
+        ("PR_08_comp", "LiMgN + 2 Li -> Li3N + Mg", {"LiMgN": 1, "Li": 2}, {"Li3N": 1, "Mg": 1}, 5),
+        ("PR_09a", "2 AlN + 3 Li -> Li3AlN2 + Al", {"AlN": 2, "Li": 3}, {"Li3AlN2": 1, "Al": 1}, 7),
+        ("PR_09b", "Li3AlN2 + 3 Li -> 2 Li3N + Al", {"Li3AlN2": 1, "Li": 3}, {"Li3N": 2, "Al": 1}, 9),
+        ("PR_10_solid", "LiPO2F2(LiPF6) + 3 Li2O -> Li2PO3F + 5 LiF", {"LiPO2F2": 1, "Li2O": 3}, {"Li2PO3F": 1, "LiF": 5}, 17),
+        ("PR_11_solid", "LiBF4 + 3 Li2O -> Li3BO3 + 4 LiF", {"LiBF4": 1, "Li2O": 3}, {"Li3BO3": 1, "LiF": 4}, 15),
+        ("PR_12", "BiF3 + 6 Li -> Li3Bi + 3 LiF", {"BiF3": 1, "Li": 6}, {"Li3Bi": 1, "LiF": 3}, 10),
+        ("PR_13_check", "LaF3 + 3 Li -> 3 LiF + La (non-reducibility check: >0 means LaF3 resists Li0!)", {"LaF3": 1, "Li": 3}, {"LiF": 3, "La": 1}, 7),
+        ("PR_13b_CaF2", "CaF2 + 2 Li -> 2 LiF + Ca (non-reducibility check)", {"CaF2": 1, "Li": 2}, {"LiF": 2, "Ca": 1}, 5),
+        ("PR_13c_SrF2", "SrF2 vs LiF check (Li3PO4 + Li2S -> Li3PO3S + Li2O)", {"Li3PO4": 1, "Li2S": 1}, {"Li3PO3S": 1, "Li2O": 1}, 11),
+        ("PR_15a", "Li2S + 2 AgF -> 2 LiF + Ag2S (Mi et al. exchange)", {"Li2S": 1, "AgF": 2}, {"LiF": 2, "Ag2S": 1}, 7),
+        ("PR_15b", "3 Li2S + Ag2S -> 2 Li3AgS2 (solid-solution ordering)", {"Li2S": 3, "Ag2S": 1}, {"Li3AgS2": 2}, 12),
+        ("PR_15c", "2 Li2S + AgF -> LiF + Li3AgS2 + Ag", {"Li2S": 2, "AgF": 1}, {"LiF": 1, "Li3AgS2": 1, "Ag": 0}, 8),
+        ("PR_16_Sn", "SnF2 + 2 Li2S + 2 Li -> 2 LiF + Sn + 2 Li2S (vs Li4SnS4 + 2 LiF)", {"SnF2": 1, "Li2S": 4}, {"Li4SnS4": 1, "LiF": 2, "Li": 2}, 15),
+    ]
+    rearrangement_results = []
+    for rxn_id, eq_str, reac, prod, n_atoms_rxn in rxn_defs:
+        if rxn_id == "PR_15c":
+            # Balanced: 3 Li2S + 2 AgF -> 2 LiF + 2 Li2Ag0.5S? Wait: 3 Li2S + Ag2S -> 2 Li3AgS2; with AgF: 4 Li2S + 2 AgF -> 2 LiF + 2 Li3AgS2!
+            reac = {"Li2S": 4, "AgF": 2}
+            prod = {"LiF": 2, "Li3AgS2": 2}
+            eq_str = "4 Li2S + 2 AgF -> 2 LiF + 2 Li3AgS2"
+            n_atoms_rxn = 16
+        elif rxn_id == "PR_16_Sn":
+            reac = {"SnS2": 1, "Li2S": 2}
+            prod = {"Li4SnS4": 1}
+            eq_str = "SnS2 + 2 Li2S -> Li4SnS4"
+            n_atoms_rxn = 9
+        if all(k in e_by_label for k in reac) and all(k in e_by_label for k in prod):
+            de_rxn = sum(v * e_by_label[k] for k, v in prod.items()) - sum(v * e_by_label[k] for k, v in reac.items())
+            rearrangement_results.append({
+                "id": rxn_id,
+                "equation": eq_str,
+                "dE_rxn_eV": round(de_rxn, 4),
+                "dE_per_atom_eV": round(de_rxn / n_atoms_rxn, 4),
+                "favorable": bool(de_rxn < 0.0),
+            })
+
     out_full = {
         "completed_utc": datetime.now(timezone.utc).isoformat(),
         "evaluated_count": len(valid),
         "ranked_candidates": ranked,
+        "phase_rearrangement_energetics": rearrangement_results,
         "elemental_refs": [r for r in valid if r.get("is_elemental_ref")],
     }
     (work_dir / "results" / "stageA_68formulas_complete_atlas.json").write_text(json.dumps(out_full, indent=2), encoding="utf-8")
