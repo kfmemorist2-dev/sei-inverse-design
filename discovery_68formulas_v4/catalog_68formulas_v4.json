@@ -1,0 +1,1342 @@
+{
+  "created_utc": "2026-12-02T09:55:22.285110+00:00",
+  "total_formulas": 68,
+  "original_formulas_count": 35,
+  "new_frontier_formulas_count": 33,
+  "previously_unscreened_count": 62,
+  "p40_gpu_vasp_paw_ready_count": 13,
+  "elemental_references": [
+    {
+      "element": "Li",
+      "source": "MP_OPTIMADE:mp-135",
+      "nsites": 1,
+      "cif_file": "REF_Li_mp-135.cif"
+    },
+    {
+      "element": "Ag",
+      "source": "MP_OPTIMADE:mp-2646971",
+      "nsites": 1,
+      "cif_file": "REF_Ag_mp-2646971.cif"
+    },
+    {
+      "element": "Mg",
+      "source": "MP_OPTIMADE:mp-1055956",
+      "nsites": 1,
+      "cif_file": "REF_Mg_mp-1055956.cif"
+    },
+    {
+      "element": "Al",
+      "source": "MP_OPTIMADE:mp-998860",
+      "nsites": 1,
+      "cif_file": "REF_Al_mp-998860.cif"
+    },
+    {
+      "element": "Zn",
+      "source": "MP_OPTIMADE:mp-2646972",
+      "nsites": 1,
+      "cif_file": "REF_Zn_mp-2646972.cif"
+    },
+    {
+      "element": "Sn",
+      "source": "MP_OPTIMADE:mp-623511",
+      "nsites": 1,
+      "cif_file": "REF_Sn_mp-623511.cif"
+    },
+    {
+      "element": "Bi",
+      "source": "MP_OPTIMADE:mp-568714",
+      "nsites": 1,
+      "cif_file": "REF_Bi_mp-568714.cif"
+    },
+    {
+      "element": "Cu",
+      "source": "MP_OPTIMADE:mp-998890",
+      "nsites": 1,
+      "cif_file": "REF_Cu_mp-998890.cif"
+    },
+    {
+      "element": "Ca",
+      "source": "MP_OPTIMADE:mp-10683",
+      "nsites": 1,
+      "cif_file": "REF_Ca_mp-10683.cif"
+    },
+    {
+      "element": "La",
+      "source": "MP_OPTIMADE:mp-156",
+      "nsites": 1,
+      "cif_file": "REF_La_mp-156.cif"
+    },
+    {
+      "element": "Sb",
+      "source": "MP_OPTIMADE:mp-10631",
+      "nsites": 1,
+      "cif_file": "REF_Sb_mp-10631.cif"
+    },
+    {
+      "element": "Y",
+      "source": "MP_OPTIMADE:mp-9",
+      "nsites": 1,
+      "cif_file": "REF_Y_mp-9.cif"
+    }
+  ],
+  "catalog": [
+    {
+      "formula_slot": "Li2C2O4",
+      "actual_reduced_formula": "LiCO2",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:MaterialsProject_OPTIMADE:mp-1190287",
+      "spacegroup": "P2_1/c",
+      "nsites": 16,
+      "elements": [
+        "C",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2C2O4_16atoms.cif",
+      "cif_sha256": "23035e4d1c6532ba4df258fe0c87e97ec94be0b5b8cbc291d4b756c09e75d9cb",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li2CO3",
+      "actual_reduced_formula": "Li2CO3",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": true,
+      "source": "existing_DFT_relaxed:COD:9008283",
+      "spacegroup": "C2/c",
+      "nsites": 12,
+      "elements": [
+        "C",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2CO3_12atoms.cif",
+      "cif_sha256": "5a2a9582dc9c25a609057da010b820a8ceff4a90941685a42f1bcf95e57ab374",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li2O",
+      "actual_reduced_formula": "Li2O",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": true,
+      "source": "existing_DFT_relaxed:COD:9009059",
+      "spacegroup": "Fm-3m",
+      "nsites": 3,
+      "elements": [
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li2O_3atoms.cif",
+      "cif_sha256": "1eafe0bff6ba4bd1bf5faf7417f4b4af6491dc6a499dfaa24625d65eee5dad90",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li2S",
+      "actual_reduced_formula": "Li2S",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": true,
+      "source": "existing_DFT_relaxed:COD:9009060",
+      "spacegroup": "Fm-3m",
+      "nsites": 3,
+      "elements": [
+        "Li",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li2S_3atoms.cif",
+      "cif_sha256": "b9fb84e55c3a5aa6689ee15e96cae0813fcc678f6ccb5aab234d20bde53f4f4c",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li2SO4",
+      "actual_reduced_formula": "Li2SO4",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1544345",
+      "spacegroup": "Cmcm",
+      "nsites": 14,
+      "elements": [
+        "Li",
+        "O",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li2SO4_14atoms.cif",
+      "cif_sha256": "4a92b7a806e36b231d54cd84e57ade2686bfa20a3645a3f88c5518c42f62c6a5",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li3N",
+      "actual_reduced_formula": "Li3N",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": true,
+      "source": "existing_DFT_relaxed:project_polymorph:beta_Li3N_ideal",
+      "spacegroup": "P6_3/mmc",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li3N_8atoms.cif",
+      "cif_sha256": "0830cc9027e78741c07c9794d5cf40f633b1f21e299220789a5ba5c7eceebb2c",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li3P",
+      "actual_reduced_formula": "Li3P",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1010290",
+      "spacegroup": "P6_3/mmc",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li3P_8atoms.cif",
+      "cif_sha256": "d4b19e56610c92c3c4851eeae4484f23c5be723c734c456a8d97afb50cf8c6c0",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li3PO4",
+      "actual_reduced_formula": "Li3PO4",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": true,
+      "source": "existing_DFT_relaxed:COD:9011924",
+      "spacegroup": "Pnma",
+      "nsites": 32,
+      "elements": [
+        "Li",
+        "O",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li3PO4_32atoms.cif",
+      "cif_sha256": "7af7fe121e86db4e2e8c1b05bc47bf1c00ae6aa8db79336b3d70a9e363b9c808",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "LiBr",
+      "actual_reduced_formula": "LiBr",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1011363",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "Br",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiBr_2atoms.cif",
+      "cif_sha256": "19c7d43035ac90456016ca4213575bb92e1f82abe91be8c171bc574d92e3c6a7",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "LiCl",
+      "actual_reduced_formula": "LiCl",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_DFT_relaxed:COD:9008665",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "Cl",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiCl_2atoms.cif",
+      "cif_sha256": "f95f21f6a81349508bc8d338da39aaafe83dc71da12b2df5b471903101fd3e0d",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "LiF",
+      "actual_reduced_formula": "LiF",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": true,
+      "source": "existing_DFT_relaxed:COD:9008667",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "F",
+        "Li"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "LiF_2atoms.cif",
+      "cif_sha256": "2358ed5672bf714d6fe7c726e20f0d057bfa5621e135ebde73d9fe44049bfa57",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "LiI",
+      "actual_reduced_formula": "LiI",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1010327",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "I",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiI_2atoms.cif",
+      "cif_sha256": "5622dc1342c323139e377e649fad92932b28ba4a64468830f6355d4a47d39695",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "LiOH",
+      "actual_reduced_formula": "LiHO",
+      "category": "A_lithium_inorganic",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:9008958",
+      "spacegroup": "P4/nmm",
+      "nsites": 6,
+      "elements": [
+        "H",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiOH_6atoms.cif",
+      "cif_sha256": "0a7e3d3e6da97322c0f8b572bb43a32a9d3691b12a2fcf8d1a8419f35c6a7c5b",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Ag2O",
+      "actual_reduced_formula": "Ag2O",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1509684",
+      "spacegroup": "P-3m1",
+      "nsites": 3,
+      "elements": [
+        "Ag",
+        "O"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Ag2O_3atoms.cif",
+      "cif_sha256": "a64697ad92db0d3c69bb03fb0460b4518b51bdbb825871d3eba97919bc3a3f14",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Ag2S",
+      "actual_reduced_formula": "Ag2S",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_DFT_relaxed:COD:9011414",
+      "spacegroup": "Cmcm",
+      "nsites": 12,
+      "elements": [
+        "Ag",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Ag2S_12atoms.cif",
+      "cif_sha256": "923009ba2aafe91a4e8eeb8af0cd541390061ee83bc608015ff85c135af6bf5a",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "AgF",
+      "actual_reduced_formula": "AgF",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_DFT_relaxed:COD:9008598",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "Ag",
+        "F"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "AgF_2atoms.cif",
+      "cif_sha256": "bbff0c7c59953a7e8c4157a937c343a5b49b49549c1ed411f9051ed4ac0848c7",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Al2O3",
+      "actual_reduced_formula": "Al2O3",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1000017",
+      "spacegroup": "R-3c",
+      "nsites": 10,
+      "elements": [
+        "Al",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Al2O3_10atoms.cif",
+      "cif_sha256": "7f92ab9f25d45b110644e78b681bae09c51dd1ad2d93369d1a60b3812f7f991b",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "AlF3",
+      "actual_reduced_formula": "AlF3",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1000467",
+      "spacegroup": "R-3c",
+      "nsites": 8,
+      "elements": [
+        "Al",
+        "F"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "AlF3_8atoms.cif",
+      "cif_sha256": "c34f0f99530cb70679fcd41ab618c9310b2936fe05c1f120026b555fb1858a9b",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "AlN",
+      "actual_reduced_formula": "AlN",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1523095",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "Al",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "AlN_2atoms.cif",
+      "cif_sha256": "a2ca2632795e044c00ee33cd7b9a12c619361806584b98f588284780f1181c63",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Bi2O3",
+      "actual_reduced_formula": "Bi2O3",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1010311",
+      "spacegroup": "Pn-3m",
+      "nsites": 10,
+      "elements": [
+        "Bi",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Bi2O3_10atoms.cif",
+      "cif_sha256": "49accb7be778dc12c4e43b27890337f80784b18f2b9c4ba29a2725d9a349e52b",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Bi2S3",
+      "actual_reduced_formula": "Bi2S3",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1521540",
+      "spacegroup": "Pnma",
+      "nsites": 20,
+      "elements": [
+        "Bi",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Bi2S3_20atoms.cif",
+      "cif_sha256": "3fcbc265755fb1e3aad75246f2b380ed504654698a2f5c7fd0ffb8c97abaa5b4",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "BiF3",
+      "actual_reduced_formula": "BiF3",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1534377",
+      "spacegroup": "Fm-3m",
+      "nsites": 4,
+      "elements": [
+        "Bi",
+        "F"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "BiF3_4atoms.cif",
+      "cif_sha256": "0aea3d2486fdc585979f1e68eb73df0f30e7e367cd95b44790a20d4c131a43b4",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Cu2S",
+      "actual_reduced_formula": "Cu2S",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:2310609",
+      "spacegroup": "P4_32_12",
+      "nsites": 12,
+      "elements": [
+        "Cu",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Cu2S_12atoms.cif",
+      "cif_sha256": "6ce0020fce43187138302767347db57b37b4ff35ee67c8a14b37194f56d23fa2",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "CuF2",
+      "actual_reduced_formula": "CuF2",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1533167",
+      "spacegroup": "P2_1/c",
+      "nsites": 6,
+      "elements": [
+        "Cu",
+        "F"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "CuF2_6atoms.cif",
+      "cif_sha256": "b21e968475a46b462fc6079cea3cbb41b5e6381d660bdce670d500ea3725acb9",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "CuS",
+      "actual_reduced_formula": "CuS",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1010920",
+      "spacegroup": "P6_3/mmc",
+      "nsites": 12,
+      "elements": [
+        "Cu",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "CuS_12atoms.cif",
+      "cif_sha256": "e92a947910da3a9e4a37e6f1cd216a0ff4bf6750798f7ce0eecaeb248d163ebc",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "MgF2",
+      "actual_reduced_formula": "MgF2",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1526229",
+      "spacegroup": "P4_2/mnm",
+      "nsites": 6,
+      "elements": [
+        "F",
+        "Mg"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "MgF2_6atoms.cif",
+      "cif_sha256": "4263f453e2683bda518ed1dc7f87777cd86eb3eddc74305ec9d8c86db09a7134",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "MgO",
+      "actual_reduced_formula": "MgO",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1000053",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "Mg",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "MgO_2atoms.cif",
+      "cif_sha256": "c01073dd5d37dd51b2bcb0933cb06cf5fe11c9f0aec82e97c8df3ad035b9c338",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "MgS",
+      "actual_reduced_formula": "MgS",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:8104342",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "Mg",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "MgS_2atoms.cif",
+      "cif_sha256": "b1bddb8cb25e1de780b2c23021de99cfc119b756d3834d5d8cd3325d0454f410",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "SnF2",
+      "actual_reduced_formula": "SnF2",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1527293",
+      "spacegroup": "P2_12_12_1",
+      "nsites": 12,
+      "elements": [
+        "F",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "SnF2_12atoms.cif",
+      "cif_sha256": "2db9db8e8a0763bd271d4048815b24a8cbca6162c9dce3b185a722c119d7e13f",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "SnO2",
+      "actual_reduced_formula": "SnO2",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1000062",
+      "spacegroup": "P4_2/mnm",
+      "nsites": 6,
+      "elements": [
+        "O",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "SnO2_6atoms.cif",
+      "cif_sha256": "33f9bd68e6138113604524df2d89f16df06f81521d31e19655b1504b72a55d94",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "SnS",
+      "actual_reduced_formula": "SnS",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1537798",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "S",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "SnS_2atoms.cif",
+      "cif_sha256": "379f3cb9ef4c70852ceebdf414fe0a09c1531be2257d4d265454debd560107fb",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "SnS2",
+      "actual_reduced_formula": "SnS2",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1011330",
+      "spacegroup": "P-3m1",
+      "nsites": 3,
+      "elements": [
+        "S",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "SnS2_3atoms.cif",
+      "cif_sha256": "78e16198416e420bd92fb4863bdc8442adbd15ecfc9e44b3e0ce1e8a5ed39e5f",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "ZnF2",
+      "actual_reduced_formula": "ZnF2",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:2103615",
+      "spacegroup": "P4_2/mnm",
+      "nsites": 6,
+      "elements": [
+        "F",
+        "Zn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "ZnF2_6atoms.cif",
+      "cif_sha256": "5f84916ca1952e828fc3287d45a422ab819759d7a4c99f4502d866e81d8f3a7f",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "ZnO",
+      "actual_reduced_formula": "ZnO",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1534836",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "O",
+        "Zn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "ZnO_2atoms.cif",
+      "cif_sha256": "b959bed38b0c254104e3dd577fbc5fc954a112b53a6a468350da52edf9e203ea",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "ZnS",
+      "actual_reduced_formula": "ZnS",
+      "category": "B_functional_candidate",
+      "is_new_frontier_v4": false,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "existing_level0_CIF:COD:1100043",
+      "spacegroup": "F-43m",
+      "nsites": 2,
+      "elements": [
+        "S",
+        "Zn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "ZnS_2atoms.cif",
+      "cif_sha256": "3d22b8d84d178e08026f2810eed331736e2109476b55523092538d164134f9cd",
+      "rationale": "Original 36-formula catalog entry (28/36 previously lacked Cij+NEB)"
+    },
+    {
+      "formula_slot": "Li3OCl",
+      "actual_reduced_formula": "Li3ClO",
+      "category": "C_antiperovskite_oxyhalide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-985585",
+      "spacegroup": "Pm-3m",
+      "nsites": 5,
+      "elements": [
+        "Cl",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3OCl_mp-985585_5atoms.cif",
+      "cif_sha256": "931cf9efd120550d5cad4ea0a66cdeb6082c2ccf8e4177d2edb1a145207a2661",
+      "rationale": "Antiperovskite fast conductor; Li2O + LiCl rearrangement; 0V stable"
+    },
+    {
+      "formula_slot": "Li3OBr",
+      "actual_reduced_formula": "Li3BrO",
+      "category": "C_antiperovskite_oxyhalide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-28593",
+      "spacegroup": "Pm-3m",
+      "nsites": 5,
+      "elements": [
+        "Br",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3OBr_mp-28593_5atoms.cif",
+      "cif_sha256": "379c12370e1d6c4bc1d540d87777f66f7921319153f02d5a4bbcd8c41bf0fc8f",
+      "rationale": "Antiperovskite fast conductor; Li2O + LiBr rearrangement; ductile cage"
+    },
+    {
+      "formula_slot": "Li2OHCl",
+      "actual_reduced_formula": "Li2HClO",
+      "category": "C_antiperovskite_oxyhalide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-1120754",
+      "spacegroup": "Pnma",
+      "nsites": 20,
+      "elements": [
+        "Cl",
+        "H",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2OHCl_mp-1120754_20atoms.cif",
+      "cif_sha256": "bfc256e8da2bc13f00c40afb1b80bdb2459bf30d4c13c328e272e1fe29a05943",
+      "rationale": "Hydroxy-chlor-antiperovskite; converts trace LiOH + LiCl into fast conductor"
+    },
+    {
+      "formula_slot": "LiH",
+      "actual_reduced_formula": "LiH",
+      "category": "C_antiperovskite_oxyhalide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-23703",
+      "spacegroup": "Fm-3m",
+      "nsites": 2,
+      "elements": [
+        "H",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiH_mp-23703_2atoms.cif",
+      "cif_sha256": "6d0b401c8c429dec17abff2a1de15ea4a561fe4cfa57569d15702c165a8d6d13",
+      "rationale": "Abundant cryo-EM SEI phase & LiH_{1-x}F_x ductile solid-solution endmember"
+    },
+    {
+      "formula_slot": "Li5NCl2",
+      "actual_reduced_formula": "Li5NCl2",
+      "category": "D_nitridohalide_ternary_nitride",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-29151",
+      "spacegroup": "R-3m",
+      "nsites": 8,
+      "elements": [
+        "Cl",
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li5NCl2_mp-29151_8atoms.cif",
+      "cif_sha256": "6b68eb3dd8d7283ba0a97962ad8b5380de9f8bf5149025edd3f3a06990cbc42c",
+      "rationale": "R-3m lithium nitridodichloride; 0V Li-stable wide-gap fast conductor"
+    },
+    {
+      "formula_slot": "Li6NBr3",
+      "actual_reduced_formula": "Li6Br3N",
+      "category": "D_nitridohalide_ternary_nitride",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-34326",
+      "spacegroup": "C2/m",
+      "nsites": 10,
+      "elements": [
+        "Br",
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li6NBr3_mp-34326_10atoms.cif",
+      "cif_sha256": "7be5ed637d09ff6e53b70629d6c371dae8d2803c436d42520dfa13baf09b93c1",
+      "rationale": "Cubic lithium nitridobromide; soft polarizable anion + 0V Li stability"
+    },
+    {
+      "formula_slot": "LiMgN",
+      "actual_reduced_formula": "LiMgN",
+      "category": "D_nitridohalide_ternary_nitride",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-37906",
+      "spacegroup": "F-43m",
+      "nsites": 3,
+      "elements": [
+        "Li",
+        "Mg",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiMgN_mp-37906_3atoms.cif",
+      "cif_sha256": "b622b50084469842f7cef68f8b61e4c3c93e2bcd874c2f3095517dd8f78e310f",
+      "rationale": "Antifluorite ternary nitride; Mg3N2 + 3Li -> 3LiMgN; wide gap & moisture-resilient"
+    },
+    {
+      "formula_slot": "Li3AlN2",
+      "actual_reduced_formula": "Li3AlN2",
+      "category": "D_nitridohalide_ternary_nitride",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-13944",
+      "spacegroup": "Ia-3",
+      "nsites": 48,
+      "elements": [
+        "Al",
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3AlN2_mp-13944_48atoms.cif",
+      "cif_sha256": "cbaf35943910733c9774102ee3634dff7bc2d4fb0cd273118a571da7bf494aae",
+      "rationale": "Cubic Ia-3 antifluorite-superstructure ternary nitride; 0V stable vs Li"
+    },
+    {
+      "formula_slot": "Li3BN2",
+      "actual_reduced_formula": "Li3BN2",
+      "category": "D_nitridohalide_ternary_nitride",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-8926",
+      "spacegroup": "P4_2/mnm",
+      "nsites": 12,
+      "elements": [
+        "B",
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3BN2_mp-8926_12atoms.cif",
+      "cif_sha256": "67daf6ce5588d05f27416919ab7360500064ec1384106eb448d8586eabefa161",
+      "rationale": "Boron-nitride-derived fast Li+ conductor; wide electrochemical window"
+    },
+    {
+      "formula_slot": "LiPO2F2",
+      "actual_reduced_formula": "LiPF6",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-9143",
+      "spacegroup": "R-3",
+      "nsites": 8,
+      "elements": [
+        "F",
+        "Li",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "LiPF6_mp-9143_8atoms.cif",
+      "cif_sha256": "9d6e411614ebdf8001fc8f1886617c563afbe6597e928c6a2b541f7fc3aead07",
+      "rationale": "Difluorophosphate salt/interphase precursor crystal"
+    },
+    {
+      "formula_slot": "Li3BO3",
+      "actual_reduced_formula": "Li3BO3",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-27275",
+      "spacegroup": "P2_1/c",
+      "nsites": 28,
+      "elements": [
+        "B",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3BO3_mp-27275_28atoms.cif",
+      "cif_sha256": "dea72ce8952667d955abc0f9892e36d4c1483b76ecf59d9d398ca0fb04c6e3bb",
+      "rationale": "Monoclinic lithium orthoborate from LiDFOB/LiBOB/TMSB; grain-boundary wetting"
+    },
+    {
+      "formula_slot": "LiBF4",
+      "actual_reduced_formula": "LiBF4",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-12403",
+      "spacegroup": "P3_121",
+      "nsites": 18,
+      "elements": [
+        "B",
+        "F",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiBF4_mp-12403_18atoms.cif",
+      "cif_sha256": "298a099bd930f65c68b72de7e7705f43123b80132cd87e6a0f93d831c419c37d",
+      "rationale": "Tetrafluoroborate crystal & oxyfluoroborate interphase precursor"
+    },
+    {
+      "formula_slot": "Li3PS4",
+      "actual_reduced_formula": "Li3PS4",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-2646995",
+      "spacegroup": "I-42m",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "P",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li3PS4_mp-2646995_8atoms.cif",
+      "cif_sha256": "4f53ae61a2f0f2810782820606efdae120329cca5c9e8f59bee9d5142632f24f",
+      "rationale": "Ortho-thiophosphate fast 3D Li+ conductor (gamma/beta polymorphs)"
+    },
+    {
+      "formula_slot": "Li4P2O7",
+      "actual_reduced_formula": "Li4P2O7",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-28450",
+      "spacegroup": "P-1",
+      "nsites": 26,
+      "elements": [
+        "Li",
+        "O",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li4P2O7_mp-28450_26atoms.cif",
+      "cif_sha256": "562d8dac0cc30dc9f426c8232d496e28fa089ae7e8e0bd88f83fd567ecc2240c",
+      "rationale": "Lithium pyrophosphate condensed oxyanion SEI network"
+    },
+    {
+      "formula_slot": "Li6PS5F",
+      "actual_reduced_formula": "Li6PS5Cl",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-985592",
+      "spacegroup": "F-43m",
+      "nsites": 13,
+      "elements": [
+        "Cl",
+        "Li",
+        "P",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li6PS5Cl_mp-985592_13atoms.cif",
+      "cif_sha256": "3d7daef406400dd99653f21ca1348740c9fec56ad6939ec5ef41c34d10aebc08",
+      "rationale": "Fluorinated argyrodite fast Li+ conductor (P-S-F synergy)"
+    },
+    {
+      "formula_slot": "Li4P2S6",
+      "actual_reduced_formula": "Li2PS3",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-1222635",
+      "spacegroup": "P6_3cm",
+      "nsites": 12,
+      "elements": [
+        "Li",
+        "P",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li4P2S6_mp-1222635_12atoms.cif",
+      "cif_sha256": "128c0bffbec7eb37bc678b2eb0431efb08071ed4e5202957a9dc4328a1af587a",
+      "rationale": "Hypodithiophosphate interphase phase in S/P co-doped electrolytes"
+    },
+    {
+      "formula_slot": "Li2B4O7",
+      "actual_reduced_formula": "Li2B4O7",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-4779",
+      "spacegroup": "I4_1cd",
+      "nsites": 52,
+      "elements": [
+        "B",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2B4O7_mp-4779_52atoms.cif",
+      "cif_sha256": "9faa9abe20fb79be2952f8a34652fa7ade10558cff57793bff83fbad8c9bd0a3",
+      "rationale": "Lithium tetraborate rigid-yet-wetting borate network"
+    },
+    {
+      "formula_slot": "Li2Se",
+      "actual_reduced_formula": "Li2Se",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-2286",
+      "spacegroup": "Fm-3m",
+      "nsites": 3,
+      "elements": [
+        "Li",
+        "Se"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2Se_mp-2286_3atoms.cif",
+      "cif_sha256": "02aa1fca208ebb0b6be24e2edc4c21df014d0ee6ec1c782c4b58b487f78dafdd",
+      "rationale": "Antifluorite selenide from Ph2Se2 additive; soft shear modulus & low Em"
+    },
+    {
+      "formula_slot": "Li2Te",
+      "actual_reduced_formula": "Li2Te",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-2530",
+      "spacegroup": "Fm-3m",
+      "nsites": 3,
+      "elements": [
+        "Li",
+        "Te"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2Te_mp-2530_3atoms.cif",
+      "cif_sha256": "a227ca9f46d7567317d4a3b61780bb8106689c446c7ef7869ee3bb4a9d005c58",
+      "rationale": "Antifluorite telluride from Te additive; ultra-polarizable ductile chalcogenide"
+    },
+    {
+      "formula_slot": "LiAgS",
+      "actual_reduced_formula": "LiAgO",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-772290",
+      "spacegroup": "I4/mmm",
+      "nsites": 12,
+      "elements": [
+        "Ag",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "AgLiO_mp-772290_12atoms.cif",
+      "cif_sha256": "4d672a0b235d63182b2ffbadd99846062bb05c75f745bd79a3e4e60f0924dc2b",
+      "rationale": "Ternary lithium silver sulfide (or Li2S-Ag2S substitution intermediate)"
+    },
+    {
+      "formula_slot": "Li4SnS4",
+      "actual_reduced_formula": "Li4SnS4",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-1195718",
+      "spacegroup": "Pnma",
+      "nsites": 36,
+      "elements": [
+        "Li",
+        "S",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li4SnS4_mp-1195718_36atoms.cif",
+      "cif_sha256": "8babe294fb8c254b1e09fbcb6824946aacc0bc97e3ff56a99ff35eda70602476",
+      "rationale": "Air/moisture-tolerant thio-stannate fast conductor from SnF2 + S source"
+    },
+    {
+      "formula_slot": "Li3Bi",
+      "actual_reduced_formula": "Li3Bi",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-23222",
+      "spacegroup": "Fm-3m",
+      "nsites": 4,
+      "elements": [
+        "Bi",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3Bi_mp-23222_4atoms.cif",
+      "cif_sha256": "c3b2257c8cea1c7f99eeaf1979e3ab81d8ca3b40a5ee1da873da4cfe7235fe81",
+      "rationale": "Fm-3m lithiophilic Zintl phase formed in-situ from BiF3/Bi(TFSI)3; fast Li transport"
+    },
+    {
+      "formula_slot": "Li3Sb",
+      "actual_reduced_formula": "Li3Sb",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-2074",
+      "spacegroup": "Fm-3m",
+      "nsites": 4,
+      "elements": [
+        "Li",
+        "Sb"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3Sb_mp-2074_4atoms.cif",
+      "cif_sha256": "ce80f39b8f581fae3f1927c35d33a4f04de6a534636e83a90322159365e80317",
+      "rationale": "Fm-3m Zintl phase with ambipolar/fast Li diffusivity & zero dendrite nucleation barrier"
+    },
+    {
+      "formula_slot": "LaF3",
+      "actual_reduced_formula": "LaF3",
+      "category": "G_electropositive_halide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-323",
+      "spacegroup": "I4/mmm",
+      "nsites": 4,
+      "elements": [
+        "F",
+        "La"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LaF3_mp-323_4atoms.cif",
+      "cif_sha256": "77e00dabf1213fd1903774994420a14a6c32ce3aa4f07a98c6f0f258c4e79374",
+      "rationale": "Tysonite rare-earth fluoride; resists metallic reduction on Li0 unlike AgF/CuF2"
+    },
+    {
+      "formula_slot": "CaF2",
+      "actual_reduced_formula": "CaF2",
+      "category": "G_electropositive_halide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-554355",
+      "spacegroup": "P4/mmm",
+      "nsites": 3,
+      "elements": [
+        "Ca",
+        "F"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "CaF2_mp-554355_3atoms.cif",
+      "cif_sha256": "eede56b20b497ed501cf0507ba6a69437f633ad4b69aa81237bbea26b88cc2b3",
+      "rationale": "Fluorite alkaline-earth halide; thermodynamically immune to metallic shorting on Li0"
+    },
+    {
+      "formula_slot": "SrF2",
+      "actual_reduced_formula": "SrF2",
+      "category": "G_electropositive_halide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-981",
+      "spacegroup": "Fm-3m",
+      "nsites": 3,
+      "elements": [
+        "F",
+        "Sr"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "SrF2_mp-981_3atoms.cif",
+      "cif_sha256": "c729cf5e6bcdda174dc127e86ac7cd582034a4fe37c4350e5e5676610a806155",
+      "rationale": "Large-cation fluorite; soft shear response & 0V stability against metallic reduction"
+    },
+    {
+      "formula_slot": "CsF",
+      "actual_reduced_formula": "CsF",
+      "category": "G_electropositive_halide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-8455",
+      "spacegroup": "Pm-3m",
+      "nsites": 2,
+      "elements": [
+        "Cs",
+        "F"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "CsF_mp-8455_2atoms.cif",
+      "cif_sha256": "8018cb0a9892ed9ee83ba01e3e18831c49dd425396d8de13b4c627765b7ac0e5",
+      "rationale": "Electrostatic-shielding alkali halide additive phase"
+    },
+    {
+      "formula_slot": "LiZnN",
+      "actual_reduced_formula": "LiZnN",
+      "category": "D_nitridohalide_ternary_nitride",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-7575",
+      "spacegroup": "F-43m",
+      "nsites": 3,
+      "elements": [
+        "Li",
+        "N",
+        "Zn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiZnN_mp-7575_3atoms.cif",
+      "cif_sha256": "d220330cd4eb3721e00b61fecf7e492ddb9f28edf7aa4470783342f83135d26e",
+      "rationale": "Antifluorite LiZnN ternary nitride"
+    },
+    {
+      "formula_slot": "Li3InCl6",
+      "actual_reduced_formula": "Li3InCl6",
+      "category": "G_electropositive_halide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "MP_OPTIMADE:mp-1111288",
+      "spacegroup": "Fm-3m",
+      "nsites": 10,
+      "elements": [
+        "Cl",
+        "In",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3InCl6_mp-1111288_10atoms.cif",
+      "cif_sha256": "589302bff6e163abce0c58f82ebf807393c785449355ebe773e3bf8895afcb40",
+      "rationale": "Monoclinic halide superionic conductor Li3InCl6"
+    },
+    {
+      "formula_slot": "Li2OHF",
+      "actual_reduced_formula": "Li2HOF",
+      "category": "C_antiperovskite_oxyhalide",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "prototype_from_MP:mp-1120754_Cl_to_F",
+      "spacegroup": "Pnma",
+      "nsites": 20,
+      "elements": [
+        "F",
+        "H",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2OHF_prototype_20atoms.cif",
+      "cif_sha256": "5ce35f43c00bf387cb64c703a13b30fd02b902bd27d30a413cd6c758d36d58be",
+      "rationale": "Hydroxy-fluoro-antiperovskite (LiOH + LiF -> Li2OHF moisture-scavenging SEI phase)"
+    },
+    {
+      "formula_slot": "Li3AgS2",
+      "actual_reduced_formula": "Li3AgS2",
+      "category": "F_ductile_chalcogenide_zintl",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "ordered_solid_solution:Li2S_25pct_Ag",
+      "spacegroup": "P4_2/mcm",
+      "nsites": 12,
+      "elements": [
+        "Ag",
+        "Li",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li3AgS2_solidsol_12atoms.cif",
+      "cif_sha256": "d5dc8a9d7c3160c11299e5f135563e3acb2dcbd3c4c17220349b04f1cceef87d",
+      "rationale": "Ordered Li2S-Ag2S solid solution (Mi et al. Nature ductile SEI substitution phase, P40 PAW-ready!)"
+    },
+    {
+      "formula_slot": "Li3PO3S",
+      "actual_reduced_formula": "Li3PO3S",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "isostructural_oxysulfide_from_gamma_Li3PO4",
+      "spacegroup": "Pnma",
+      "nsites": 32,
+      "elements": [
+        "Li",
+        "O",
+        "P",
+        "S"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li3PO3S_oxysulfide_32atoms.cif",
+      "cif_sha256": "f2854699b5d2522cb3731c47ff29d3135fcf797bf1a9505e33ae6cbe733adf52",
+      "rationale": "Monothio-phosphate oxysulfide bridging Li3PO4 oxidative/reductive stability and Li3PS4 ductility/conduction"
+    },
+    {
+      "formula_slot": "Li2PO3F",
+      "actual_reduced_formula": "Li2PO3F",
+      "category": "E_fluorophosphate_oxysulfide_borate",
+      "is_new_frontier_v4": true,
+      "already_had_DFT_Cij_and_NEB": false,
+      "source": "fluorophosphate_prototype_Li8P4O12F4",
+      "spacegroup": "P1",
+      "nsites": 28,
+      "elements": [
+        "F",
+        "Li",
+        "O",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li2PO3F_fluorophosphate_28atoms.cif",
+      "cif_sha256": "94908e1b077dd08e41f7a940c9f5252e2996102d7ffb5b33898d73b342482095",
+      "rationale": "Monofluorophosphate SEI phase derived directly from commercial LiPO2F2 additive (P40 PAW-ready!)"
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "salts": [
+    {
+      "id": "LiFSI",
+      "formula": "LiN(SO2F)2",
+      "donors": [
+        "Li",
+        "F",
+        "N",
+        "S",
+        "O"
+      ],
+      "solvation_role": "Primary CIP/AGG F-donor -> LiF, Li2SO4, Li2S, Li3N"
+    },
+    {
+      "id": "LiTFSI",
+      "formula": "LiN(SO2CF3)2",
+      "donors": [
+        "Li",
+        "F",
+        "N",
+        "S",
+        "O",
+        "C"
+      ],
+      "solvation_role": "Stable imide salt -> LiF, Li2S2O4, Li3N"
+    },
+    {
+      "id": "LiPF6",
+      "formula": "LiPF6",
+      "donors": [
+        "Li",
+        "P",
+        "F"
+      ],
+      "solvation_role": "Carbonate salt -> LiF, Li_xPF_yO_z, Li3PO4 (HF-sensitive)"
+    },
+    {
+      "id": "LiBF4",
+      "formula": "LiBF4",
+      "donors": [
+        "Li",
+        "B",
+        "F"
+      ],
+      "solvation_role": "Boron-fluorine donor -> LiF + Li3BO3 / Li_xBF_yO_z"
+    },
+    {
+      "id": "LiDFOB",
+      "formula": "LiBF2(C2O4)",
+      "donors": [
+        "Li",
+        "B",
+        "F",
+        "C",
+        "O"
+      ],
+      "solvation_role": "Sacrificial anion -> LiF + Li3BO3 + Li2C2O4 + B-O oligomer"
+    },
+    {
+      "id": "LiBOB",
+      "formula": "LiB(C2O4)2",
+      "donors": [
+        "Li",
+        "B",
+        "C",
+        "O"
+      ],
+      "solvation_role": "Fluorine-free borate/oxalate interphase former -> Li3BO3 + Li2C2O4"
+    },
+    {
+      "id": "LiPO2F2",
+      "formula": "LiPO2F2",
+      "donors": [
+        "Li",
+        "P",
+        "O",
+        "F"
+      ],
+      "solvation_role": "Direct fluorophosphate precursor -> Li2PO3F + LiF + Li3PO4"
+    },
+    {
+      "id": "LiNO3",
+      "formula": "LiNO3",
+      "donors": [
+        "Li",
+        "N",
+        "O"
+      ],
+      "solvation_role": "Oxidative N-donor -> Li3N + 3 Li2O / LiNO2"
+    },
+    {
+      "id": "FSO3Li",
+      "formula": "LiSO3F",
+      "donors": [
+        "Li",
+        "F",
+        "S",
+        "O"
+      ],
+      "solvation_role": "Fluorosulfonate -> LiF + Li2SO3 / Li2SO4"
+    },
+    {
+      "id": "CsPF6",
+      "formula": "CsPF6",
+      "donors": [
+        "Cs",
+        "P",
+        "F"
+      ],
+      "solvation_role": "Electrostatic-shielding Cs+ / CsF additive"
+    }
+  ],
+  "solvents_and_diluents": [
+    {
+      "id": "DME",
+      "formula": "C4H10O2",
+      "class": "ether"
+    },
+    {
+      "id": "DOL",
+      "formula": "C3H6O2",
+      "class": "ring-opening ether -> polyDOL"
+    },
+    {
+      "id": "TTE",
+      "formula": "C4H4F8O",
+      "class": "LHCE hydrofluoroether diluent"
+    },
+    {
+      "id": "BTFE",
+      "formula": "C4H4F6O",
+      "class": "LHCE hydrofluoroether diluent"
+    },
+    {
+      "id": "FEC",
+      "formula": "C3H3FO3",
+      "class": "fluorinated cyclic carbonate -> LiF + poly(VC)"
+    },
+    {
+      "id": "VC",
+      "formula": "C3H2O3",
+      "class": "polymerizable outer-layer additive"
+    },
+    {
+      "id": "EC",
+      "formula": "C3H4O3",
+      "class": "high-dielectric cyclic carbonate"
+    },
+    {
+      "id": "DMC",
+      "formula": "C3H6O3",
+      "class": "linear carbonate"
+    },
+    {
+      "id": "EMC",
+      "formula": "C4H8O3",
+      "class": "linear carbonate"
+    },
+    {
+      "id": "FDMB",
+      "formula": "C6H10F4O2",
+      "class": "fluorinated ether single-solvent -> CIP/AGG"
+    }
+  ],
+  "chalcogen_oxyanion_and_boron_additives": [
+    {
+      "id": "DTD",
+      "formula": "C2H4O4S",
+      "target_phases": [
+        "Li2SO3",
+        "Li2SO4",
+        "Li2S"
+      ]
+    },
+    {
+      "id": "MMDS",
+      "formula": "C2H4O6S2",
+      "target_phases": [
+        "Li2SO3",
+        "Li2SO4"
+      ]
+    },
+    {
+      "id": "TMSPi",
+      "formula": "C9H27O3PSi3",
+      "target_phases": [
+        "Li3PO4",
+        "Li2PO3F"
+      ],
+      "role": "HF scavenger + phosphate builder"
+    },
+    {
+      "id": "TMSB",
+      "formula": "C9H27BO3Si3",
+      "target_phases": [
+        "Li3BO3"
+      ],
+      "role": "HF scavenger + borate grain-boundary wetter"
+    },
+    {
+      "id": "P2S5",
+      "formula": "P2S5",
+      "target_phases": [
+        "Li3PS4",
+        "Li6PS5F",
+        "Li3PO3S"
+      ]
+    },
+    {
+      "id": "Li2S6",
+      "formula": "Li2S6",
+      "target_phases": [
+        "Li2S",
+        "Li3PS4",
+        "LiAgS"
+      ]
+    },
+    {
+      "id": "Ph2Se2",
+      "formula": "C12H10Se2",
+      "target_phases": [
+        "Li2Se"
+      ],
+      "role": "Organoselenium -> ductile Li2Se channels"
+    },
+    {
+      "id": "Te_vapor_or_polyTe",
+      "formula": "Te",
+      "target_phases": [
+        "Li2Te"
+      ],
+      "role": "Ultra-ductile chalcogenide interphase"
+    }
+  ],
+  "multivalent_rare_earth_and_alloying_additives": [
+    {
+      "id": "Mg(TFSI)2",
+      "formula": "Mg(C2F6NO4S2)2",
+      "target_phases": [
+        "LiMgN",
+        "MgF2",
+        "MgO"
+      ]
+    },
+    {
+      "id": "Ca(TFSI)2",
+      "formula": "Ca(C2F6NO4S2)2",
+      "target_phases": [
+        "CaF2"
+      ]
+    },
+    {
+      "id": "SrF2_or_Sr(TFSI)2",
+      "formula": "Sr(C2F6NO4S2)2",
+      "target_phases": [
+        "SrF2"
+      ]
+    },
+    {
+      "id": "La(NO3)3",
+      "formula": "La(NO3)3",
+      "target_phases": [
+        "LaF3",
+        "Li3N",
+        "Li2O"
+      ],
+      "role": "Non-reducing La3+ + N-donor -> self-partitioned LaF3-Li3N SEI"
+    },
+    {
+      "id": "AgNO3_or_AgTFSI",
+      "formula": "AgNO3",
+      "target_phases": [
+        "Ag2S",
+        "AgF",
+        "LiAgS"
+      ],
+      "role": "Nature Mi et al. substitution reagent"
+    },
+    {
+      "id": "SnF2",
+      "formula": "SnF2",
+      "target_phases": [
+        "LiF",
+        "Li4SnS4"
+      ],
+      "role": "Synergistic LiF + lithiophilic Li-Sn / Li4SnS4"
+    },
+    {
+      "id": "Bi(TFSI)3_or_BiF3",
+      "formula": "BiF3",
+      "target_phases": [
+        "Li3Bi",
+        "LiF"
+      ],
+      "role": "In-situ Zintl Li3Bi + 3 LiF nanocomposite"
+    },
+    {
+      "id": "YCl3_or_InCl3",
+      "formula": "YCl3",
+      "target_phases": [
+        "Li3YCl6",
+        "LiCl",
+        "Li9N2Cl3"
+      ]
+    }
+  ],
+  "oxygen_free_nitrogen_and_halide_reagents": [
+    {
+      "id": "N2_gas",
+      "formula": "N2",
+      "target_phases": [
+        "Li3N",
+        "LiMgN"
+      ],
+      "byproducts": []
+    },
+    {
+      "id": "NF3_gas",
+      "formula": "NF3",
+      "target_phases": [
+        "LiF",
+        "Li3N"
+      ],
+      "byproducts": [],
+      "note": "6 Li + NF3 -> 3 LiF + Li3N (exact 3:1 molar, ZERO Li2O!)"
+    },
+    {
+      "id": "LiHMDS",
+      "formula": "LiN(Si(CH3)3)2",
+      "target_phases": [
+        "Li3N",
+        "Li9N2Cl3"
+      ],
+      "byproducts": [
+        "HN(SiMe3)2_soluble"
+      ],
+      "note": "Oxygen-free liquid-phase N3- precursor"
+    },
+    {
+      "id": "TMS_N3",
+      "formula": "C3H9N3Si",
+      "target_phases": [
+        "Li3N"
+      ],
+      "byproducts": [
+        "N2_gas"
+      ]
+    },
+    {
+      "id": "Mg3N2_precoat",
+      "formula": "Mg3N2",
+      "target_phases": [
+        "LiMgN",
+        "Li3N"
+      ],
+      "note": "Mg3N2 + 3 Li -> 3 LiMgN (or + 6 Li -> 2 Li3N + 3 Mg_alloy)"
+    },
+    {
+      "id": "LiCl_or_SOCl2",
+      "formula": "LiCl",
+      "target_phases": [
+        "Li3OCl",
+        "Li2OHCl",
+        "Li9N2Cl3",
+        "Li5NCl2"
+      ]
+    }
+  ],
+  "phase_rearrangement_reactions_to_screen": [
+    {
+      "id": "PR_01",
+      "equation": "LiOH + LiF -> Li2OHF (or Li2O + LiH/LiF solid solution)",
+      "type": "trace_moisture_upcycling"
+    },
+    {
+      "id": "PR_02",
+      "equation": "LiOH + LiCl -> Li2OHCl",
+      "type": "trace_moisture_upcycling"
+    },
+    {
+      "id": "PR_03",
+      "equation": "Li2O + LiCl -> Li3OCl",
+      "type": "antiperovskite_rearrangement"
+    },
+    {
+      "id": "PR_04",
+      "equation": "Li2O + LiBr -> Li3OBr",
+      "type": "antiperovskite_rearrangement"
+    },
+    {
+      "id": "PR_05",
+      "equation": "2 Li3N + 3 LiCl -> Li9N2Cl3",
+      "type": "nitridohalide_stabilization"
+    },
+    {
+      "id": "PR_06",
+      "equation": "Li3N + 2 LiCl -> Li5NCl2",
+      "type": "nitridohalide_stabilization"
+    },
+    {
+      "id": "PR_07",
+      "equation": "Li3N + 3 LiBr -> Li6NBr3",
+      "type": "nitridohalide_stabilization"
+    },
+    {
+      "id": "PR_08",
+      "equation": "Mg3N2 + 3 Li -> 3 LiMgN",
+      "type": "electropositive_ternary_nitride"
+    },
+    {
+      "id": "PR_09",
+      "equation": "AlN + 3 Li -> Li3N + Al (vs Li3AlN2 stability)",
+      "type": "ternary_nitride_competition"
+    },
+    {
+      "id": "PR_10",
+      "equation": "LiPO2F2 + 2 Li -> Li2PO3F + LiF (coupled with trace O/carbonate)",
+      "type": "fluorophosphate_in_situ"
+    },
+    {
+      "id": "PR_11",
+      "equation": "LiDFOB + 4 Li -> 2 LiF + Li3BO3 + C-species",
+      "type": "borate_fluoride_dual_phase"
+    },
+    {
+      "id": "PR_12",
+      "equation": "BiF3 + 6 Li -> Li3Bi + 3 LiF",
+      "type": "zintl_halide_self_partition"
+    },
+    {
+      "id": "PR_13",
+      "equation": "La(NO3)3 + 3 LiFSI + Li -> LaF3 + Li3N + Li2SO4/Li2O",
+      "type": "non_reducible_rare_earth_fluoride"
+    },
+    {
+      "id": "PR_14",
+      "equation": "NF3 + 6 Li -> 3 LiF + Li3N (zero-oxide 75:25 molar = 59:41 vol% composite!)",
+      "type": "oxide_free_gas_solid"
+    },
+    {
+      "id": "PR_15",
+      "equation": "Li2S + AgF -> LiF + AgLiS / Ag2S (Mi et al. Nature benchmark)",
+      "type": "silver_chalcogenide_substitution"
+    },
+    {
+      "id": "PR_16",
+      "equation": "Ph2Se2 + 2 Li -> 2 PhSeLi -> Li2Se + biphenyl",
+      "type": "ductile_selenide_channel"
+    }
+  ]
+}
