@@ -1,0 +1,25 @@
+data_Li6NCl3_mp34038
+_cell_length_a    3.739531
+_cell_length_b    3.739531
+_cell_length_c    13.528907
+_cell_angle_alpha 81.418637
+_cell_angle_beta  81.418637
+_cell_angle_gamma 60.063109
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.651674 0.651674 0.967576
+ Li2 Li 0.031065 0.031065 0.838427
+ Li3 Li 0.925088 0.925088 0.128526
+ Li4 Li 0.766407 0.766407 0.585072
+ Li5 Li 0.517924 0.517924 0.334682
+ Li6 Li 0.307155 0.307155 0.997611
+ N1 N 0.977308 0.977308 0.987922
+ Cl1 Cl 0.726411 0.726411 0.756797
+ Cl2 Cl 0.461737 0.461737 0.506117
+ Cl3 Cl 0.214488 0.214488 0.252271

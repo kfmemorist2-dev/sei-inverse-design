@@ -1,0 +1,19 @@
+data_LiAl_mp1067_Zintl_alloy
+_cell_length_a    4.471006
+_cell_length_b    4.471007
+_cell_length_c    4.475069
+_cell_angle_alpha 119.969994
+_cell_angle_beta  119.969983
+_cell_angle_gamma 89.999996
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.375000 0.625000 0.750000
+ Li2 Li 0.625000 0.375000 0.250000
+ Al1 Al 0.875000 0.125000 0.750000
+ Al2 Al 0.125000 0.875000 0.250000

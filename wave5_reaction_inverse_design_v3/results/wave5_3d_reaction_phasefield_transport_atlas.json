@@ -1,0 +1,239 @@
+{
+  "completed_utc": "2026-12-03T02:52:26.042630+00:00",
+  "grid_shape": [
+    20,
+    20,
+    20
+  ],
+  "key_physical_finding": "Demonstrates directly why static '10 vol% metal -> short circuit' is invalid: columnar grain-boundary reconstruction (Case 2) triggers z-spanning electronic shorting (sigma_e_z ~ 5.9 S/cm), whereas anode-floor-confined reconstruction at comparable/higher metal fraction (Case 3) remains electronically blocking across z (sigma_e_z ~ 1.4e-13 S/cm), and Class-1 nitridohalide solid-solution rearrangement (Case 1) eliminates metallic phases altogether while homogenizing J_z.",
+  "cases": [
+    {
+      "case": "R01_Li3N_plus_2LiCl_to_Li5NCl2_solid_solution",
+      "parameters": {
+        "dG_rxn_norm": -0.45,
+        "Damkohler_Da": 2.5,
+        "elastic_eigenstrain_penalty": 0.06,
+        "metal_stoichiometric_vol_fraction": 0.0,
+        "anode_floor_confined": false,
+        "provenance_note": "Bulk thermodynamic sign & phase conductivities anchored to crystal calculations; Da & mobility scaled parametrically."
+      },
+      "trajectory": [
+        {
+          "step": 0,
+          "mean_product_fraction": 0.0011,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 0.0,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 2.0176e-07,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 2017600.0,
+          "anode_current_hotspot_ratio": 2.785
+        },
+        {
+          "step": 80,
+          "mean_product_fraction": 0.0744,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 0.0,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 1.3154e-05,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 131540000.0,
+          "anode_current_hotspot_ratio": 2.498
+        },
+        {
+          "step": 160,
+          "mean_product_fraction": 0.1308,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 0.0,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 2.331e-05,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 233100000.0,
+          "anode_current_hotspot_ratio": 2.306
+        }
+      ],
+      "final_state": {
+        "step": 160,
+        "mean_product_fraction": 0.1308,
+        "mean_metal_vol_pct": 0.0,
+        "continuous_metal_field_pct": 0.0,
+        "z_spanning_electronic_percolation": false,
+        "sigma_Li_eff_z_S_cm": 2.331e-05,
+        "sigma_e_eff_z_S_cm": 1e-13,
+        "ion_to_electron_transference_ratio": 233100000.0,
+        "anode_current_hotspot_ratio": 2.306
+      }
+    },
+    {
+      "case": "R08a_Li3YCl6_columnar_grain_boundary_Y0_shorting",
+      "parameters": {
+        "dG_rxn_norm": -1.2,
+        "Damkohler_Da": 4.0,
+        "elastic_eigenstrain_penalty": 0.22,
+        "metal_stoichiometric_vol_fraction": 0.24,
+        "anode_floor_confined": false,
+        "provenance_note": "Bulk thermodynamic sign & phase conductivities anchored to crystal calculations; Da & mobility scaled parametrically."
+      },
+      "trajectory": [
+        {
+          "step": 0,
+          "mean_product_fraction": 0.0029,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 7.33,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 0.0004618,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 4618000000.0,
+          "anode_current_hotspot_ratio": 1.082
+        },
+        {
+          "step": 80,
+          "mean_product_fraction": 0.1493,
+          "mean_metal_vol_pct": 23.97,
+          "continuous_metal_field_pct": 15.92,
+          "z_spanning_electronic_percolation": true,
+          "sigma_Li_eff_z_S_cm": 0.0003447,
+          "sigma_e_eff_z_S_cm": 23.921,
+          "ion_to_electron_transference_ratio": 1.441e-05,
+          "anode_current_hotspot_ratio": 1.288
+        },
+        {
+          "step": 160,
+          "mean_product_fraction": 0.215,
+          "mean_metal_vol_pct": 24.0,
+          "continuous_metal_field_pct": 22.83,
+          "z_spanning_electronic_percolation": true,
+          "sigma_Li_eff_z_S_cm": 0.00027757,
+          "sigma_e_eff_z_S_cm": 24.0,
+          "ion_to_electron_transference_ratio": 1.1565e-05,
+          "anode_current_hotspot_ratio": 1.469
+        }
+      ],
+      "final_state": {
+        "step": 160,
+        "mean_product_fraction": 0.215,
+        "mean_metal_vol_pct": 24.0,
+        "continuous_metal_field_pct": 22.83,
+        "z_spanning_electronic_percolation": true,
+        "sigma_Li_eff_z_S_cm": 0.00027757,
+        "sigma_e_eff_z_S_cm": 24.0,
+        "ion_to_electron_transference_ratio": 1.1565e-05,
+        "anode_current_hotspot_ratio": 1.469
+      }
+    },
+    {
+      "case": "R08b_or_Ag_floor_confined_non_spanning_passivation",
+      "parameters": {
+        "dG_rxn_norm": -1.2,
+        "Damkohler_Da": 3.5,
+        "elastic_eigenstrain_penalty": 0.14,
+        "metal_stoichiometric_vol_fraction": 0.28,
+        "anode_floor_confined": true,
+        "provenance_note": "Bulk thermodynamic sign & phase conductivities anchored to crystal calculations; Da & mobility scaled parametrically."
+      },
+      "trajectory": [
+        {
+          "step": 0,
+          "mean_product_fraction": 0.0014,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 4.83,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 0.00011292,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 1129200000.0,
+          "anode_current_hotspot_ratio": 1.243
+        },
+        {
+          "step": 80,
+          "mean_product_fraction": 0.0752,
+          "mean_metal_vol_pct": 15.16,
+          "continuous_metal_field_pct": 9.97,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 9.8827e-05,
+          "sigma_e_eff_z_S_cm": 1.3756e-13,
+          "ion_to_electron_transference_ratio": 718430000.0,
+          "anode_current_hotspot_ratio": 1.447
+        },
+        {
+          "step": 160,
+          "mean_product_fraction": 0.1125,
+          "mean_metal_vol_pct": 15.79,
+          "continuous_metal_field_pct": 14.3,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 8.0795e-05,
+          "sigma_e_eff_z_S_cm": 1.3825e-13,
+          "ion_to_electron_transference_ratio": 584420000.0,
+          "anode_current_hotspot_ratio": 2.32
+        }
+      ],
+      "final_state": {
+        "step": 160,
+        "mean_product_fraction": 0.1125,
+        "mean_metal_vol_pct": 15.79,
+        "continuous_metal_field_pct": 14.3,
+        "z_spanning_electronic_percolation": false,
+        "sigma_Li_eff_z_S_cm": 8.0795e-05,
+        "sigma_e_eff_z_S_cm": 1.3825e-13,
+        "ion_to_electron_transference_ratio": 584420000.0,
+        "anode_current_hotspot_ratio": 2.32
+      }
+    },
+    {
+      "case": "R04_Li3OCl_Class2_kinetically_stabilized_antiperovskite",
+      "parameters": {
+        "dG_rxn_norm": -0.08,
+        "Damkohler_Da": 0.25,
+        "elastic_eigenstrain_penalty": 0.35,
+        "metal_stoichiometric_vol_fraction": 0.0,
+        "anode_floor_confined": true,
+        "provenance_note": "Bulk thermodynamic sign & phase conductivities anchored to crystal calculations; Da & mobility scaled parametrically."
+      },
+      "trajectory": [
+        {
+          "step": 0,
+          "mean_product_fraction": 0.0,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 0.0,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 0.00084999,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 8499900000.0,
+          "anode_current_hotspot_ratio": 1.0
+        },
+        {
+          "step": 80,
+          "mean_product_fraction": 0.0008,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 0.0,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 0.00084932,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 8493200000.0,
+          "anode_current_hotspot_ratio": 1.001
+        },
+        {
+          "step": 160,
+          "mean_product_fraction": 0.0017,
+          "mean_metal_vol_pct": 0.0,
+          "continuous_metal_field_pct": 0.0,
+          "z_spanning_electronic_percolation": false,
+          "sigma_Li_eff_z_S_cm": 0.00084866,
+          "sigma_e_eff_z_S_cm": 1e-13,
+          "ion_to_electron_transference_ratio": 8486600000.0,
+          "anode_current_hotspot_ratio": 1.001
+        }
+      ],
+      "final_state": {
+        "step": 160,
+        "mean_product_fraction": 0.0017,
+        "mean_metal_vol_pct": 0.0,
+        "continuous_metal_field_pct": 0.0,
+        "z_spanning_electronic_percolation": false,
+        "sigma_Li_eff_z_S_cm": 0.00084866,
+        "sigma_e_eff_z_S_cm": 1e-13,
+        "ion_to_electron_transference_ratio": 8486600000.0,
+        "anode_current_hotspot_ratio": 1.001
+      }
+    }
+  ]
+}

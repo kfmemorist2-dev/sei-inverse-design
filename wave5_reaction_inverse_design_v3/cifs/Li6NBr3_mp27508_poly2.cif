@@ -1,0 +1,25 @@
+data_Li6NBr3_mp27508_poly2
+_cell_length_a    6.395515
+_cell_length_b    6.395515
+_cell_length_c    6.395515
+_cell_angle_alpha 60.000000
+_cell_angle_beta  60.000000
+_cell_angle_gamma 60.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.712453 0.712453 0.287547
+ Li2 Li 0.712453 0.287547 0.712453
+ Li3 Li 0.287547 0.712453 0.287547
+ Li4 Li 0.712453 0.287547 0.287547
+ Li5 Li 0.287547 0.287547 0.712453
+ Li6 Li 0.287547 0.712453 0.712453
+ Br1 Br 0.250000 0.250000 0.250000
+ Br2 Br 0.750000 0.750000 0.750000
+ Br3 Br 0.000000 0.000000 0.000000
+ N1 N 0.500000 0.500000 0.500000

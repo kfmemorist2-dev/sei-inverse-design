@@ -158,6 +158,13 @@ See [`discovery_68formulas_v4/`](discovery_68formulas_v4/) and [`STAGE_A_68FORMU
 python -c "import json; d=json.load(open('discovery_68formulas_v4/results/stageA_68formulas_complete_atlas.json', encoding='utf-8')); print('Born-stable:', d['born_stable_count'], '| 0V-stable vs Li0:', d['thermodynamically_0V_stable_count'])"
 ```
 
+### Step 7 — Explore the Wave 5 Reaction-Directed Inverse Design Database (`170` Formulas), Open Grand-Potential Diagrams & Coupled 3D Phase-Field Ion–Electron Percolation
+See [`wave5_reaction_inverse_design_v3/`](wave5_reaction_inverse_design_v3/) and [`WAVE5_REACTION_INVERSE_DESIGN_REPORT_V3.md`](wave5_reaction_inverse_design_v3/WAVE5_REACTION_INVERSE_DESIGN_REPORT_V3.md) for the Wave 5 V3 expanded database (`170` deduplicated chemical formulas, `41` prioritized first-batch candidates across `Li–N–Cl`, `Li–N–Br`, `Li–M–N`, `Li–S–N`, chalcogenides, antiperovskites, and reconstructive probes, `16` stoichiometrically audited reactions with `14/16` pass, direct SQLite `6+2+28=36` polymorph audit, continuous `0.0 -> 4.0 V` Li-open grand-potential convex hulls $\Phi(\mu_{\mathrm{Li}})$, 3-Class admission taxonomy, coupled 3D reaction–diffusion phase-field dual ion–electron percolation solver, `P40` VASP Job `609` staging, and `main_server_deferred_dft_queue_v5.json`):
+```bash
+python wave5_reaction_inverse_design_v3/audit_wave5_database_v3.py
+python wave5_reaction_inverse_design_v3/wave5_reaction_phasefield_3d.py
+```
+
 ---
 
 ## 6. VASP Pseudopotential (`POTCAR`) Compliance & Reproducibility Policy

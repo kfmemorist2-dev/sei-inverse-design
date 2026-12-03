@@ -1,0 +1,29 @@
+data_Li10N3Br_mp28989
+_cell_length_a    7.361880
+_cell_length_b    7.361879
+_cell_length_c    3.850963
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 120.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.779096 0.558192 0.000000
+ Li2 Li 0.441808 0.220904 0.000000
+ Li3 Li 0.779096 0.220904 0.000000
+ Li4 Li 0.167455 0.334909 0.000000
+ Li5 Li 0.492201 0.507799 0.500000
+ Li6 Li 0.015599 0.507799 0.500000
+ Li7 Li 0.492201 0.984401 0.500000
+ Li8 Li 0.333333 0.666667 0.000000
+ Li9 Li 0.167455 0.832545 0.000000
+ Li10 Li 0.665091 0.832545 0.000000
+ Br1 Br 0.000000 0.000000 0.500000
+ N1 N 0.491383 0.508617 0.000000
+ N2 N 0.491383 0.982763 0.000000
+ N3 N 0.017237 0.508617 0.000000

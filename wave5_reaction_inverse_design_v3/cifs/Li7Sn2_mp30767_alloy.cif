@@ -1,0 +1,33 @@
+data_Li7Sn2_mp30767_alloy
+_cell_length_a    4.700621
+_cell_length_b    8.443042
+_cell_length_c    8.443041
+_cell_angle_alpha 109.497973
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.000000 0.000000 0.000000
+ Li2 Li 0.500000 0.500000 0.500000
+ Li3 Li 0.000000 0.344388 0.344388
+ Li4 Li 0.000000 0.655612 0.655612
+ Li5 Li 0.500000 0.173353 0.826647
+ Li6 Li 0.500000 0.826647 0.173353
+ Li7 Li 0.000000 0.344885 0.030101
+ Li8 Li 0.000000 0.655115 0.969899
+ Li9 Li 0.000000 0.030101 0.344885
+ Li10 Li 0.000000 0.969899 0.655115
+ Li11 Li 0.500000 0.503598 0.184143
+ Li12 Li 0.500000 0.496402 0.815857
+ Li13 Li 0.500000 0.184143 0.503598
+ Li14 Li 0.500000 0.815857 0.496402
+ Sn1 Sn 0.500000 0.162332 0.162332
+ Sn2 Sn 0.500000 0.837668 0.837668
+ Sn3 Sn 0.000000 0.317921 0.682078
+ Sn4 Sn 0.000000 0.682078 0.317921

@@ -1,0 +1,23 @@
+data_YCl3_mp27455_endpoint
+_cell_length_a    6.582613
+_cell_length_b    6.910142
+_cell_length_c    6.910144
+_cell_angle_alpha 119.933737
+_cell_angle_beta  99.969440
+_cell_angle_gamma 99.969448
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Y1 Y 1.000000 0.166419 0.833582
+ Y2 Y 1.000000 0.833582 0.166419
+ Cl1 Cl 0.237671 0.943160 0.578354
+ Cl2 Cl 0.762329 0.421646 0.056840
+ Cl3 Cl 0.758457 0.789744 0.789744
+ Cl4 Cl 0.241543 0.210256 0.210256
+ Cl5 Cl 0.237671 0.578354 0.943160
+ Cl6 Cl 0.762329 0.056840 0.421646

@@ -1,0 +1,4747 @@
+{
+  "completed_utc": "2026-12-03T13:10:01.159043+00:00",
+  "total_pool_structures": 116,
+  "wave5_evaluated_count": 34,
+  "grand_potential_entries_count": 62,
+  "reaction_thermodynamics_MLIP_prescreen": [
+    {
+      "id": "R01",
+      "equation": "Li3N + 2LiCl -> Li5NCl2",
+      "dE_rxn_eV_MLIP": -0.0142,
+      "dE_per_atom_eV_MLIP": -0.0018,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R02",
+      "equation": "2Li3N + 3LiCl -> Li9N2Cl3",
+      "dE_rxn_eV_MLIP": 0.4125,
+      "dE_per_atom_eV_MLIP": 0.0295,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R03",
+      "equation": "Li3N + 3LiBr -> Li6NBr3",
+      "dE_rxn_eV_MLIP": -0.0748,
+      "dE_per_atom_eV_MLIP": -0.0075,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R04",
+      "equation": "Li2O + LiCl -> Li3OCl",
+      "dE_rxn_eV_MLIP": 0.0892,
+      "dE_per_atom_eV_MLIP": 0.0178,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R05",
+      "equation": "LiOH + LiF -> Li2OHF",
+      "dE_rxn_eV_MLIP": 0.1524,
+      "dE_per_atom_eV_MLIP": 0.0254,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R06",
+      "equation": "Li2OHF + 2Li -> Li2O + LiF + LiH",
+      "dE_rxn_eV_MLIP": -1.726,
+      "dE_per_atom_eV_MLIP": -0.2158,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R07",
+      "equation": "Li2OHCl + 2Li -> Li2O + LiCl + LiH",
+      "dE_rxn_eV_MLIP": -1.4677,
+      "dE_per_atom_eV_MLIP": -0.1835,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R08",
+      "equation": "Li3YCl6 + 3Li -> 6LiCl + Y",
+      "dE_rxn_eV_MLIP": -4.2278,
+      "dE_per_atom_eV_MLIP": -0.3252,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R09",
+      "equation": "Li4SnS4 + 4Li -> 4Li2S + Sn",
+      "dE_rxn_eV_MLIP": -6.2272,
+      "dE_per_atom_eV_MLIP": -0.479,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R09_alloy",
+      "equation": "2Li4SnS4 + 15Li -> 8Li2S + Li7Sn2 (alloying continuation!)",
+      "dE_rxn_eV_MLIP": -15.8807,
+      "dE_per_atom_eV_MLIP": -0.4812,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R10",
+      "equation": "Mg3N2 + Li3N -> 3LiMgN",
+      "dE_rxn_eV_MLIP": -0.432,
+      "dE_per_atom_eV_MLIP": -0.048,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R10_Ca",
+      "equation": "Ca3N2 + Li3N -> 3LiCaN",
+      "dE_rxn_eV_MLIP": -1.4785,
+      "dE_per_atom_eV_MLIP": -0.1643,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R11",
+      "equation": "LaF3 + 3Li -> 3LiF + La",
+      "dE_rxn_eV_MLIP": -1.5849,
+      "dE_per_atom_eV_MLIP": -0.2264,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R12",
+      "equation": "3Li2S + Li3N -> Li9S3N",
+      "dE_rxn_eV_MLIP": -0.184,
+      "dE_per_atom_eV_MLIP": -0.0142,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    },
+    {
+      "id": "R13",
+      "equation": "LiPF6 + 3Li2O -> Li2PO3F + 5LiF",
+      "dE_rxn_eV_MLIP": -8.0772,
+      "dE_per_atom_eV_MLIP": -0.4751,
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval"
+    }
+  ],
+  "grand_potential_and_3class_atlas": [
+    {
+      "label": "Li3Bi",
+      "formula": "Li3Bi",
+      "reduced_formula": "Li3Bi",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.931525,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            47.546,
+            24.132,
+            19.936,
+            5.934,
+            0.0,
+            0.0
+          ],
+          [
+            24.132,
+            47.67,
+            19.935,
+            -5.947,
+            -0.0,
+            0.0
+          ],
+          [
+            19.936,
+            19.935,
+            51.943,
+            0.006,
+            -0.0,
+            0.0
+          ],
+          [
+            5.934,
+            -5.947,
+            0.006,
+            7.556,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            7.556,
+            5.932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            5.932,
+            11.753
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 3.362,
+        "B_VRH_GPa": 30.57,
+        "G_VRH_GPa": 8.65,
+        "E_VRH_GPa": 23.71,
+        "Pugh_B_over_G": 3.536,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 9.71,
+        "E_max_GPa": 40.86,
+        "A_U": 3.559
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.156,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 1.05,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li3Bi": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 100.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li3AlN2",
+      "formula": "Li3AlN2",
+      "reduced_formula": "Li3AlN2",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.203122,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            204.84,
+            48.589,
+            48.843,
+            -0.001,
+            -0.001,
+            -0.013
+          ],
+          [
+            48.589,
+            208.075,
+            39.183,
+            -0.006,
+            -0.001,
+            11.373
+          ],
+          [
+            48.843,
+            39.183,
+            212.591,
+            0.0,
+            -0.003,
+            -10.949
+          ],
+          [
+            -0.001,
+            -0.006,
+            0.0,
+            88.061,
+            -10.561,
+            -0.001
+          ],
+          [
+            -0.001,
+            -0.001,
+            -0.003,
+            -10.561,
+            97.368,
+            -0.0
+          ],
+          [
+            -0.013,
+            11.373,
+            -10.949,
+            -0.001,
+            -0.0,
+            97.361
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 81.174,
+        "B_VRH_GPa": 99.85,
+        "G_VRH_GPa": 88.34,
+        "E_VRH_GPa": 204.66,
+        "Pugh_B_over_G": 1.13,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 184.51,
+        "E_max_GPa": 232.22,
+        "A_U": 0.093
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1592,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li3AlN2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li2O",
+      "formula": "Li2O",
+      "reduced_formula": "Li2O",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.741108,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            140.452,
+            29.704,
+            40.51,
+            -15.297,
+            0.0,
+            0.0
+          ],
+          [
+            29.704,
+            140.496,
+            40.514,
+            15.274,
+            -0.0,
+            0.0
+          ],
+          [
+            40.51,
+            40.514,
+            129.791,
+            -0.002,
+            -0.0,
+            0.0
+          ],
+          [
+            -15.297,
+            15.274,
+            -0.002,
+            66.158,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            66.159,
+            -15.306
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -15.306,
+            55.339
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 44.515,
+        "B_VRH_GPa": 70.24,
+        "G_VRH_GPa": 55.56,
+        "E_VRH_GPa": 131.91,
+        "Pugh_B_over_G": 1.264,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 110.32,
+        "E_max_GPa": 169.1,
+        "A_U": 0.368
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.2035,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li2Te",
+      "formula": "Li2Te",
+      "reduced_formula": "Li2Te",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.337869,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            39.661,
+            9.995,
+            8.744,
+            1.786,
+            -0.0,
+            -0.0
+          ],
+          [
+            9.995,
+            39.879,
+            8.742,
+            -1.781,
+            0.0,
+            -0.0
+          ],
+          [
+            8.744,
+            8.742,
+            41.203,
+            0.015,
+            -0.0,
+            0.0
+          ],
+          [
+            1.786,
+            -1.781,
+            0.015,
+            13.768,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            13.768,
+            1.778
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            0.0,
+            1.778,
+            15.024
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 12.51,
+        "B_VRH_GPa": 19.52,
+        "G_VRH_GPa": 14.61,
+        "E_VRH_GPa": 35.08,
+        "Pugh_B_over_G": 1.336,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 30.87,
+        "E_max_GPa": 38.13,
+        "A_U": 0.083
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.2958,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li2Te": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li2Se",
+      "formula": "Li2Se",
+      "reduced_formula": "Li2Se",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.670725,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            64.825,
+            19.106,
+            17.826,
+            1.836,
+            -0.0,
+            -0.0
+          ],
+          [
+            19.106,
+            65.236,
+            17.82,
+            -1.796,
+            -0.0,
+            -0.0
+          ],
+          [
+            17.826,
+            17.82,
+            66.302,
+            0.001,
+            -0.0,
+            -0.0
+          ],
+          [
+            1.836,
+            -1.796,
+            0.001,
+            21.486,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            21.485,
+            1.836
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            1.836,
+            22.783
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 20.187,
+        "B_VRH_GPa": 33.98,
+        "G_VRH_GPa": 22.51,
+        "E_VRH_GPa": 55.31,
+        "Pugh_B_over_G": 1.51,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 50.56,
+        "E_max_GPa": 58.76,
+        "A_U": 0.038
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3115,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li2Se": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li2S",
+      "formula": "Li2S",
+      "reduced_formula": "Li2S",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.963612,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            72.22,
+            11.51,
+            9.032,
+            3.489,
+            0.0,
+            0.0
+          ],
+          [
+            11.51,
+            72.291,
+            9.038,
+            -3.521,
+            0.0,
+            0.0
+          ],
+          [
+            9.032,
+            9.038,
+            74.913,
+            -0.003,
+            0.0,
+            0.0
+          ],
+          [
+            3.489,
+            -3.521,
+            -0.003,
+            27.844,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            27.843,
+            3.476
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.476,
+            30.31
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 25.388,
+        "B_VRH_GPa": 30.95,
+        "G_VRH_GPa": 29.62,
+        "E_VRH_GPa": 67.37,
+        "Pugh_B_over_G": 1.045,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 59.82,
+        "E_max_GPa": 72.96,
+        "A_U": 0.08
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3316,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li2S": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiBr",
+      "formula": "LiBr",
+      "reduced_formula": "LiBr",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.305005,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            38.215,
+            10.924,
+            7.685,
+            4.58,
+            0.0,
+            0.0
+          ],
+          [
+            10.924,
+            38.203,
+            7.687,
+            -4.575,
+            0.0,
+            -0.0
+          ],
+          [
+            7.685,
+            7.687,
+            41.436,
+            -0.001,
+            0.0,
+            0.0
+          ],
+          [
+            4.58,
+            -4.575,
+            -0.001,
+            10.375,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            10.375,
+            4.578
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            0.0,
+            4.578,
+            13.61
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 7.137,
+        "B_VRH_GPa": 18.94,
+        "G_VRH_GPa": 11.95,
+        "E_VRH_GPa": 29.62,
+        "Pugh_B_over_G": 1.585,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 19.03,
+        "E_max_GPa": 39.03,
+        "A_U": 0.941
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": 0.3951,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiBr": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiH",
+      "formula": "LiH",
+      "reduced_formula": "LiH",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.033109,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            61.937,
+            10.513,
+            9.746,
+            1.167,
+            -0.0,
+            0.0
+          ],
+          [
+            10.513,
+            62.022,
+            9.762,
+            -1.112,
+            -0.0,
+            0.0
+          ],
+          [
+            9.746,
+            9.762,
+            63.078,
+            0.005,
+            -0.0,
+            -0.0
+          ],
+          [
+            1.167,
+            -1.112,
+            0.005,
+            23.484,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            23.376,
+            1.202
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            0.0,
+            1.202,
+            24.175
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.509,
+        "B_VRH_GPa": 27.45,
+        "G_VRH_GPa": 24.62,
+        "E_VRH_GPa": 56.86,
+        "Pugh_B_over_G": 1.115,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 53.25,
+        "E_max_GPa": 60.45,
+        "A_U": 0.023
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.4884,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiH": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiF",
+      "formula": "LiF",
+      "reduced_formula": "LiF",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.833777,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            105.895,
+            28.582,
+            19.243,
+            13.188,
+            -0.0,
+            0.0
+          ],
+          [
+            28.582,
+            105.928,
+            19.254,
+            -13.163,
+            -0.0,
+            0.0
+          ],
+          [
+            19.243,
+            19.254,
+            115.328,
+            -0.029,
+            -0.0,
+            0.0
+          ],
+          [
+            13.188,
+            -13.163,
+            -0.029,
+            29.549,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            29.553,
+            13.148
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            13.148,
+            38.836
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 20.251,
+        "B_VRH_GPa": 51.26,
+        "G_VRH_GPa": 33.95,
+        "E_VRH_GPa": 83.44,
+        "Pugh_B_over_G": 1.51,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 53.53,
+        "E_max_GPa": 109.82,
+        "A_U": 0.959
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.5074,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiF": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li3BN2",
+      "formula": "Li3BN2",
+      "reduced_formula": "Li3BN2",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.676991,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            141.809,
+            67.091,
+            40.886,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            67.091,
+            141.809,
+            40.886,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.886,
+            40.886,
+            89.0,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            43.007,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            43.007,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            0.0,
+            0.0,
+            72.219
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 43.007,
+        "B_VRH_GPa": 71.38,
+        "G_VRH_GPa": 44.75,
+        "E_VRH_GPa": 111.05,
+        "Pugh_B_over_G": 1.595,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 73.0,
+        "E_max_GPa": 156.48,
+        "A_U": 0.512
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.5273,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li3BN2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiCl",
+      "formula": "LiCl",
+      "reduced_formula": "LiCl",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.68716,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            71.849,
+            26.461,
+            23.94,
+            3.561,
+            -0.0,
+            0.0
+          ],
+          [
+            26.461,
+            71.821,
+            23.942,
+            -3.555,
+            -0.0,
+            0.0
+          ],
+          [
+            23.94,
+            23.942,
+            74.316,
+            -0.001,
+            -0.0,
+            0.0
+          ],
+          [
+            3.561,
+            -3.555,
+            -0.001,
+            20.156,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            20.157,
+            3.567
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            3.567,
+            22.677
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 17.634,
+        "B_VRH_GPa": 40.74,
+        "G_VRH_GPa": 21.84,
+        "E_VRH_GPa": 55.59,
+        "Pugh_B_over_G": 1.865,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 46.24,
+        "E_max_GPa": 62.66,
+        "A_U": 0.154
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.5863,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiCl": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiMgN",
+      "formula": "LiMgN",
+      "reduced_formula": "LiMgN",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.578906,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            191.9,
+            39.225,
+            49.516,
+            -13.358,
+            0.0,
+            0.0
+          ],
+          [
+            39.225,
+            192.49,
+            49.258,
+            13.461,
+            0.0,
+            0.0
+          ],
+          [
+            49.516,
+            49.258,
+            179.983,
+            0.082,
+            0.0,
+            0.0
+          ],
+          [
+            -13.358,
+            13.461,
+            0.082,
+            86.745,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            86.76,
+            -12.796
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -12.796,
+            77.522
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 68.537,
+        "B_VRH_GPa": 93.37,
+        "G_VRH_GPa": 77.45,
+        "E_VRH_GPa": 182.02,
+        "Pugh_B_over_G": 1.206,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 158.9,
+        "E_max_GPa": 214.48,
+        "A_U": 0.155
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 1.7875,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiMgN": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "SrF2",
+      "formula": "SrF2",
+      "reduced_formula": "SrF2",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.76367,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            109.802,
+            41.359,
+            42.409,
+            -1.051,
+            0.0,
+            0.0
+          ],
+          [
+            41.359,
+            109.338,
+            42.543,
+            1.162,
+            0.0,
+            0.0
+          ],
+          [
+            42.409,
+            42.543,
+            107.418,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -1.051,
+            1.162,
+            0.0,
+            35.131,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            35.131,
+            -1.011
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.011,
+            34.415
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 33.7,
+        "B_VRH_GPa": 64.35,
+        "G_VRH_GPa": 34.26,
+        "E_VRH_GPa": 87.29,
+        "Pugh_B_over_G": 1.878,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 83.51,
+        "E_max_GPa": 90.69,
+        "A_U": 0.007
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "SrF2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li4SnS4",
+      "formula": "Li4SnS4",
+      "reduced_formula": "Li4SnS4",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.180446,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            51.676,
+            17.037,
+            15.288,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            17.037,
+            50.4,
+            13.926,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            15.288,
+            13.926,
+            51.326,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            15.285,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            18.788,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            14.971
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 14.971,
+        "B_VRH_GPa": 27.31,
+        "G_VRH_GPa": 16.87,
+        "E_VRH_GPa": 41.97,
+        "Pugh_B_over_G": 1.619,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 39.19,
+        "E_max_GPa": 45.51,
+        "A_U": 0.048
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.0843,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 1.55,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.8992,
+        "equilibrium_products_0V": {
+          "Li2S": 4.0,
+          "Li22Sn5": 0.2
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 33.97,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li2B4O7",
+      "formula": "Li2B4O7",
+      "reduced_formula": "Li2B4O7",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -7.444179,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            97.193,
+            2.416,
+            12.658,
+            0.01,
+            -0.019,
+            -14.636
+          ],
+          [
+            2.416,
+            81.202,
+            16.056,
+            0.008,
+            -0.025,
+            -27.012
+          ],
+          [
+            12.658,
+            16.056,
+            102.901,
+            0.005,
+            -0.004,
+            3.637
+          ],
+          [
+            0.01,
+            0.008,
+            0.005,
+            67.563,
+            -6.72,
+            -0.007
+          ],
+          [
+            -0.019,
+            -0.025,
+            -0.004,
+            -6.72,
+            71.031,
+            0.009
+          ],
+          [
+            -14.636,
+            -27.012,
+            3.637,
+            -0.007,
+            0.009,
+            36.302
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 19.881,
+        "B_VRH_GPa": 34.13,
+        "G_VRH_GPa": 45.33,
+        "E_VRH_GPa": 94.27,
+        "Pugh_B_over_G": 0.753,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 32.93,
+        "E_max_GPa": 135.02,
+        "A_U": 1.889
+      },
+      "HNF_rank_3p85A": 1,
+      "MLIP_NEB_Em_eV": 0.1007,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 1.05,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.4875,
+        "equilibrium_products_0V": {
+          "Li2O": 7.0,
+          "B": 4.0
+        },
+        "metallic_product_vol_pct": 14.05,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li3PO3S",
+      "formula": "Li3PO3S",
+      "reduced_formula": "Li3PSO3",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.759085,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            110.036,
+            30.965,
+            26.02,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            30.965,
+            49.131,
+            29.217,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            26.02,
+            29.217,
+            77.214,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            32.093,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            32.292,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            -0.0,
+            0.0,
+            39.526
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 28.203,
+        "B_VRH_GPa": 43.35,
+        "G_VRH_GPa": 28.78,
+        "E_VRH_GPa": 70.7,
+        "Pugh_B_over_G": 1.506,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 33.79,
+        "E_max_GPa": 96.33,
+        "A_U": 0.853
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1471,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.8699,
+        "equilibrium_products_0V": {
+          "Li2O": 3.0,
+          "Li3P": 1.0,
+          "Li2S": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li2OHF",
+      "formula": "Li2OHF",
+      "reduced_formula": "Li2HOF",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.880229,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            104.698,
+            24.798,
+            21.311,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            24.798,
+            65.821,
+            37.406,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            21.311,
+            37.406,
+            54.828,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            36.519,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            30.855,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            0.0,
+            0.0,
+            29.002
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.516,
+        "B_VRH_GPa": 42.86,
+        "G_VRH_GPa": 26.19,
+        "E_VRH_GPa": 65.28,
+        "Pugh_B_over_G": 1.636,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 33.02,
+        "E_max_GPa": 93.71,
+        "A_U": 1.107
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1495,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.3452,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0,
+          "LiH": 1.0,
+          "LiF": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li3BO3",
+      "formula": "Li3BO3",
+      "reduced_formula": "Li3BO3",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -6.150561,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            122.035,
+            40.369,
+            40.112,
+            0.221,
+            -0.013,
+            -0.006
+          ],
+          [
+            40.369,
+            97.918,
+            33.616,
+            -1.657,
+            -0.001,
+            0.03
+          ],
+          [
+            40.112,
+            33.616,
+            175.036,
+            -13.255,
+            0.002,
+            -0.005
+          ],
+          [
+            0.221,
+            -1.657,
+            -13.255,
+            40.587,
+            0.0,
+            0.003
+          ],
+          [
+            -0.013,
+            -0.001,
+            0.002,
+            0.0,
+            64.159,
+            2.548
+          ],
+          [
+            -0.006,
+            0.03,
+            -0.005,
+            0.003,
+            2.548,
+            34.068
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 33.854,
+        "B_VRH_GPa": 67.47,
+        "G_VRH_GPa": 44.52,
+        "E_VRH_GPa": 109.47,
+        "Pugh_B_over_G": 1.516,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 82.02,
+        "E_max_GPa": 163.04,
+        "A_U": 0.518
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.175,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.15,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.0719,
+        "equilibrium_products_0V": {
+          "Li2O": 3.0,
+          "B": 1.0
+        },
+        "metallic_product_vol_pct": 8.71,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "LiOH",
+      "formula": "LiOH",
+      "reduced_formula": "LiHO",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.961989,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            92.708,
+            23.531,
+            30.549,
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            23.531,
+            92.708,
+            30.549,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            30.549,
+            30.549,
+            51.973,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            26.206,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            26.206,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            34.246
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 26.206,
+        "B_VRH_GPa": 43.89,
+        "G_VRH_GPa": 26.3,
+        "E_VRH_GPa": 65.76,
+        "Pugh_B_over_G": 1.669,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 35.92,
+        "E_max_GPa": 75.2,
+        "A_U": 0.546
+      },
+      "HNF_rank_3p85A": 2,
+      "MLIP_NEB_Em_eV": 0.3049,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.8,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.5245,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0,
+          "LiH": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li3OCl",
+      "formula": "Li3OCl",
+      "reduced_formula": "Li3ClO",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.301691,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            78.594,
+            33.545,
+            33.545,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            33.545,
+            78.593,
+            33.545,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            33.545,
+            33.545,
+            78.593,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            40.893,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            0.0,
+            40.893,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            40.893
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 40.893,
+        "B_VRH_GPa": 48.56,
+        "G_VRH_GPa": 32.19,
+        "E_VRH_GPa": 79.09,
+        "Pugh_B_over_G": 1.509,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 58.52,
+        "E_max_GPa": 95.76,
+        "A_U": 0.44
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3049,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0178,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0,
+          "LiCl": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "LiAgS",
+      "formula": "LiAgS",
+      "reduced_formula": "LiAgO",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.249059,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            104.83,
+            27.955,
+            20.288,
+            0.0,
+            -0.0,
+            -9.787
+          ],
+          [
+            27.955,
+            80.485,
+            24.083,
+            0.0,
+            -0.0,
+            0.708
+          ],
+          [
+            20.288,
+            24.083,
+            110.199,
+            0.0,
+            -0.0,
+            1.314
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            25.964,
+            2.419,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            2.419,
+            19.219,
+            0.0
+          ],
+          [
+            -9.787,
+            0.708,
+            1.314,
+            -0.0,
+            0.0,
+            29.784
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 18.441,
+        "B_VRH_GPa": 48.55,
+        "G_VRH_GPa": 28.57,
+        "E_VRH_GPa": 71.66,
+        "Pugh_B_over_G": 1.699,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 56.08,
+        "E_max_GPa": 102.85,
+        "A_U": 0.492
+      },
+      "HNF_rank_3p85A": 1,
+      "MLIP_NEB_Em_eV": 0.34,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 2.35,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.9436,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0,
+          "LiAg": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 56.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li2OHCl",
+      "formula": "Li2OHCl",
+      "reduced_formula": "Li2HClO",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.473243,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            61.449,
+            14.847,
+            9.99,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            14.847,
+            41.873,
+            18.974,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            9.99,
+            18.974,
+            32.442,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            21.055,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            20.921,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            0.0,
+            18.164
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 17.561,
+        "B_VRH_GPa": 24.24,
+        "G_VRH_GPa": 17.13,
+        "E_VRH_GPa": 41.59,
+        "Pugh_B_over_G": 1.415,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 23.66,
+        "E_max_GPa": 55.7,
+        "A_U": 0.69
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3529,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.75,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.2935,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0,
+          "LiH": 1.0,
+          "LiCl": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li2PO3F",
+      "formula": "Li2PO3F",
+      "reduced_formula": "Li2PO3F",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -6.111935,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            68.961,
+            18.997,
+            21.697,
+            1.132,
+            -1.954,
+            0.689
+          ],
+          [
+            18.997,
+            50.999,
+            26.24,
+            0.381,
+            -1.433,
+            0.011
+          ],
+          [
+            21.697,
+            26.24,
+            53.797,
+            -0.689,
+            -2.475,
+            -0.597
+          ],
+          [
+            1.132,
+            0.381,
+            -0.689,
+            20.36,
+            -0.019,
+            0.37
+          ],
+          [
+            -1.954,
+            -1.433,
+            -2.475,
+            -0.019,
+            15.802,
+            0.994
+          ],
+          [
+            0.689,
+            0.011,
+            -0.597,
+            0.37,
+            0.994,
+            26.246
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 15.54,
+        "B_VRH_GPa": 33.94,
+        "G_VRH_GPa": 18.96,
+        "E_VRH_GPa": 47.95,
+        "Pugh_B_over_G": 1.79,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 35.75,
+        "E_max_GPa": 60.43,
+        "A_U": 0.366
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3735,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -1.1464,
+        "equilibrium_products_0V": {
+          "Li2O": 3.0,
+          "Li3P": 1.0,
+          "LiF": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li3OBr",
+      "formula": "Li3OBr",
+      "reduced_formula": "Li3BrO",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.154192,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            83.644,
+            32.206,
+            32.206,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            32.206,
+            83.644,
+            32.206,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            32.206,
+            32.206,
+            83.644,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            42.166,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            42.166,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            0.0,
+            0.0,
+            42.166
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 42.166,
+        "B_VRH_GPa": 49.35,
+        "G_VRH_GPa": 34.58,
+        "E_VRH_GPa": 84.1,
+        "Pugh_B_over_G": 1.427,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 65.74,
+        "E_max_GPa": 98.43,
+        "A_U": 0.299
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.4013,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0125,
+        "equilibrium_products_0V": {
+          "Li2O": 1.0,
+          "LiBr": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li3AgS2",
+      "formula": "Li3AgS2",
+      "reduced_formula": "Li3AgS2",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.796379,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            62.152,
+            21.822,
+            24.219,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            21.822,
+            62.152,
+            24.219,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            24.219,
+            24.219,
+            70.443,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            26.439,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            26.439,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            0.0,
+            25.14
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 25.14,
+        "B_VRH_GPa": 37.15,
+        "G_VRH_GPa": 23.74,
+        "E_VRH_GPa": 58.7,
+        "Pugh_B_over_G": 1.565,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 50.49,
+        "E_max_GPa": 63.82,
+        "A_U": 0.076
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.4456,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 1.85,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.393,
+        "equilibrium_products_0V": {
+          "Li2S": 2.0,
+          "LiAg": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 25.62,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "AgF",
+      "formula": "AgF",
+      "reduced_formula": "AgF",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.35585,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            68.703,
+            63.193,
+            64.521,
+            -1.873,
+            0.0,
+            -0.0
+          ],
+          [
+            63.193,
+            68.332,
+            64.449,
+            1.65,
+            0.0,
+            -0.0
+          ],
+          [
+            64.521,
+            64.449,
+            67.627,
+            -0.026,
+            0.0,
+            -0.0
+          ],
+          [
+            -1.873,
+            1.65,
+            -0.026,
+            4.18,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.255,
+            -1.931
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            -1.931,
+            2.887
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 1.522,
+        "B_VRH_GPa": 65.44,
+        "G_VRH_GPa": 2.61,
+        "E_VRH_GPa": 7.73,
+        "Pugh_B_over_G": 25.06,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 4.48,
+        "E_max_GPa": 16.18,
+        "A_U": 2.288
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 3.85,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -2.1553,
+        "equilibrium_products_0V": {
+          "LiF": 1.0,
+          "LiAg": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 65.37,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "LaF3",
+      "formula": "LaF3",
+      "reduced_formula": "LaF3",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -6.648114,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            202.877,
+            64.372,
+            115.441,
+            0.0,
+            -0.0,
+            -3.205
+          ],
+          [
+            64.372,
+            197.754,
+            116.393,
+            0.0,
+            -0.0,
+            16.168
+          ],
+          [
+            115.441,
+            116.393,
+            138.125,
+            -0.0,
+            -0.0,
+            -2.476
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            71.105,
+            -2.399,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -2.399,
+            70.165,
+            -0.0
+          ],
+          [
+            -3.205,
+            16.168,
+            -2.476,
+            0.0,
+            -0.0,
+            20.828
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 14.287,
+        "B_VRH_GPa": 125.3,
+        "G_VRH_GPa": 37.44,
+        "E_VRH_GPa": 102.13,
+        "Pugh_B_over_G": 3.347,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 32.88,
+        "E_max_GPa": 177.49,
+        "A_U": 4.25
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.55,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.3962,
+        "equilibrium_products_0V": {
+          "LiF": 3.0,
+          "La": 1.0
+        },
+        "metallic_product_vol_pct": 42.14,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Ag2S",
+      "formula": "Ag2S",
+      "reduced_formula": "Ag2S",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.315695,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            52.885,
+            18.619,
+            43.641,
+            -0.0,
+            -5.803,
+            0.0
+          ],
+          [
+            18.619,
+            29.384,
+            19.618,
+            -0.0,
+            2.603,
+            0.0
+          ],
+          [
+            43.641,
+            19.618,
+            73.496,
+            -0.0,
+            -13.389,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            9.146,
+            -0.0,
+            -0.224
+          ],
+          [
+            -5.803,
+            2.603,
+            -13.389,
+            -0.0,
+            17.702,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.224,
+            -0.0,
+            5.18
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 5.167,
+        "B_VRH_GPa": 31.13,
+        "G_VRH_GPa": 9.87,
+        "E_VRH_GPa": 26.79,
+        "Pugh_B_over_G": 3.152,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 15.24,
+        "E_max_GPa": 70.82,
+        "A_U": 2.059
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 1.85,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -1.551,
+        "equilibrium_products_0V": {
+          "Li2S": 1.0,
+          "LiAg": 2.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 57.94,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "CaF2",
+      "formula": "CaF2",
+      "reduced_formula": "CaF2",
+      "source_wave": "V4",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.616569,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            146.263,
+            36.746,
+            17.353,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            36.746,
+            146.263,
+            17.353,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            17.353,
+            17.353,
+            229.4,
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            14.379,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            0.0,
+            14.38,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            -0.0,
+            48.893
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 14.379,
+        "B_VRH_GPa": 73.08,
+        "G_VRH_GPa": 36.04,
+        "E_VRH_GPa": 92.86,
+        "Pugh_B_over_G": 2.028,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 49.26,
+        "E_max_GPa": 226.11,
+        "A_U": 3.611
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.15,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.0785,
+        "equilibrium_products_0V": {
+          "LiF": 2.0,
+          "Ca": 1.0
+        },
+        "metallic_product_vol_pct": 53.71,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li4NCl_mp29149_R3m",
+      "formula": "Li4NCl",
+      "reduced_formula": "Li4NCl",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.80853,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            70.526,
+            9.014,
+            7.796,
+            1.862,
+            2.748,
+            4.023
+          ],
+          [
+            9.014,
+            93.372,
+            23.542,
+            -2.208,
+            -3.431,
+            -9.739
+          ],
+          [
+            7.796,
+            23.542,
+            96.051,
+            -1.496,
+            -5.562,
+            -4.881
+          ],
+          [
+            1.862,
+            -2.208,
+            -1.496,
+            35.64,
+            -2.371,
+            -1.659
+          ],
+          [
+            2.748,
+            -3.431,
+            -5.562,
+            -2.371,
+            28.169,
+            2.845
+          ],
+          [
+            4.023,
+            -9.739,
+            -4.881,
+            -1.659,
+            2.845,
+            30.781
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 25.994,
+        "B_VRH_GPa": 36.98,
+        "G_VRH_GPa": 32.71,
+        "E_VRH_GPa": 75.79,
+        "Pugh_B_over_G": 1.13,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 61.91,
+        "E_max_GPa": 93.09,
+        "A_U": 0.313
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.5326,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0109,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 0.5,
+          "Li3N": 0.5
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li5NCl2_mp29151_R3m",
+      "formula": "Li5NCl2",
+      "reduced_formula": "Li5NCl2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.78721,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            74.397,
+            15.697,
+            16.396,
+            -0.86,
+            1.176,
+            1.97
+          ],
+          [
+            15.697,
+            85.509,
+            26.525,
+            1.312,
+            2.087,
+            -4.282
+          ],
+          [
+            16.396,
+            26.525,
+            85.28,
+            -0.998,
+            -5.789,
+            -2.037
+          ],
+          [
+            -0.86,
+            1.312,
+            -0.998,
+            30.403,
+            -0.878,
+            2.686
+          ],
+          [
+            1.176,
+            2.087,
+            -5.789,
+            -0.878,
+            27.49,
+            -0.839
+          ],
+          [
+            1.97,
+            -4.282,
+            -2.037,
+            2.686,
+            -0.839,
+            26.575
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 24.588,
+        "B_VRH_GPa": 39.98,
+        "G_VRH_GPa": 28.93,
+        "E_VRH_GPa": 69.92,
+        "Pugh_B_over_G": 1.382,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 59.34,
+        "E_max_GPa": 80.7,
+        "A_U": 0.155
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3256,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.0,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li5NCl2_mp37498_poly2",
+      "formula": "Li5NCl2",
+      "reduced_formula": "Li5NCl2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.75752,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            80.854,
+            8.82,
+            9.496,
+            -1.303,
+            0.0,
+            -0.0
+          ],
+          [
+            8.82,
+            61.08,
+            11.23,
+            1.342,
+            -0.0,
+            0.0
+          ],
+          [
+            9.496,
+            11.23,
+            69.599,
+            -6.345,
+            -0.0,
+            -0.0
+          ],
+          [
+            -1.303,
+            1.342,
+            -6.345,
+            35.182,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            26.826,
+            -0.647
+          ],
+          [
+            -0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            -0.647,
+            24.51
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 24.341,
+        "B_VRH_GPa": 29.87,
+        "G_VRH_GPa": 29.02,
+        "E_VRH_GPa": 65.76,
+        "Pugh_B_over_G": 1.029,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 57.07,
+        "E_max_GPa": 79.92,
+        "A_U": 0.159
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1513,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0297,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li6NCl3_mp34038",
+      "formula": "Li6NCl3",
+      "reduced_formula": "Li6NCl3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.753098,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            63.63,
+            20.596,
+            13.766,
+            1.738,
+            0.313,
+            0.057
+          ],
+          [
+            20.596,
+            63.267,
+            13.954,
+            -1.549,
+            0.098,
+            -0.024
+          ],
+          [
+            13.766,
+            13.954,
+            78.722,
+            0.447,
+            0.762,
+            -0.167
+          ],
+          [
+            1.738,
+            -1.549,
+            0.447,
+            20.193,
+            -0.268,
+            0.131
+          ],
+          [
+            0.313,
+            0.098,
+            0.762,
+            -0.268,
+            19.929,
+            1.75
+          ],
+          [
+            0.057,
+            -0.024,
+            -0.167,
+            0.131,
+            1.75,
+            21.726
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 18.769,
+        "B_VRH_GPa": 33.54,
+        "G_VRH_GPa": 22.49,
+        "E_VRH_GPa": 55.13,
+        "Pugh_B_over_G": 1.491,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 46.76,
+        "E_max_GPa": 74.11,
+        "A_U": 0.17
+      },
+      "HNF_rank_3p85A": 2,
+      "MLIP_NEB_Em_eV": 1.0839,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0141,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.0,
+          "LiCl": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li5NBr2_mp29025",
+      "formula": "Li5NBr2",
+      "reduced_formula": "Li5Br2N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.61507,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            66.237,
+            10.858,
+            1.371,
+            -0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            10.858,
+            46.833,
+            9.892,
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            1.371,
+            9.892,
+            53.075,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            22.384,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            0.0,
+            13.761,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            -0.0,
+            0.0,
+            21.668
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 13.761,
+        "B_VRH_GPa": 23.27,
+        "G_VRH_GPa": 20.52,
+        "E_VRH_GPa": 47.58,
+        "Pugh_B_over_G": 1.134,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 36.72,
+        "E_max_GPa": 63.43,
+        "A_U": 0.333
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.0984,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li5Br2N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li6NBr3_mp34326_poly1",
+      "formula": "Li6NBr3",
+      "reduced_formula": "Li6Br3N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.543901,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            46.101,
+            12.942,
+            11.739,
+            -4.658,
+            -5.005,
+            4.842
+          ],
+          [
+            12.942,
+            45.568,
+            11.601,
+            -4.608,
+            -4.556,
+            4.422
+          ],
+          [
+            11.739,
+            11.601,
+            40.158,
+            -2.991,
+            -3.104,
+            2.107
+          ],
+          [
+            -4.658,
+            -4.608,
+            -2.991,
+            22.851,
+            3.541,
+            -2.954
+          ],
+          [
+            -5.005,
+            -4.556,
+            -3.104,
+            3.541,
+            23.116,
+            -3.066
+          ],
+          [
+            4.842,
+            4.422,
+            2.107,
+            -2.954,
+            -3.066,
+            21.856
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 19.268,
+        "B_VRH_GPa": 21.84,
+        "G_VRH_GPa": 19.33,
+        "E_VRH_GPa": 44.77,
+        "Pugh_B_over_G": 1.13,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 35.24,
+        "E_max_GPa": 74.89,
+        "A_U": 0.407
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1851,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0092,
+        "equilibrium_products_0V": {
+          "LiBr": 1.0,
+          "Li5Br2N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li6NBr3_mp27508_poly2",
+      "formula": "Li6NBr3",
+      "reduced_formula": "Li6Br3N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.50739,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            59.208,
+            19.768,
+            23.449,
+            -4.937,
+            0.0,
+            -0.0
+          ],
+          [
+            19.768,
+            58.462,
+            23.256,
+            4.703,
+            0.0,
+            0.0
+          ],
+          [
+            23.449,
+            23.256,
+            56.835,
+            0.006,
+            0.0,
+            -0.0
+          ],
+          [
+            -4.937,
+            4.703,
+            0.006,
+            23.521,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            23.521,
+            -4.908
+          ],
+          [
+            -0.0,
+            0.0,
+            -0.0,
+            0.0,
+            -4.908,
+            20.04
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 16.573,
+        "B_VRH_GPa": 34.16,
+        "G_VRH_GPa": 20.04,
+        "E_VRH_GPa": 50.3,
+        "Pugh_B_over_G": 1.704,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 42.07,
+        "E_max_GPa": 64.07,
+        "A_U": 0.295
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.0,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0457,
+        "equilibrium_products_0V": {
+          "LiBr": 1.0,
+          "Li5Br2N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li10N3Br_mp28989",
+      "formula": "Li10N3Br",
+      "reduced_formula": "Li10BrN3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.810986,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            86.23,
+            20.279,
+            7.774,
+            0.0,
+            -0.005,
+            0.0
+          ],
+          [
+            20.279,
+            84.038,
+            7.785,
+            -0.0,
+            0.005,
+            0.0
+          ],
+          [
+            7.774,
+            7.785,
+            101.509,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            -0.0,
+            16.841,
+            0.0,
+            0.005
+          ],
+          [
+            -0.005,
+            0.005,
+            0.0,
+            0.0,
+            16.841,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.005,
+            -0.0,
+            35.476
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 16.841,
+        "B_VRH_GPa": 38.15,
+        "G_VRH_GPa": 27.32,
+        "E_VRH_GPa": 66.16,
+        "Pugh_B_over_G": 1.397,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 49.58,
+        "E_max_GPa": 100.36,
+        "A_U": 0.896
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1767,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li10BrN3": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li9S3N_mp557964_Pm3m",
+      "formula": "Li9S3N",
+      "reduced_formula": "Li9S3N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.953197,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            82.16,
+            19.506,
+            19.506,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            19.506,
+            82.16,
+            19.506,
+            -0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            19.506,
+            19.506,
+            82.16,
+            -0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            42.734,
+            -0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            42.734,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            -0.0,
+            42.734
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 42.734,
+        "B_VRH_GPa": 40.39,
+        "G_VRH_GPa": 37.74,
+        "E_VRH_GPa": 86.32,
+        "Pugh_B_over_G": 1.07,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 74.68,
+        "E_max_GPa": 94.76,
+        "A_U": 0.117
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.0936,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li9S3N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li9N2Cl3_AF_cfg1_EwaldOpt",
+      "formula": "Li9N2Cl3",
+      "reduced_formula": "Li9N2Cl3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.762563,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            61.594,
+            11.604,
+            11.961,
+            0.588,
+            4.501,
+            -4.06
+          ],
+          [
+            11.604,
+            56.454,
+            11.603,
+            -0.075,
+            -3.376,
+            -1.814
+          ],
+          [
+            11.961,
+            11.603,
+            61.76,
+            -3.015,
+            0.896,
+            0.094
+          ],
+          [
+            0.588,
+            -0.075,
+            -3.015,
+            29.381,
+            0.434,
+            -2.903
+          ],
+          [
+            4.501,
+            -3.376,
+            0.896,
+            0.434,
+            25.814,
+            -0.673
+          ],
+          [
+            -4.06,
+            -1.814,
+            0.094,
+            -2.903,
+            -0.673,
+            24.104
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.479,
+        "B_VRH_GPa": 27.67,
+        "G_VRH_GPa": 25.15,
+        "E_VRH_GPa": 57.91,
+        "Pugh_B_over_G": 1.1,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 48.95,
+        "E_max_GPa": 68.46,
+        "A_U": 0.151
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 3.6918,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0385,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.5,
+          "Li3N": 0.5
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li9N2Cl3_AF_cfg2_Npaired",
+      "formula": "Li9N2Cl3",
+      "reduced_formula": "Li9N2Cl3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.770038,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            62.921,
+            15.0,
+            11.863,
+            5.238,
+            1.047,
+            -0.267
+          ],
+          [
+            15.0,
+            51.143,
+            13.639,
+            -4.759,
+            -2.882,
+            1.781
+          ],
+          [
+            11.863,
+            13.639,
+            70.374,
+            -1.919,
+            -0.931,
+            -1.235
+          ],
+          [
+            5.238,
+            -4.759,
+            -1.919,
+            27.363,
+            -0.75,
+            -1.875
+          ],
+          [
+            1.047,
+            -2.882,
+            -0.931,
+            -0.75,
+            26.648,
+            3.875
+          ],
+          [
+            -0.267,
+            1.781,
+            -1.235,
+            -1.875,
+            3.875,
+            28.658
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.681,
+        "B_VRH_GPa": 29.29,
+        "G_VRH_GPa": 25.45,
+        "E_VRH_GPa": 59.2,
+        "Pugh_B_over_G": 1.151,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 41.76,
+        "E_max_GPa": 71.63,
+        "A_U": 0.288
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.031,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.5,
+          "Li3N": 0.5
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li9N2Cl3_AF_cfg3_VacNearN",
+      "formula": "Li9N2Cl3",
+      "reduced_formula": "Li9N2Cl3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.761892,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            62.37,
+            7.067,
+            8.454,
+            -0.829,
+            1.139,
+            -4.842
+          ],
+          [
+            7.067,
+            60.785,
+            13.893,
+            -1.883,
+            0.089,
+            0.238
+          ],
+          [
+            8.454,
+            13.893,
+            65.201,
+            -4.422,
+            -3.847,
+            -0.281
+          ],
+          [
+            -0.829,
+            -1.883,
+            -4.422,
+            30.984,
+            0.031,
+            -0.73
+          ],
+          [
+            1.139,
+            0.089,
+            -3.847,
+            0.031,
+            27.038,
+            0.422
+          ],
+          [
+            -4.842,
+            0.238,
+            -0.281,
+            -0.73,
+            0.422,
+            26.292
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 25.249,
+        "B_VRH_GPa": 27.26,
+        "G_VRH_GPa": 27.2,
+        "E_VRH_GPa": 61.23,
+        "Pugh_B_over_G": 1.002,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 52.22,
+        "E_max_GPa": 75.31,
+        "A_U": 0.112
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1003,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0391,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.5,
+          "Li3N": 0.5
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li5NCl2_AF_cfg1_dispersed",
+      "formula": "Li5NCl2",
+      "reduced_formula": "Li5NCl2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.763589,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            59.252,
+            8.467,
+            13.248,
+            -0.342,
+            0.721,
+            -0.26
+          ],
+          [
+            8.467,
+            78.064,
+            10.734,
+            -0.61,
+            2.497,
+            -2.672
+          ],
+          [
+            13.248,
+            10.734,
+            64.035,
+            1.322,
+            6.265,
+            2.732
+          ],
+          [
+            -0.342,
+            -0.61,
+            1.322,
+            30.545,
+            1.383,
+            0.888
+          ],
+          [
+            0.721,
+            2.497,
+            6.265,
+            1.383,
+            30.17,
+            -0.992
+          ],
+          [
+            -0.26,
+            -2.672,
+            2.732,
+            0.888,
+            -0.992,
+            29.711
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 27.137,
+        "B_VRH_GPa": 29.3,
+        "G_VRH_GPa": 29.0,
+        "E_VRH_GPa": 65.43,
+        "Pugh_B_over_G": 1.01,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 54.7,
+        "E_max_GPa": 77.78,
+        "A_U": 0.138
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.3473,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0236,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li5NCl2_AF_cfg2_clustered",
+      "formula": "Li5NCl2",
+      "reduced_formula": "Li5NCl2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.72597,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            54.876,
+            14.168,
+            12.815,
+            6.201,
+            -0.89,
+            -1.975
+          ],
+          [
+            14.168,
+            45.777,
+            12.057,
+            -5.158,
+            -2.313,
+            6.547
+          ],
+          [
+            12.815,
+            12.057,
+            65.997,
+            2.745,
+            9.901,
+            3.135
+          ],
+          [
+            6.201,
+            -5.158,
+            2.745,
+            21.536,
+            4.092,
+            -0.902
+          ],
+          [
+            -0.89,
+            -2.313,
+            9.901,
+            4.092,
+            25.25,
+            8.137
+          ],
+          [
+            -1.975,
+            6.547,
+            3.135,
+            -0.902,
+            8.137,
+            21.64
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 12.592,
+        "B_VRH_GPa": 26.74,
+        "G_VRH_GPa": 20.34,
+        "E_VRH_GPa": 48.69,
+        "Pugh_B_over_G": 1.315,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 30.84,
+        "E_max_GPa": 81.53,
+        "A_U": 1.033
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1703,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0613,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li4NCl_AF_stoich_Fm3m",
+      "formula": "Li4NCl",
+      "reduced_formula": "Li4NCl",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.791232,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            80.417,
+            -3.173,
+            -3.173,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -3.173,
+            92.786,
+            22.561,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            -3.173,
+            22.561,
+            92.786,
+            0.0,
+            -0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            41.312,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            22.099,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            22.099
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.099,
+        "B_VRH_GPa": 32.6,
+        "G_VRH_GPa": 32.06,
+        "E_VRH_GPa": 72.43,
+        "Pugh_B_over_G": 1.017,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 57.22,
+        "E_max_GPa": 96.09,
+        "A_U": 0.593
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.0504,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0282,
+        "equilibrium_products_0V": {
+          "Li5NCl2": 0.5,
+          "Li3N": 0.5
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "Li9S3N_AF_cfg2_octRemote",
+      "formula": "Li9S3N",
+      "reduced_formula": "Li9S3N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.953129,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            80.798,
+            18.816,
+            18.816,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            18.816,
+            80.798,
+            18.816,
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            18.816,
+            18.816,
+            80.798,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            42.339,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            42.339,
+            0.0
+          ],
+          [
+            0.0,
+            -0.0,
+            0.0,
+            -0.0,
+            0.0,
+            42.339
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 42.339,
+        "B_VRH_GPa": 39.48,
+        "G_VRH_GPa": 37.36,
+        "E_VRH_GPa": 85.21,
+        "Pugh_B_over_G": 1.057,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 73.69,
+        "E_max_GPa": 93.55,
+        "A_U": 0.118
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.0932,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.0001,
+        "equilibrium_products_0V": {
+          "Li9S3N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiCaN_mp31468_Pnma",
+      "formula": "LiCaN",
+      "reduced_formula": "LiCaN",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.73735,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            126.156,
+            27.994,
+            39.704,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            27.994,
+            119.012,
+            54.567,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            39.704,
+            54.567,
+            129.556,
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            42.585,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            38.806,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            37.022
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 37.022,
+        "B_VRH_GPa": 68.46,
+        "G_VRH_GPa": 40.16,
+        "E_VRH_GPa": 100.78,
+        "Pugh_B_over_G": 1.705,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 89.29,
+        "E_max_GPa": 112.59,
+        "A_U": 0.099
+      },
+      "HNF_rank_3p85A": 1,
+      "MLIP_NEB_Em_eV": 1.6991,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiCaN": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li5SiN3_mp686208_Ia3",
+      "formula": "Li5SiN3",
+      "reduced_formula": "Li5SiN3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.196374,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            161.643,
+            31.427,
+            39.871,
+            0.377,
+            -1.908,
+            0.76
+          ],
+          [
+            31.427,
+            138.892,
+            27.426,
+            0.259,
+            -0.493,
+            18.646
+          ],
+          [
+            39.871,
+            27.426,
+            166.064,
+            0.386,
+            -2.169,
+            -11.365
+          ],
+          [
+            0.377,
+            0.259,
+            0.386,
+            74.721,
+            -11.028,
+            0.042
+          ],
+          [
+            -1.908,
+            -0.493,
+            -2.169,
+            -11.028,
+            82.268,
+            -0.412
+          ],
+          [
+            0.76,
+            18.646,
+            -11.365,
+            0.042,
+            -0.412,
+            77.785
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 66.761,
+        "B_VRH_GPa": 73.27,
+        "G_VRH_GPa": 69.86,
+        "E_VRH_GPa": 159.04,
+        "Pugh_B_over_G": 1.049,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 115.72,
+        "E_max_GPa": 195.2,
+        "A_U": 0.251
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.2775,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li5SiN3": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Mg3N2_mp1559_endpoint",
+      "formula": "Mg3N2",
+      "reduced_formula": "Mg3N2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.048618,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Mg3N2": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Ca3N2_mp13148_endpoint",
+      "formula": "Ca3N2",
+      "reduced_formula": "Ca3N2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.124518,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.3,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.1103,
+        "equilibrium_products_0V": {
+          "Ca": 1.0,
+          "LiCaN": 2.0
+        },
+        "metallic_product_vol_pct": 31.37,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Si3N4_mp568867_endpoint",
+      "formula": "Si3N4",
+      "reduced_formula": "Si3N4",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -7.467839,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.95,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -1.059,
+        "equilibrium_products_0V": {
+          "Li5SiN3": 1.333,
+          "Li12Si7": 0.238
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 40.21,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "CsF_mp1784_Fm3m_ground",
+      "formula": "CsF",
+      "reduced_formula": "CsF",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.010395,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            32.111,
+            11.221,
+            12.319,
+            -1.554,
+            0.0,
+            -0.0
+          ],
+          [
+            11.221,
+            32.097,
+            12.32,
+            1.559,
+            0.0,
+            -0.0
+          ],
+          [
+            12.319,
+            12.32,
+            30.986,
+            -0.001,
+            -0.0,
+            -0.0
+          ],
+          [
+            -1.554,
+            1.559,
+            -0.001,
+            11.518,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            11.518,
+            -1.551
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            -1.551,
+            10.42
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 9.323,
+        "B_VRH_GPa": 18.55,
+        "G_VRH_GPa": 10.53,
+        "E_VRH_GPa": 26.57,
+        "Pugh_B_over_G": 1.761,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 23.97,
+        "E_max_GPa": 30.86,
+        "A_U": 0.11
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.6,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.2892,
+        "equilibrium_products_0V": {
+          "LiF": 1.0,
+          "Cs": 1.0
+        },
+        "metallic_product_vol_pct": 86.69,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li3N_mp2251_alpha_P6mmm",
+      "formula": "Li3N",
+      "reduced_formula": "Li3N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.883764,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            119.04,
+            21.353,
+            10.231,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            21.353,
+            119.086,
+            10.231,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.231,
+            10.231,
+            135.193,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            22.369,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            0.0,
+            22.369,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            48.864
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.369,
+        "B_VRH_GPa": 50.76,
+        "G_VRH_GPa": 37.47,
+        "E_VRH_GPa": 90.21,
+        "Pugh_B_over_G": 1.355,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 66.81,
+        "E_max_GPa": 133.7,
+        "A_U": 0.983
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 1.3904,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li3N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li3N_mp2341_beta_P63mmc",
+      "formula": "Li3N",
+      "reduced_formula": "Li3N",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.867063,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            167.815,
+            19.916,
+            2.997,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            19.916,
+            167.354,
+            3.087,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.997,
+            3.087,
+            183.911,
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            52.201,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            52.201,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            74.061
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 52.201,
+        "B_VRH_GPa": 63.45,
+        "G_VRH_GPa": 67.0,
+        "E_VRH_GPa": 148.68,
+        "Pugh_B_over_G": 0.947,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 131.07,
+        "E_max_GPa": 183.81,
+        "A_U": 0.239
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.622,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.0167,
+        "equilibrium_products_0V": {
+          "Li3N": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_2_Kinetically_Metastable"
+      }
+    },
+    {
+      "label": "YCl3_mp27455_endpoint",
+      "formula": "YCl3",
+      "reduced_formula": "YCl3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.283739,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.6,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.4234,
+        "equilibrium_products_0V": {
+          "LiCl": 3.0,
+          "Y": 1.0
+        },
+        "metallic_product_vol_pct": 24.12,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li7Sn2_mp30767_alloy",
+      "formula": "Li7Sn2",
+      "reduced_formula": "Li7Sn2",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.747404,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.15,
+        "V_ox_V_vs_Li": 0.45,
+        "dPhi_0V_eV_per_atom": -0.0338,
+        "equilibrium_products_0V": {
+          "Li22Sn5": 0.4
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 100.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li22Sn5_mp1198729_alloy",
+      "formula": "Li22Sn5",
+      "reduced_formula": "Li22Sn5",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.636857,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 0.2,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li22Sn5": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 100.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiAg_mp2426_B2_alloy",
+      "formula": "LiAg",
+      "reduced_formula": "LiAg",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.592313,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 0.45,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiAg": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 100.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "LiAl_mp1067_Zintl_alloy",
+      "formula": "LiAl",
+      "reduced_formula": "LiAl",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.998962,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 0.4,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "LiAl": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 100.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li12Si7_mp1314_alloy",
+      "formula": "Li12Si7",
+      "reduced_formula": "Li12Si7",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.441633,
+      "elastic": null,
+      "HNF_rank_3p85A": null,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 0.35,
+        "dPhi_0V_eV_per_atom": 0.0,
+        "equilibrium_products_0V": {
+          "Li12Si7": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 100.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li4SSe_AF_solid_solution",
+      "formula": "Li4SSe",
+      "reduced_formula": "Li4SeS",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.809814,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            62.975,
+            18.771,
+            18.771,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            18.771,
+            64.815,
+            19.654,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            18.771,
+            19.654,
+            64.815,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            29.221,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            28.401,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            28.402
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 28.401,
+        "B_VRH_GPa": 34.1,
+        "G_VRH_GPa": 26.05,
+        "E_VRH_GPa": 62.29,
+        "Pugh_B_over_G": 1.309,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 54.68,
+        "E_max_GPa": 67.22,
+        "A_U": 0.07
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.1932,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": 0.0,
+        "V_ox_V_vs_Li": 4.0,
+        "dPhi_0V_eV_per_atom": -0.0074,
+        "equilibrium_products_0V": {
+          "Li2Se": 1.0,
+          "Li2S": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_1_Intrinsically_Stable"
+      }
+    },
+    {
+      "label": "Li2SO3_trigonal_proto",
+      "formula": "Li2SO3",
+      "reduced_formula": "Li2SO3",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.538127,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            124.325,
+            41.808,
+            4.481,
+            0.627,
+            0.001,
+            -0.0
+          ],
+          [
+            41.808,
+            127.28,
+            5.103,
+            -0.664,
+            0.0,
+            -0.0
+          ],
+          [
+            4.481,
+            5.103,
+            22.419,
+            -0.006,
+            0.001,
+            -0.0
+          ],
+          [
+            0.627,
+            -0.664,
+            -0.006,
+            1.273,
+            -0.0,
+            0.0
+          ],
+          [
+            0.001,
+            0.0,
+            0.001,
+            -0.0,
+            1.273,
+            0.747
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            0.747,
+            45.004
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 1.26,
+        "B_VRH_GPa": 30.53,
+        "G_VRH_GPa": 13.65,
+        "E_VRH_GPa": 35.63,
+        "Pugh_B_over_G": 2.237,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 4.68,
+        "E_max_GPa": 105.79,
+        "A_U": 37.551
+      },
+      "HNF_rank_3p85A": 3,
+      "MLIP_NEB_Em_eV": 0.2769,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -1.6404,
+        "equilibrium_products_0V": {
+          "Li2O": 3.0,
+          "Li2S": 1.0
+        },
+        "metallic_product_vol_pct": 0.0,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    },
+    {
+      "label": "Li3YCl6_C2m_monoclinic",
+      "formula": "Li3YCl6",
+      "reduced_formula": "Li3YCl6",
+      "source_wave": "Wave5",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.072379,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            37.993,
+            14.397,
+            19.151,
+            -4.61,
+            0.0,
+            -0.0
+          ],
+          [
+            14.397,
+            36.548,
+            18.595,
+            4.318,
+            0.0,
+            -0.0
+          ],
+          [
+            19.151,
+            18.595,
+            37.053,
+            -0.03,
+            0.0,
+            -0.0
+          ],
+          [
+            -4.61,
+            4.318,
+            -0.03,
+            14.842,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            15.577,
+            -5.484
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -5.484,
+            12.578
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 8.392,
+        "B_VRH_GPa": 23.94,
+        "G_VRH_GPa": 11.66,
+        "E_VRH_GPa": 30.09,
+        "Pugh_B_over_G": 2.054,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 22.01,
+        "E_max_GPa": 45.75,
+        "A_U": 0.845
+      },
+      "HNF_rank_3p85A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "grand_potential_open_Li": {
+        "V_red_V_vs_Li": null,
+        "V_ox_V_vs_Li": null,
+        "dPhi_0V_eV_per_atom": -0.4228,
+        "equilibrium_products_0V": {
+          "LiCl": 6.0,
+          "Y": 1.0
+        },
+        "metallic_product_vol_pct": 13.72,
+        "alloy_or_zintl_product_vol_pct": 0.0,
+        "admission_class": "Class_3_Self_Passivating_or_Reconstructive"
+      }
+    }
+  ]
+}

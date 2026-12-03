@@ -1,0 +1,27 @@
+data_LiCaN_mp31468_Pnma
+_cell_length_a    3.647969
+_cell_length_b    5.525011
+_cell_length_c    8.478161
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.250000 0.574706 0.047098
+ Li2 Li 0.750000 0.425294 0.952902
+ Li3 Li 0.750000 0.074706 0.452902
+ Li4 Li 0.250000 0.925294 0.547098
+ Ca1 Ca 0.250000 0.474043 0.656023
+ Ca2 Ca 0.750000 0.974043 0.843977
+ Ca3 Ca 0.250000 0.025957 0.156023
+ Ca4 Ca 0.750000 0.525957 0.343977
+ N1 N 0.750000 0.738675 0.092239
+ N2 N 0.750000 0.761325 0.592239
+ N3 N 0.250000 0.261325 0.907761
+ N4 N 0.250000 0.238675 0.407761

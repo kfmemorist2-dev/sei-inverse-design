@@ -1,0 +1,611 @@
+{
+  "gpu": 2,
+  "completed": 13,
+  "total": 13,
+  "results": [
+    {
+      "label": "CsF_mp1784_Fm3m_ground",
+      "formula": "CsF",
+      "reduced_formula": "CsF",
+      "priority": "P1",
+      "family": "ag_free_fluoride",
+      "source": "MP_OPTIMADE:mp-1784",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 2,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.010395,
+      "E_per_reduced_fu_eV": -8.02079,
+      "molar_volume_cm3_mol": 34.347,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            32.111,
+            11.221,
+            12.319,
+            -1.554,
+            0.0,
+            -0.0
+          ],
+          [
+            11.221,
+            32.097,
+            12.32,
+            1.559,
+            0.0,
+            -0.0
+          ],
+          [
+            12.319,
+            12.32,
+            30.986,
+            -0.001,
+            -0.0,
+            -0.0
+          ],
+          [
+            -1.554,
+            1.559,
+            -0.001,
+            11.518,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            11.518,
+            -1.551
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            -1.551,
+            10.42
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 9.323,
+        "B_VRH_GPa": 18.55,
+        "G_VRH_GPa": 10.53,
+        "E_VRH_GPa": 26.57,
+        "Pugh_B_over_G": 1.761,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 23.97,
+        "E_max_GPa": 30.86,
+        "A_U": 0.11
+      },
+      "HNF_rank_3p85A": 0,
+      "HNF_rank_4p30A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "min_Li_Li_hop_A": null,
+      "elapsed_s": 2.57
+    },
+    {
+      "label": "Li3N_mp2251_alpha_P6mmm",
+      "formula": "Li3N",
+      "reduced_formula": "Li3N",
+      "priority": "Control",
+      "family": "classic_and_nature_benchmark",
+      "source": "MP_OPTIMADE:mp-2251",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 4,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.883764,
+      "E_per_reduced_fu_eV": -15.535057,
+      "molar_volume_cm3_mol": 26.874,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            119.04,
+            21.353,
+            10.231,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            21.353,
+            119.086,
+            10.231,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.231,
+            10.231,
+            135.193,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            22.369,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            0.0,
+            0.0,
+            0.0,
+            22.369,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            48.864
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 22.369,
+        "B_VRH_GPa": 50.76,
+        "G_VRH_GPa": 37.47,
+        "E_VRH_GPa": 90.21,
+        "Pugh_B_over_G": 1.355,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 66.81,
+        "E_max_GPa": 133.7,
+        "A_U": 0.983
+      },
+      "HNF_rank_3p85A": 3,
+      "HNF_rank_4p30A": 3,
+      "MLIP_NEB_Em_eV": 1.3904,
+      "min_Li_Li_hop_A": 2.863,
+      "elapsed_s": 22.69
+    },
+    {
+      "label": "Li3N_mp2341_beta_P63mmc",
+      "formula": "Li3N",
+      "reduced_formula": "Li3N",
+      "priority": "Control",
+      "family": "classic_and_nature_benchmark",
+      "source": "MP_OPTIMADE:mp-2341",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 8,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.867063,
+      "E_per_reduced_fu_eV": -15.468252,
+      "molar_volume_cm3_mol": 21.002,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            167.815,
+            19.916,
+            2.997,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            19.916,
+            167.354,
+            3.087,
+            -0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.997,
+            3.087,
+            183.911,
+            0.0,
+            0.0,
+            -0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.0,
+            52.201,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            52.201,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            74.061
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 52.201,
+        "B_VRH_GPa": 63.45,
+        "G_VRH_GPa": 67.0,
+        "E_VRH_GPa": 148.68,
+        "Pugh_B_over_G": 0.947,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 131.07,
+        "E_max_GPa": 183.81,
+        "A_U": 0.239
+      },
+      "HNF_rank_3p85A": 3,
+      "HNF_rank_4p30A": 3,
+      "MLIP_NEB_Em_eV": 0.622,
+      "min_Li_Li_hop_A": 2.337,
+      "elapsed_s": 20.16
+    },
+    {
+      "label": "YCl3_mp27455_endpoint",
+      "formula": "YCl3",
+      "reduced_formula": "YCl3",
+      "priority": "Endpoint",
+      "family": "reconstructive_endpoint",
+      "source": "MP_OPTIMADE:mp-27455",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 8,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.283739,
+      "E_per_reduced_fu_eV": -21.134956,
+      "molar_volume_cm3_mol": 80.626,
+      "elapsed_s": 3.87
+    },
+    {
+      "label": "Li7Sn2_mp30767_alloy",
+      "formula": "Li7Sn2",
+      "reduced_formula": "Li7Sn2",
+      "priority": "Endpoint",
+      "family": "reconstructive_alloy_endpoint",
+      "source": "MP_OPTIMADE:mp-30767",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 18,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.747404,
+      "E_per_reduced_fu_eV": -24.726639,
+      "molar_volume_cm3_mol": 95.842,
+      "elapsed_s": 4.69
+    },
+    {
+      "label": "Li22Sn5_mp1198729_alloy",
+      "formula": "Li22Sn5",
+      "reduced_formula": "Li22Sn5",
+      "priority": "Endpoint",
+      "family": "reconstructive_alloy_endpoint",
+      "source": "MP_OPTIMADE:mp-1198729",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 108,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.636857,
+      "E_per_reduced_fu_eV": -71.195152,
+      "molar_volume_cm3_mol": 288.736,
+      "elapsed_s": 2.68
+    },
+    {
+      "label": "LiAg_mp2426_B2_alloy",
+      "formula": "LiAg",
+      "reduced_formula": "LiAg",
+      "priority": "Endpoint",
+      "family": "reconstructive_alloy_endpoint",
+      "source": "MP_OPTIMADE:mp-2426",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 2,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.592313,
+      "E_per_reduced_fu_eV": -5.184627,
+      "molar_volume_cm3_mol": 19.33,
+      "elapsed_s": 0.72
+    },
+    {
+      "label": "LiAl_mp1067_Zintl_alloy",
+      "formula": "LiAl",
+      "reduced_formula": "LiAl",
+      "priority": "Endpoint",
+      "family": "reconstructive_alloy_endpoint",
+      "source": "MP_OPTIMADE:mp-1067",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 4,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -2.998962,
+      "E_per_reduced_fu_eV": -5.997925,
+      "molar_volume_cm3_mol": 19.302,
+      "elapsed_s": 0.95
+    },
+    {
+      "label": "Li12Si7_mp1314_alloy",
+      "formula": "Li12Si7",
+      "reduced_formula": "Li12Si7",
+      "priority": "Endpoint",
+      "family": "reconstructive_alloy_endpoint",
+      "source": "MP_OPTIMADE:mp-1314",
+      "configuration_type": "real_ordered_polymorph",
+      "nsites": 152,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.441633,
+      "E_per_reduced_fu_eV": -65.391029,
+      "molar_volume_cm3_mol": 180.316,
+      "elapsed_s": 4.74
+    },
+    {
+      "label": "Li4SSe_AF_solid_solution",
+      "formula": "Li4SSe",
+      "reduced_formula": "Li4SeS",
+      "priority": "P1",
+      "family": "chalcogenide_solid_solution",
+      "source": "Enumerated_Chalcogenide_SolidSolution",
+      "configuration_type": "enumerated_solid_solution",
+      "nsites": 12,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -3.809814,
+      "E_per_reduced_fu_eV": -22.858883,
+      "molar_volume_cm3_mol": 61.923,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            62.975,
+            18.771,
+            18.771,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            18.771,
+            64.815,
+            19.654,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            18.771,
+            19.654,
+            64.815,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            29.221,
+            0.0,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            28.401,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            28.402
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 28.401,
+        "B_VRH_GPa": 34.1,
+        "G_VRH_GPa": 26.05,
+        "E_VRH_GPa": 62.29,
+        "Pugh_B_over_G": 1.309,
+        "is_ductile_Pugh_gt_1p75": false,
+        "E_min_GPa": 54.68,
+        "E_max_GPa": 67.22,
+        "A_U": 0.07
+      },
+      "HNF_rank_3p85A": 3,
+      "HNF_rank_4p30A": 3,
+      "MLIP_NEB_Em_eV": 0.1932,
+      "min_Li_Li_hop_A": 2.844,
+      "elapsed_s": 15.04
+    },
+    {
+      "label": "Li2SO3_trigonal_proto",
+      "formula": "Li2SO3",
+      "reduced_formula": "Li2SO3",
+      "priority": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "source": "Crystal_Prototype_Trigonal_SO3",
+      "configuration_type": "missing_sqlite_prototype",
+      "nsites": 12,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.538127,
+      "E_per_reduced_fu_eV": -33.22876,
+      "molar_volume_cm3_mol": 50.262,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            124.325,
+            41.808,
+            4.481,
+            0.627,
+            0.001,
+            -0.0
+          ],
+          [
+            41.808,
+            127.28,
+            5.103,
+            -0.664,
+            0.0,
+            -0.0
+          ],
+          [
+            4.481,
+            5.103,
+            22.419,
+            -0.006,
+            0.001,
+            -0.0
+          ],
+          [
+            0.627,
+            -0.664,
+            -0.006,
+            1.273,
+            -0.0,
+            0.0
+          ],
+          [
+            0.001,
+            0.0,
+            0.001,
+            -0.0,
+            1.273,
+            0.747
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            0.0,
+            0.747,
+            45.004
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 1.26,
+        "B_VRH_GPa": 30.53,
+        "G_VRH_GPa": 13.65,
+        "E_VRH_GPa": 35.63,
+        "Pugh_B_over_G": 2.237,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 4.68,
+        "E_max_GPa": 105.79,
+        "A_U": 37.551
+      },
+      "HNF_rank_3p85A": 3,
+      "HNF_rank_4p30A": 3,
+      "MLIP_NEB_Em_eV": 0.2769,
+      "min_Li_Li_hop_A": 3.051,
+      "elapsed_s": 58.06
+    },
+    {
+      "label": "Li3YCl6_C2m_monoclinic",
+      "formula": "Li3YCl6",
+      "reduced_formula": "Li3YCl6",
+      "priority": "P2",
+      "family": "reconstructive_percolation_probe",
+      "source": "Prototype_C2m_from_Li3InCl6_mp-1111288_10atoms.cif",
+      "configuration_type": "prototype_polymorph",
+      "nsites": 10,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -4.072379,
+      "E_per_reduced_fu_eV": -40.723789,
+      "molar_volume_cm3_mol": 161.877,
+      "elastic": {
+        "Cij_GPa": [
+          [
+            37.993,
+            14.397,
+            19.151,
+            -4.61,
+            0.0,
+            -0.0
+          ],
+          [
+            14.397,
+            36.548,
+            18.595,
+            4.318,
+            0.0,
+            -0.0
+          ],
+          [
+            19.151,
+            18.595,
+            37.053,
+            -0.03,
+            0.0,
+            -0.0
+          ],
+          [
+            -4.61,
+            4.318,
+            -0.03,
+            14.842,
+            0.0,
+            -0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            15.577,
+            -5.484
+          ],
+          [
+            -0.0,
+            -0.0,
+            -0.0,
+            -0.0,
+            -5.484,
+            12.578
+          ]
+        ],
+        "Born_stable": true,
+        "min_eigenvalue_GPa": 8.392,
+        "B_VRH_GPa": 23.94,
+        "G_VRH_GPa": 11.66,
+        "E_VRH_GPa": 30.09,
+        "Pugh_B_over_G": 2.054,
+        "is_ductile_Pugh_gt_1p75": true,
+        "E_min_GPa": 22.01,
+        "E_max_GPa": 45.75,
+        "A_U": 0.845
+      },
+      "HNF_rank_3p85A": 0,
+      "HNF_rank_4p30A": 0,
+      "MLIP_NEB_Em_eV": null,
+      "min_Li_Li_hop_A": null,
+      "elapsed_s": 7.59
+    },
+    {
+      "label": "REF_Si",
+      "formula": "Si",
+      "reduced_formula": "Si",
+      "priority": "Endpoint",
+      "family": "elemental_ref",
+      "source": "ASE_bulk_diamond_Si",
+      "configuration_type": "elemental_ref",
+      "nsites": 2,
+      "model": "SevenNet-0_foundation",
+      "provenance_tag": "mlip_sevennet0_prescreened_pending_dft_crossval",
+      "E_per_atom_eV": -5.402981,
+      "E_per_reduced_fu_eV": -5.402981,
+      "molar_volume_cm3_mol": 12.271,
+      "elapsed_s": 0.47
+    }
+  ]
+}

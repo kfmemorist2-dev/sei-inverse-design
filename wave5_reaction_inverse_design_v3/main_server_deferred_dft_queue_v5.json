@@ -1,0 +1,104 @@
+{
+  "created_utc": "2026-12-03T13:03:11.337417+00:00",
+  "target_host": "battery-server (main_server \u2014 DEFERRED UNTIL GPU REPAIR; ZERO JOBS SUBMITTED)",
+  "rationale": "Calculations requiring PAW_PBE elements absent from P40's {Li_sv,F,O,N,P,S,Ag} supplement, HSE06 hybrid band gaps, >100-atom DFT supercells, or hard-to-converge charged-defect CI-NEB bands.",
+  "deferred_batches": [
+    {
+      "batch_id": "MS_Q1_P0_NitrideHalide_DFT_CrossVal",
+      "priority": "P0",
+      "formulas": [
+        "Li9N2Cl3 (3 AF orderings)",
+        "Li5NCl2 (mp-29151, mp-37498, AF)",
+        "Li4NCl (mp-29149)",
+        "Li6NBr3",
+        "Li10N3Br"
+      ],
+      "missing_p40_paws": [
+        "Cl",
+        "Br"
+      ],
+      "tasks": [
+        "PAW-PBE ENCUT=650 relax",
+        "6x6 Cij",
+        "HSE06 electronic band gap",
+        "charged-vacancy CI-NEB"
+      ]
+    },
+    {
+      "batch_id": "MS_Q2_P0_TernaryNitride_DFT_and_Interfaces",
+      "priority": "P0",
+      "formulas": [
+        "LiMgN",
+        "LiCaN",
+        "Li3AlN2",
+        "Li3BN2",
+        "Li5SiN3 (144 atoms)"
+      ],
+      "missing_p40_paws": [
+        "Mg",
+        "Ca",
+        "Al",
+        "B",
+        "Si"
+      ],
+      "tasks": [
+        "PAW-PBE ENCUT=650 relax",
+        "6x6 Cij",
+        "HSE06 gap",
+        "coherent heterointerface W_sep with LiF/Li2O/Li3N"
+      ]
+    },
+    {
+      "batch_id": "MS_Q3_P1_Antiperovskite_Chalcogenide_Fluoride_DFT",
+      "priority": "P1",
+      "formulas": [
+        "Li3OCl",
+        "Li3OBr",
+        "Li2OHF",
+        "Li2OHCl",
+        "Li2Se",
+        "Li2Te",
+        "Li4SSe",
+        "Li3BO3",
+        "SrF2",
+        "CaF2",
+        "LaF3",
+        "CsF (mp-1784)"
+      ],
+      "missing_p40_paws": [
+        "Cl",
+        "Br",
+        "H",
+        "Se",
+        "Te",
+        "B",
+        "Sr",
+        "Ca",
+        "La",
+        "Cs"
+      ],
+      "tasks": [
+        "PAW-PBE ENCUT=650 grand-potential hull cross-validation vs SevenNet-0",
+        "anion-migration kinetic barrier for Class-2 Li3OCl"
+      ]
+    },
+    {
+      "batch_id": "MS_Q4_P2_Reconstructive_and_HardConverge",
+      "priority": "P2",
+      "formulas": [
+        "Li3YCl6 (C2/m & P-3m1)",
+        "Li4SnS4",
+        "AgF (HSE06 200331 held)"
+      ],
+      "missing_p40_paws": [
+        "Y",
+        "Cl",
+        "Sn"
+      ],
+      "tasks": [
+        "R08/R09 DFT redox reaction enthalpy cross-validation",
+        "HSE06 shear modulus & gap of AgF"
+      ]
+    }
+  ]
+}

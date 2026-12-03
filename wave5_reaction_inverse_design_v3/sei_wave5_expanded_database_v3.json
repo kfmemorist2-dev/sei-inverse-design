@@ -1,0 +1,4157 @@
+{
+  "database_name": "SEI_Wave5_Expanded_Database_V3",
+  "created_utc": "2026-12-02T21:03:18.680973+00:00",
+  "research_theme": "Reaction-induced phase rearrangement and coupled inverse design of ion-electron transport networks",
+  "tentative_manuscript_title": "Reaction-directed inverse design of solid electrolyte interphases for lithium metal batteries",
+  "summary_counts": {
+    "seed_formula_library_count": 170,
+    "original_sqlite_verified_count": 36,
+    "original_sqlite_breakdown": "6 (Cij+NEB) + 2 (Cij only: Ag2S, LiCl) + 28 (missing Cij & NEB) = 36",
+    "first_batch_priority_count": 41,
+    "audited_reactions_total": 16,
+    "audited_reactions_elemental_pass": 14,
+    "audited_reactions_elemental_fail": 2
+  },
+  "admission_rules_v3": {
+    "Class_1_Intrinsically_Stable": "Grand-potential hull stable at mu_Li = mu_Li^0 (0 V vs Li/Li+); retains parent crystal phase in direct Li0 contact.",
+    "Class_2_Kinetically_Metastable": "Possesses finite thermodynamic decomposition driving force at 0 V (0 < -dPhi < threshold), yet stabilized by high anion/multivalent rearrangement barriers or interfacial confinement (e.g., Li3OCl, Li2PO3F, Li3BO3).",
+    "Class_3_Self_Passivating_Reconstructive": "Thermodynamically unstable in initial state, decomposing in-situ into multi-phase daughter networks; admitted ONLY if 3D coupled ion-electron network analysis confirms non-spanning electronic conductivity (sigma_e_z < threshold) and percolating Li+ pathways.",
+    "descriptor_safeguards": [
+      "Pugh B/G is strictly treated as an empirical shearability indicator, never a standalone guarantee of fracture toughness K_Ic.",
+      "Static 10 vol% metal short-circuit rule is abolished; electronic leakage is evaluated via 3D directional spanning percolation on spatially correlated phase-field microstructures.",
+      "MLIP (SevenNet-0) predictions are tagged `mlip_prescreened` and never conflated with `dft_verified` ground truth across redox boundaries."
+    ]
+  },
+  "original_36_sqlite_independent_audit": {
+    "sqlite_file": "d:\\\u535a\u58eb\u8bfe\u9898\\SEI\\SEI-Inverse-Design-Reproducibility\\data\\sei_crystal_phases.sqlite",
+    "independently_verified": true,
+    "counts": {
+      "complete_Cij_and_NEB": 6,
+      "partial_Cij_only": 2,
+      "missing_both_Cij_and_NEB": 28,
+      "total_unique": 36
+    },
+    "complete_6": [
+      "Li2CO3",
+      "Li2O",
+      "Li2S",
+      "Li3N",
+      "Li3PO4",
+      "LiF"
+    ],
+    "partial_2": [
+      "Ag2S",
+      "LiCl"
+    ],
+    "missing_28": [
+      "Ag2O",
+      "AgF",
+      "Al2O3",
+      "AlF3",
+      "AlN",
+      "Bi2O3",
+      "Bi2S3",
+      "BiF3",
+      "Cu2S",
+      "CuF2",
+      "CuS",
+      "Li2C2O4",
+      "Li2SO3",
+      "Li2SO4",
+      "Li3P",
+      "LiBr",
+      "LiI",
+      "LiOH",
+      "MgF2",
+      "MgO",
+      "MgS",
+      "SnF2",
+      "SnO2",
+      "SnS",
+      "SnS2",
+      "ZnF2",
+      "ZnO",
+      "ZnS"
+    ],
+    "per_formula_details": {
+      "Ag2O": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 4,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010486",
+            "spacegroup": 224,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1010604",
+            "spacegroup": 224,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Ag2S": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "partial_2_Cij_only",
+        "polymorph_rows_in_sqlite": 9,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:9011414",
+            "spacegroup": 14,
+            "quantities_count": 15,
+            "has_Cij": true,
+            "has_NEB": false,
+            "scopes": [
+              "numerically_verified_elastic_only",
+              "raw_verified_chosen_0K_route_only_no_full_hull_or_interface_stability",
+              "sampled_eigenvalues_only_no_gap_convergence_or_insulation_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "AgF": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 3,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:9008598",
+            "spacegroup": 225,
+            "quantities_count": 6,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "directional_fixed_affine_negative_shear_diagnostic_only",
+              "raw_verified_chosen_0K_route_only_no_full_hull_or_interface_stability",
+              "sampled_HSE06_eigenvalues_on_fixed_PBE_geometry"
+            ]
+          }
+        ],
+        "critical_case_notes": "Only fixed-affine 2D xy_PK2 negative shear slope recorded; full relaxed-ion 6x6 Cij missing."
+      },
+      "Al2O3": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1000017",
+            "spacegroup": 167,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1000032",
+            "spacegroup": 167,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1000442",
+            "spacegroup": 33,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1200005",
+            "spacegroup": 12,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:8103788",
+            "spacegroup": 33,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "AlF3": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 7,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1000110",
+            "spacegroup": 129,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1000238",
+            "spacegroup": 63,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1000467",
+            "spacegroup": 167,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1010465",
+            "spacegroup": 155,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1535571",
+            "spacegroup": 167,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7718472",
+            "spacegroup": 191,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "AlN": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 7,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010514",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1523095",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1535440",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1536047",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7234258",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008860",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9011657",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Bi2O3": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [],
+        "critical_case_notes": "Verified."
+      },
+      "Bi2S3": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1521540",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9003472",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9003473",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9003474",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9007375",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9007398",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "BiF3": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 6,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1527437",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1534377",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:5910056",
+            "spacegroup": 215,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7202529",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7202532",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9012315",
+            "spacegroup": 215,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Cu2S": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 7,
+        "evaluated_polymorph_details": [],
+        "critical_case_notes": "Verified."
+      },
+      "CuF2": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [],
+        "critical_case_notes": "Verified."
+      },
+      "CuS": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [],
+        "critical_case_notes": "Verified."
+      },
+      "Li2C2O4": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "MaterialsProject_OPTIMADE:mp-1190287",
+            "spacegroup": 14,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Li2CO3": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "complete_6_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 6,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1531432",
+            "spacegroup": 193,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2310703",
+            "spacegroup": 15,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008283",
+            "spacegroup": 15,
+            "quantities_count": 15,
+            "has_Cij": true,
+            "has_NEB": true,
+            "scopes": [
+              "numerically_verified_elastic_only",
+              "raw_verified_chosen_0K_route_only_no_full_hull_or_interface_stability",
+              "raw_verified_specified_path_only_no_size_network_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009641",
+            "spacegroup": 15,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009642",
+            "spacegroup": 15,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009643",
+            "spacegroup": 15,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Li2O": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "complete_6_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 9,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010064",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011372",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1514086",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1514088",
+            "spacegroup": 166,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1514092",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009059",
+            "spacegroup": 225,
+            "quantities_count": 17,
+            "has_Cij": true,
+            "has_NEB": true,
+            "scopes": [
+              "numerically_verified_elastic_only",
+              "raw_verified_specified_path_only_no_size_network_or_conductivity_admission",
+              "sampled_eigenvalues_only_no_gap_convergence_or_insulation_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Li2S": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "complete_6_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 5,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010874",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1526194",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1537944",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1539542",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009060",
+            "spacegroup": 225,
+            "quantities_count": 18,
+            "has_Cij": true,
+            "has_NEB": true,
+            "scopes": [
+              "matched_finite_rigid_slab_energy_difference",
+              "numerically_verified_elastic_only",
+              "raw_verified_specified_path_only_no_size_network_or_conductivity_admission",
+              "sampled_eigenvalues_only_no_gap_convergence_or_insulation_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Li2SO3": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 0,
+        "evaluated_polymorph_details": [],
+        "critical_case_notes": "0 single_phase crystal structures were imported in original SQLite DB!"
+      },
+      "Li2SO4": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 4,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010467",
+            "spacegroup": 14,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1544345",
+            "spacegroup": 63,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2106816",
+            "spacegroup": 14,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Li3N": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "complete_6_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 5,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1544904",
+            "spacegroup": 191,
+            "quantities_count": 5,
+            "has_Cij": false,
+            "has_NEB": true,
+            "scopes": [
+              "raw_verified_specified_path_only_no_size_network_or_conductivity_admission",
+              "snapshot_chain_barrier_with_recomputed_CI_forces"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1544905",
+            "spacegroup": 191,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:4311893",
+            "spacegroup": 191,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "project_polymorph:beta_Li3N_ideal",
+            "spacegroup": 194,
+            "quantities_count": 14,
+            "has_Cij": true,
+            "has_NEB": false,
+            "scopes": [
+              "numerically_verified_elastic_only",
+              "sampled_eigenvalues_only_no_gap_convergence_or_insulation_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Alpha-Li3N (SG 191) has NEB only while Beta-Li3N (SG 194) has Cij only; polymorphs were split!"
+      },
+      "Li3P": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:2212780",
+            "spacegroup": 194,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "Li3PO4": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "complete_6_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 7,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:5910105",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9011044",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9011924",
+            "spacegroup": 62,
+            "quantities_count": 12,
+            "has_Cij": true,
+            "has_NEB": false,
+            "scopes": [
+              "numerically_verified_elastic_only",
+              "raw_verified_chosen_0K_route_only_no_full_hull_or_interface_stability"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9012204",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9012500",
+            "spacegroup": 31,
+            "quantities_count": 18,
+            "has_Cij": true,
+            "has_NEB": true,
+            "scopes": [
+              "numerically_verified_elastic_only",
+              "raw_verified_chosen_0K_route_only_no_full_hull_or_interface_stability",
+              "raw_verified_specified_path_only_no_size_network_or_conductivity_admission",
+              "sampled_eigenvalues_only_no_gap_convergence_or_insulation_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9012821",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "project_polymorph:gamma_Li3PO4",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Gamma-Li3PO4 (SG 62) has Cij only while Beta-Li3PO4 (SG 31) has both Cij and NEB."
+      },
+      "LiBr": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 3,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1011363",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008664",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "LiCl": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "partial_2_Cij_only",
+        "polymorph_rows_in_sqlite": 4,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010326",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011314",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008665",
+            "spacegroup": 225,
+            "quantities_count": 14,
+            "has_Cij": true,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission",
+              "numerically_verified_elastic_only"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "LiF": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "complete_6_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010990",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008667",
+            "spacegroup": 225,
+            "quantities_count": 18,
+            "has_Cij": true,
+            "has_NEB": true,
+            "scopes": [
+              "matched_finite_rigid_slab_energy_difference",
+              "numerically_verified_elastic_only",
+              "raw_verified_specified_path_only_no_size_network_or_conductivity_admission",
+              "sampled_eigenvalues_only_no_gap_convergence_or_insulation_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "LiI": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1010327",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008669",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "LiOH": {
+        "category": "A_lithium_inorganic",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:9008958",
+            "spacegroup": 129,
+            "quantities_count": 4,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission",
+              "raw_verified_chosen_0K_route_only_no_full_hull_or_interface_stability"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "MgF2": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 5,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1526229",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1526236",
+            "spacegroup": 205,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9007434",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9007534",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009075",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "MgO": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1000053",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011116",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011117",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011118",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011173",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011193",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011326",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:4001309",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "MgS": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:8104342",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008672",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "SnF2": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 2,
+        "evaluated_polymorph_details": [],
+        "critical_case_notes": "Verified."
+      },
+      "SnO2": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1000062",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1526637",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1534785",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2101853",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2104743",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2104754",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:5000224",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9007533",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "SnS": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1011253",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1537798",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:8104250",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:8104281",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008295",
+            "spacegroup": 63,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9008785",
+            "spacegroup": 62,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "SnS2": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1011330",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038069",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038070",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038071",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038072",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038073",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038074",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:7038075",
+            "spacegroup": 164,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "ZnF2": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 3,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:2103615",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9007539",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:9009079",
+            "spacegroup": 136,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "ZnO": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1011258",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1011259",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1534836",
+            "spacegroup": 225,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1537875",
+            "spacegroup": 216,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1577381",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2107059",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2300112",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2300113",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      },
+      "ZnS": {
+        "category": "B_functional_candidate",
+        "audit_bucket": "incomplete_28_missing_Cij_and_NEB",
+        "polymorph_rows_in_sqlite": 8,
+        "evaluated_polymorph_details": [
+          {
+            "single_phase_id": "COD:1011196",
+            "spacegroup": 186,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1100043",
+            "spacegroup": 216,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:1538617",
+            "spacegroup": 216,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          },
+          {
+            "single_phase_id": "COD:2310815",
+            "spacegroup": 156,
+            "quantities_count": 3,
+            "has_Cij": false,
+            "has_NEB": false,
+            "scopes": [
+              "Level1_raw_verified_parent_sampled_eigenvalues_only_no_full_gap_phase_or_conductivity_admission"
+            ]
+          }
+        ],
+        "critical_case_notes": "Verified."
+      }
+    }
+  },
+  "reaction_stoichiometry_audit_16": [
+    {
+      "id": "R01",
+      "equation": "Li3N + 2LiCl -> Li5NCl2",
+      "lhs": {
+        "Li3N": 1,
+        "LiCl": 2
+      },
+      "rhs": {
+        "Li5NCl2": 1
+      },
+      "reaction_class": "nitridohalide_solid_solution",
+      "reference_doi": "10.1039/D4TA07521H",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Cl": 2.0,
+        "Li": 5.0,
+        "N": 1.0
+      },
+      "rhs_element_counts": {
+        "Cl": 2.0,
+        "Li": 5.0,
+        "N": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R02",
+      "equation": "2Li3N + 3LiCl -> Li9N2Cl3",
+      "lhs": {
+        "Li3N": 2,
+        "LiCl": 3
+      },
+      "rhs": {
+        "Li9N2Cl3": 1
+      },
+      "reaction_class": "nitridohalide_solid_solution",
+      "reference_doi": "10.1039/D4TA07521H",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Cl": 3.0,
+        "Li": 9.0,
+        "N": 2.0
+      },
+      "rhs_element_counts": {
+        "Cl": 3.0,
+        "Li": 9.0,
+        "N": 2.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R03",
+      "equation": "Li3N + 3LiBr -> Li6NBr3",
+      "lhs": {
+        "Li3N": 1,
+        "LiBr": 3
+      },
+      "rhs": {
+        "Li6NBr3": 1
+      },
+      "reaction_class": "nitridohalide_solid_solution",
+      "reference_doi": "10.1016/S0167-2738(97)00499-2",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Br": 3.0,
+        "Li": 6.0,
+        "N": 1.0
+      },
+      "rhs_element_counts": {
+        "Br": 3.0,
+        "Li": 6.0,
+        "N": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R04",
+      "equation": "Li2O + LiCl -> Li3OCl",
+      "lhs": {
+        "Li2O": 1,
+        "LiCl": 1
+      },
+      "rhs": {
+        "Li3OCl": 1
+      },
+      "reaction_class": "antiperovskite_metastability_check",
+      "reference_doi": "10.1021/ja3057527",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Cl": 1.0,
+        "Li": 3.0,
+        "O": 1.0
+      },
+      "rhs_element_counts": {
+        "Cl": 1.0,
+        "Li": 3.0,
+        "O": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R05",
+      "equation": "LiOH + LiF -> Li2OHF",
+      "lhs": {
+        "LiOH": 1,
+        "LiF": 1
+      },
+      "rhs": {
+        "Li2OHF": 1
+      },
+      "reaction_class": "hydroxyhalide_formation",
+      "reference_doi": "10.1021/jacs.6b00061",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "F": 1.0,
+        "H": 1.0,
+        "Li": 2.0,
+        "O": 1.0
+      },
+      "rhs_element_counts": {
+        "F": 1.0,
+        "H": 1.0,
+        "Li": 2.0,
+        "O": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R06",
+      "equation": "Li2OHF + 2Li -> Li2O + LiF + LiH",
+      "lhs": {
+        "Li2OHF": 1,
+        "Li": 2
+      },
+      "rhs": {
+        "Li2O": 1,
+        "LiF": 1,
+        "LiH": 1
+      },
+      "reaction_class": "hydroxyhalide_Li0_competing_reduction",
+      "reference_doi": "10.1038/s41560-018-0196-y",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "F": 1.0,
+        "H": 1.0,
+        "Li": 4.0,
+        "O": 1.0
+      },
+      "rhs_element_counts": {
+        "F": 1.0,
+        "H": 1.0,
+        "Li": 4.0,
+        "O": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R07",
+      "equation": "Li2OHCl + 2Li -> Li2O + LiCl + LiH",
+      "lhs": {
+        "Li2OHCl": 1,
+        "Li": 2
+      },
+      "rhs": {
+        "Li2O": 1,
+        "LiCl": 1,
+        "LiH": 1
+      },
+      "reaction_class": "hydroxyhalide_Li0_competing_reduction",
+      "reference_doi": "10.1002/anie.201608443",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Cl": 1.0,
+        "H": 1.0,
+        "Li": 4.0,
+        "O": 1.0
+      },
+      "rhs_element_counts": {
+        "Cl": 1.0,
+        "H": 1.0,
+        "Li": 4.0,
+        "O": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R08",
+      "equation": "Li3YCl6 + 3Li -> 6LiCl + Y",
+      "lhs": {
+        "Li3YCl6": 1,
+        "Li": 3
+      },
+      "rhs": {
+        "LiCl": 6,
+        "Y": 1
+      },
+      "reaction_class": "halide_electrolyte_metallic_Y0_reduction",
+      "reference_doi": "10.1021/acsami.4c18912",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Cl": 6.0,
+        "Li": 6.0,
+        "Y": 1.0
+      },
+      "rhs_element_counts": {
+        "Cl": 6.0,
+        "Li": 6.0,
+        "Y": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R09",
+      "equation": "Li4SnS4 + 4Li -> 4Li2S + Sn",
+      "lhs": {
+        "Li4SnS4": 1,
+        "Li": 4
+      },
+      "rhs": {
+        "Li2S": 4,
+        "Sn": 1
+      },
+      "reaction_class": "thiostannate_reductive_reconstruction",
+      "reference_doi": "10.1021/acsami.9b16341",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Li": 8.0,
+        "S": 4.0,
+        "Sn": 1.0
+      },
+      "rhs_element_counts": {
+        "Li": 8.0,
+        "S": 4.0,
+        "Sn": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R10",
+      "equation": "Mg3N2 + Li3N -> 3LiMgN",
+      "lhs": {
+        "Mg3N2": 1,
+        "Li3N": 1
+      },
+      "rhs": {
+        "LiMgN": 3
+      },
+      "reaction_class": "electropositive_ternary_nitride_synthesis",
+      "reference_doi": "10.1002/advs.201600517",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Li": 3.0,
+        "Mg": 3.0,
+        "N": 3.0
+      },
+      "rhs_element_counts": {
+        "Li": 3.0,
+        "Mg": 3.0,
+        "N": 3.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R11",
+      "equation": "LaF3 + 3Li -> 3LiF + La",
+      "lhs": {
+        "LaF3": 1,
+        "Li": 3
+      },
+      "rhs": {
+        "LiF": 3,
+        "La": 1
+      },
+      "reaction_class": "rare_earth_fluoride_reducibility_audit",
+      "reference_doi": "10.1038/s41467-022-35124-x",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "F": 3.0,
+        "La": 1.0,
+        "Li": 3.0
+      },
+      "rhs_element_counts": {
+        "F": 3.0,
+        "La": 1.0,
+        "Li": 3.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R12",
+      "equation": "3Li2S + Li3N -> Li9S3N",
+      "lhs": {
+        "Li2S": 3,
+        "Li3N": 1
+      },
+      "rhs": {
+        "Li9S3N": 1
+      },
+      "reaction_class": "thionitride_antifluorite_solid_solution",
+      "reference_doi": "10.1039/C9TA03245B",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "Li": 9.0,
+        "N": 1.0,
+        "S": 3.0
+      },
+      "rhs_element_counts": {
+        "Li": 9.0,
+        "N": 1.0,
+        "S": 3.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R13",
+      "equation": "LiPF6 + 3Li2O -> Li2PO3F + 5LiF",
+      "lhs": {
+        "LiPF6": 1,
+        "Li2O": 3
+      },
+      "rhs": {
+        "Li2PO3F": 1,
+        "LiF": 5
+      },
+      "reaction_class": "fluorophosphate_oxide_scavenging",
+      "reference_doi": "10.1038/s41560-019-0428-9",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "F": 6.0,
+        "Li": 7.0,
+        "O": 3.0,
+        "P": 1.0
+      },
+      "rhs_element_counts": {
+        "F": 6.0,
+        "Li": 7.0,
+        "O": 3.0,
+        "P": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R14",
+      "equation": "2LiOH + 2Li -> 2Li2O + H2",
+      "lhs": {
+        "LiOH": 2,
+        "Li": 2
+      },
+      "rhs": {
+        "Li2O": 2,
+        "H2": 1
+      },
+      "reaction_class": "competing_H2_gassing_on_Li0",
+      "reference_doi": "10.1038/s41560-018-0196-y",
+      "elemental_conservation_passed": true,
+      "lhs_element_counts": {
+        "H": 2.0,
+        "Li": 4.0,
+        "O": 2.0
+      },
+      "rhs_element_counts": {
+        "H": 2.0,
+        "Li": 4.0,
+        "O": 2.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R15",
+      "equation": "SnF2 + Li2S -> LiF + Li4SnS4",
+      "lhs": {
+        "SnF2": 1,
+        "Li2S": 1
+      },
+      "rhs": {
+        "LiF": 1,
+        "Li4SnS4": 1
+      },
+      "reaction_class": "prior_report_unbalanced_error_flagged",
+      "reference_doi": "audit_rejected",
+      "elemental_conservation_passed": false,
+      "lhs_element_counts": {
+        "F": 2.0,
+        "Li": 2.0,
+        "S": 1.0,
+        "Sn": 1.0
+      },
+      "rhs_element_counts": {
+        "F": 1.0,
+        "Li": 5.0,
+        "S": 4.0,
+        "Sn": 1.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    },
+    {
+      "id": "R16",
+      "equation": "LiC6H18NSi2 -> Li3N + C6H18Si2",
+      "lhs": {
+        "LiC6H18NSi2": 1
+      },
+      "rhs": {
+        "Li3N": 1,
+        "C6H18Si2": 1
+      },
+      "reaction_class": "unvalidated_single_source_LiHMDS_to_Li3N_rejected",
+      "reference_doi": "audit_rejected",
+      "elemental_conservation_passed": false,
+      "lhs_element_counts": {
+        "C": 6.0,
+        "H": 18.0,
+        "Li": 1.0,
+        "N": 1.0,
+        "Si": 2.0
+      },
+      "rhs_element_counts": {
+        "C": 6.0,
+        "H": 18.0,
+        "Li": 3.0,
+        "N": 1.0,
+        "Si": 2.0
+      },
+      "thermodynamic_validation_state": "pending_DFT_and_open_hull_validation",
+      "kinetic_validation_state": "pending_NEB_and_interfacial_barrier_validation"
+    }
+  ],
+  "seed_formulas_170": [
+    {
+      "formula": "Li9N2Cl3",
+      "canonical_reduced_formula": "Cl3Li9N2",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "nitride_halide_solid_solution",
+      "reference_doi": "10.1039/D4TA07521H",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Li_{1+2x}Cl_{1-x}N_x (x=0.40) Li-deficient antifluorite solid solution"
+    },
+    {
+      "formula": "Li5NCl2",
+      "canonical_reduced_formula": "Cl2Li5N",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "nitride_halide_solid_solution",
+      "reference_doi": "10.1039/D4TA07521H",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Li_{1+2x}Cl_{1-x}N_x (x=0.333); ordered vs disordered vacancy configurations"
+    },
+    {
+      "formula": "Li4NCl",
+      "canonical_reduced_formula": "ClLi4N",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "nitride_halide_solid_solution",
+      "reference_doi": "10.1039/D4TA07521H",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Li_{1+2x}Cl_{1-x}N_x (x=0.50) high-N endpoint / layered vs antifluorite polymorphs"
+    },
+    {
+      "formula": "LiMgN",
+      "canonical_reduced_formula": "LiMgN",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "electropositive_ternary_nitride",
+      "reference_doi": "10.1002/advs.201600517",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Antifluorite ternary nitride; test vacancy-mediated Li+ migration & heterointerfaces"
+    },
+    {
+      "formula": "LiCaN",
+      "canonical_reduced_formula": "CaLiN",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "electropositive_ternary_nitride",
+      "reference_doi": "10.1002/advs.201600517",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Large-cation electropositive ternary nitride"
+    },
+    {
+      "formula": "Li3AlN2",
+      "canonical_reduced_formula": "AlLi3N2",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "electropositive_ternary_nitride",
+      "reference_doi": "10.1002/advs.201600517",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Ia-3 ordered antifluorite superstructure predicted to resist Li0 reduction"
+    },
+    {
+      "formula": "Li3BN2",
+      "canonical_reduced_formula": "BLi3N2",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "electropositive_ternary_nitride",
+      "reference_doi": "10.1002/advs.201600517",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Linear [N=B=N]^3- polyanion nitride"
+    },
+    {
+      "formula": "Li5SiN3",
+      "canonical_reduced_formula": "Li5N3Si",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P0",
+      "family": "electropositive_ternary_nitride",
+      "reference_doi": "10.1002/advs.201600517",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Ia-3 antifluorite derivative with tetrahedral SiN4 units & intrinsic Li vacancies"
+    },
+    {
+      "formula": "Li10N3Br",
+      "canonical_reduced_formula": "BrLi10N3",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "nitride_halide_thionitride",
+      "reference_doi": "10.1002/anie.200502418",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "N-rich lithium nitridobromide fast-ion framework"
+    },
+    {
+      "formula": "Li6NBr3",
+      "canonical_reduced_formula": "Br3Li6N",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "nitride_halide_thionitride",
+      "reference_doi": "10.1016/S0167-2738(97)00499-2",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Br-rich antifluorite-derivative nitridobromide"
+    },
+    {
+      "formula": "Li9S3N",
+      "canonical_reduced_formula": "Li9NS3",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "nitride_halide_thionitride",
+      "reference_doi": "10.1039/C9TA03245B",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Pm-3m / Fm-3m antifluorite thionitride solid solution Li_{2+x}S_{1-x}N_x (x=0.25)"
+    },
+    {
+      "formula": "Li2Se",
+      "canonical_reduced_formula": "Li2Se",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "chalcogenide_solid_solution",
+      "reference_doi": "10.1038/s41560-021-00952-0",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Antifluorite selenide; lattice softening vs Em"
+    },
+    {
+      "formula": "Li2Te",
+      "canonical_reduced_formula": "Li2Te",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "chalcogenide_solid_solution",
+      "reference_doi": "10.1002/anie.202107966",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Ultra-soft antifluorite telluride"
+    },
+    {
+      "formula": "Li4SSe",
+      "canonical_reduced_formula": "Li4SSe",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "chalcogenide_solid_solution",
+      "reference_doi": "10.1038/s41586-025-08612-8",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Mixed-chalcogenide antifluorite solid solution Li2S_{0.5}Se_{0.5}"
+    },
+    {
+      "formula": "Li3AgS2",
+      "canonical_reduced_formula": "AgLi3S2",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "chalcogenide_solid_solution",
+      "reference_doi": "10.1038/s41586-025-08612-8",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Ag-substituted sulfide solid solution; Class 3 percolation benchmark"
+    },
+    {
+      "formula": "Li3OCl",
+      "canonical_reduced_formula": "ClLi3O",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "antiperovskite_hydroxyhalide",
+      "reference_doi": "10.1021/ja3057527",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_2_Kinetically_Metastable",
+      "scientific_note": "Metastable vs Li2O+LiCl at 0 K; test Class 2 kinetic trapping via slow O2-/Cl- diffusion"
+    },
+    {
+      "formula": "Li3OBr",
+      "canonical_reduced_formula": "BrLi3O",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "antiperovskite_hydroxyhalide",
+      "reference_doi": "10.1039/C5EE01269D",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_2_Kinetically_Metastable",
+      "scientific_note": "Metastable antiperovskite; anion-size tuning"
+    },
+    {
+      "formula": "Li2OHF",
+      "canonical_reduced_formula": "FHLi2O",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "antiperovskite_hydroxyhalide",
+      "reference_doi": "10.1021/jacs.6b00061",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Hydroxyfluoride; must audit competing LiH + Li2O + H2 reduction routes"
+    },
+    {
+      "formula": "Li2OHCl",
+      "canonical_reduced_formula": "ClHLi2O",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "antiperovskite_hydroxyhalide",
+      "reference_doi": "10.1002/anie.201608443",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Hydroxychloride; polymorphic orthorhombic/cubic proton-correlated transport"
+    },
+    {
+      "formula": "LiH",
+      "canonical_reduced_formula": "HLi",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "antiperovskite_hydroxyhalide",
+      "reference_doi": "10.1038/s41560-018-0196-y",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Mandatory competing hydride reduction product of OH-/H2O at Li0"
+    },
+    {
+      "formula": "Li2PO3F",
+      "canonical_reduced_formula": "FLi2O3P",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "oxyanion_network",
+      "reference_doi": "10.1038/s41560-019-0428-9",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_2_Kinetically_Metastable",
+      "scientific_note": "LiPF6/LiPO2F2 hydrolysis-rearrangement fluorophosphate"
+    },
+    {
+      "formula": "Li3BO3",
+      "canonical_reduced_formula": "BLi3O3",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "oxyanion_network",
+      "reference_doi": "10.1021/acsenergylett.0c00412",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_2_Kinetically_Metastable",
+      "scientific_note": "Monoclinic borate interphase builder"
+    },
+    {
+      "formula": "Li2B4O7",
+      "canonical_reduced_formula": "B4Li2O7",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "oxyanion_network",
+      "reference_doi": "10.1016/j.jpowsour.2020.228910",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_2_Kinetically_Metastable",
+      "scientific_note": "Polymeric tetraborate glass-ceramic former"
+    },
+    {
+      "formula": "Li3PO3S",
+      "canonical_reduced_formula": "Li3O3PS",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "oxyanion_network",
+      "reference_doi": "10.1021/acs.chemmater.0c01523",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_2_Kinetically_Metastable",
+      "scientific_note": "Monothiophosphate oxysulfide bridge"
+    },
+    {
+      "formula": "LaF3",
+      "canonical_reduced_formula": "F3La",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "ag_free_fluoride",
+      "reference_doi": "10.1038/s41467-022-35124-x",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Tysonite fluoride; must audit R11 LaF3 + 3Li -> 3LiF + La0 vs kinetic passivation!"
+    },
+    {
+      "formula": "CaF2",
+      "canonical_reduced_formula": "CaF2",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "ag_free_fluoride",
+      "reference_doi": "10.1002/aenm.202102607",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Fluorite CaF2; grand-potential stability window check"
+    },
+    {
+      "formula": "SrF2",
+      "canonical_reduced_formula": "F2Sr",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "ag_free_fluoride",
+      "reference_doi": "10.1021/acsnano.3c04122",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Fluorite SrF2; test true 0V immunity vs Li0"
+    },
+    {
+      "formula": "CsF",
+      "canonical_reduced_formula": "CsF",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P1",
+      "family": "ag_free_fluoride",
+      "reference_doi": "10.1021/ja312644h",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Rock-salt/CsCl polymorph audit & electrostatic shielding check"
+    },
+    {
+      "formula": "Li4SnS4",
+      "canonical_reduced_formula": "Li4S4Sn",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P2",
+      "family": "reconstructive_percolation_probe",
+      "reference_doi": "10.1021/acsami.9b16341",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Reconstructs to Li2S + Li-Sn alloys upon Li0 contact (R09)"
+    },
+    {
+      "formula": "Li3YCl6",
+      "canonical_reduced_formula": "Cl6Li3Y",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P2",
+      "family": "reconstructive_percolation_probe",
+      "reference_doi": "10.1021/acsami.4c18912",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Confirmed Y0 metallic formation at Li0 (2025 ACS AMI, R08)"
+    },
+    {
+      "formula": "LiAgS",
+      "canonical_reduced_formula": "AgLiS",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P2",
+      "family": "reconstructive_percolation_probe",
+      "reference_doi": "10.1038/s41586-025-08612-8",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Ternary Ag-Li-S intermediate toward Ag0/Li-Ag + Li2S"
+    },
+    {
+      "formula": "Li3Bi",
+      "canonical_reduced_formula": "BiLi3",
+      "in_original_36": false,
+      "in_first_batch_41": true,
+      "priority_tier": "P2",
+      "family": "reconstructive_percolation_probe",
+      "reference_doi": "10.1002/adma.202002550",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Narrow-gap Zintl phase formed via BiF3/Bi2S3 reduction; percolation morphology test"
+    },
+    {
+      "formula": "LiF",
+      "canonical_reduced_formula": "FLi",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1038/s41560-019-0384-4",
+      "validation_state": "complete_6_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Classic rock-salt halide benchmark control"
+    },
+    {
+      "formula": "Li3N",
+      "canonical_reduced_formula": "Li3N",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1063/1.435460",
+      "validation_state": "complete_6_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Classic alpha (P6/mmm) & beta (P6_3/mmc) nitride benchmark control"
+    },
+    {
+      "formula": "Li2O",
+      "canonical_reduced_formula": "Li2O",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1149/1.2129435",
+      "validation_state": "complete_6_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Classic antifluorite oxide benchmark control"
+    },
+    {
+      "formula": "Li2S",
+      "canonical_reduced_formula": "Li2S",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1038/s41586-025-08612-8",
+      "validation_state": "complete_6_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Classic antifluorite sulfide benchmark control"
+    },
+    {
+      "formula": "AgF",
+      "canonical_reduced_formula": "AgF",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1038/s41586-025-08612-8",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Nature 2025 silver halide precursor control"
+    },
+    {
+      "formula": "Ag2S",
+      "canonical_reduced_formula": "Ag2S",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1038/s41586-025-08612-8",
+      "validation_state": "partial_2_Cij_only",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Nature 2025 silver chalcogenide control"
+    },
+    {
+      "formula": "LiCl",
+      "canonical_reduced_formula": "ClLi",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1039/D4TA07521H",
+      "validation_state": "partial_2_Cij_only",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Halide reactant/product endpoint for R01, R02, R04, R07, R08"
+    },
+    {
+      "formula": "LiBr",
+      "canonical_reduced_formula": "BrLi",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1039/C5EE01269D",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_1_Intrinsically_Stable",
+      "scientific_note": "Bromide reactant/product endpoint for R03, Li3OBr"
+    },
+    {
+      "formula": "LiOH",
+      "canonical_reduced_formula": "HLiO",
+      "in_original_36": true,
+      "in_first_batch_41": true,
+      "priority_tier": "Control",
+      "family": "classic_and_nature_benchmark",
+      "reference_doi": "10.1038/s41560-018-0196-y",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Class_3_Self_Passivating_or_Reconstructive",
+      "scientific_note": "Hydroxide reactant endpoint for R05 and competing H2/LiH routes"
+    },
+    {
+      "formula": "Li2CO3",
+      "canonical_reduced_formula": "CLi2O3",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "complete_6_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Li3PO4",
+      "canonical_reduced_formula": "Li3O4P",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "complete_6_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Gamma-Li3PO4 (SG 62) has Cij only while Beta-Li3PO4 (SG 31) has both Cij and NEB."
+    },
+    {
+      "formula": "Li2C2O4",
+      "canonical_reduced_formula": "CLiO2",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Li2SO4",
+      "canonical_reduced_formula": "Li2O4S",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Li2SO3",
+      "canonical_reduced_formula": "Li2O3S",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "0 single_phase crystal structures were imported in original SQLite DB!"
+    },
+    {
+      "formula": "Li3P",
+      "canonical_reduced_formula": "Li3P",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "LiI",
+      "canonical_reduced_formula": "ILi",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "A_lithium_inorganic",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Ag2O",
+      "canonical_reduced_formula": "Ag2O",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Al2O3",
+      "canonical_reduced_formula": "Al2O3",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "AlF3",
+      "canonical_reduced_formula": "AlF3",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "AlN",
+      "canonical_reduced_formula": "AlN",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Bi2O3",
+      "canonical_reduced_formula": "Bi2O3",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Bi2S3",
+      "canonical_reduced_formula": "Bi2S3",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "BiF3",
+      "canonical_reduced_formula": "BiF3",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Cu2S",
+      "canonical_reduced_formula": "Cu2S",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "CuF2",
+      "canonical_reduced_formula": "CuF2",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "CuS",
+      "canonical_reduced_formula": "CuS",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "MgF2",
+      "canonical_reduced_formula": "F2Mg",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "MgO",
+      "canonical_reduced_formula": "MgO",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "MgS",
+      "canonical_reduced_formula": "MgS",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "SnF2",
+      "canonical_reduced_formula": "F2Sn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "SnO2",
+      "canonical_reduced_formula": "O2Sn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "SnS",
+      "canonical_reduced_formula": "SSn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "SnS2",
+      "canonical_reduced_formula": "S2Sn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "ZnF2",
+      "canonical_reduced_formula": "F2Zn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "ZnO",
+      "canonical_reduced_formula": "OZn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "ZnS",
+      "canonical_reduced_formula": "SZn",
+      "in_original_36": true,
+      "in_first_batch_41": false,
+      "priority_tier": "Original36_Audit",
+      "family": "B_functional_candidate",
+      "reference_doi": "original_sqlite_v1",
+      "validation_state": "incomplete_28_missing_Cij_and_NEB",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Verified."
+    },
+    {
+      "formula": "Li7N2Cl",
+      "canonical_reduced_formula": "ClLi7N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li11N3Cl2",
+      "canonical_reduced_formula": "Cl2Li11N3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li13N4Cl",
+      "canonical_reduced_formula": "ClLi13N4",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3NF2",
+      "canonical_reduced_formula": "F2Li3N",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5NF2",
+      "canonical_reduced_formula": "F2Li5N",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7N2F",
+      "canonical_reduced_formula": "FLi7N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5NBr2",
+      "canonical_reduced_formula": "Br2Li5N",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li9N2Br3",
+      "canonical_reduced_formula": "Br3Li9N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li4NBr",
+      "canonical_reduced_formula": "BrLi4N",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7N2I",
+      "canonical_reduced_formula": "ILi7N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5NI2",
+      "canonical_reduced_formula": "I2Li5N",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6NI3",
+      "canonical_reduced_formula": "I3Li6N",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li9N2I3",
+      "canonical_reduced_formula": "I3Li9N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiSrN",
+      "canonical_reduced_formula": "LiNSr",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiBaN",
+      "canonical_reduced_formula": "BaLiN",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiZnN",
+      "canonical_reduced_formula": "LiNZn",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiBeN",
+      "canonical_reduced_formula": "BeLiN",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3GaN2",
+      "canonical_reduced_formula": "GaLi3N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3InN2",
+      "canonical_reduced_formula": "InLi3N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5GeN3",
+      "canonical_reduced_formula": "GeLi5N3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5TiN3",
+      "canonical_reduced_formula": "Li5N3Ti",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7PN4",
+      "canonical_reduced_formula": "Li7N4P",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7VN4",
+      "canonical_reduced_formula": "Li7N4V",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7NbN4",
+      "canonical_reduced_formula": "Li7N4Nb",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7TaN4",
+      "canonical_reduced_formula": "Li7N4Ta",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2ZrN2",
+      "canonical_reduced_formula": "Li2N2Zr",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2HfN2",
+      "canonical_reduced_formula": "HfLi2N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2CeN2",
+      "canonical_reduced_formula": "CeLi2N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li4FeN2",
+      "canonical_reduced_formula": "FeLi4N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Mg3N2",
+      "canonical_reduced_formula": "Mg3N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Ca3N2",
+      "canonical_reduced_formula": "Ca3N2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Sr3N2",
+      "canonical_reduced_formula": "N2Sr3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "BN",
+      "canonical_reduced_formula": "BN",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Si3N4",
+      "canonical_reduced_formula": "N4Si3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiSi2N3",
+      "canonical_reduced_formula": "LiN3Si2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2SiN2",
+      "canonical_reduced_formula": "Li2N2Si",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7S2N",
+      "canonical_reduced_formula": "Li7NS2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li11S4N",
+      "canonical_reduced_formula": "Li11NS4",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5SN",
+      "canonical_reduced_formula": "Li5NS",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li9Se3N",
+      "canonical_reduced_formula": "Li9NSe3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6SSe2",
+      "canonical_reduced_formula": "Li6SSe2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6S2Se",
+      "canonical_reduced_formula": "Li6S2Se",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li4STe",
+      "canonical_reduced_formula": "Li4STe",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3PS4",
+      "canonical_reduced_formula": "Li3PS4",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li7P3S11",
+      "canonical_reduced_formula": "Li7P3S11",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li4P2S6",
+      "canonical_reduced_formula": "Li2PS3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6PS5Cl",
+      "canonical_reduced_formula": "ClLi6PS5",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6PS5Br",
+      "canonical_reduced_formula": "BrLi6PS5",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6PS5I",
+      "canonical_reduced_formula": "ILi6PS5",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li10GeP2S12",
+      "canonical_reduced_formula": "GeLi10P2S12",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li10SnP2S12",
+      "canonical_reduced_formula": "Li10P2S12Sn",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2S2",
+      "canonical_reduced_formula": "LiS",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2Se2",
+      "canonical_reduced_formula": "LiSe",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3OI",
+      "canonical_reduced_formula": "ILi3O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3OF",
+      "canonical_reduced_formula": "FLi3O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6OCl4",
+      "canonical_reduced_formula": "Cl4Li6O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6OBr4",
+      "canonical_reduced_formula": "Br4Li6O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2OHBr",
+      "canonical_reduced_formula": "BrHLi2O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2OHI",
+      "canonical_reduced_formula": "HILi2O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3SBF4",
+      "canonical_reduced_formula": "BF4Li3S",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5OCl3",
+      "canonical_reduced_formula": "Cl3Li5O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li5OBr3",
+      "canonical_reduced_formula": "Br3Li5O",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiPO2F2",
+      "canonical_reduced_formula": "F2LiO2P",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiPF6",
+      "canonical_reduced_formula": "F6LiP",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiBF4",
+      "canonical_reduced_formula": "BF4Li",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li4P2O7",
+      "canonical_reduced_formula": "Li4O7P2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiPO3",
+      "canonical_reduced_formula": "LiO3P",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiB3O5",
+      "canonical_reduced_formula": "B3LiO5",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li4B2O5",
+      "canonical_reduced_formula": "B2Li4O5",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li6B4O9",
+      "canonical_reduced_formula": "B4Li6O9",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiBO2",
+      "canonical_reduced_formula": "BLiO2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3BO2F2",
+      "canonical_reduced_formula": "BF2Li3O2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2PO2F3",
+      "canonical_reduced_formula": "F3Li2O2P",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiSO3F",
+      "canonical_reduced_formula": "FLiO3S",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2S2O4",
+      "canonical_reduced_formula": "LiO2S",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2S2O3",
+      "canonical_reduced_formula": "Li2O3S2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiNO2",
+      "canonical_reduced_formula": "LiNO2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiNO3",
+      "canonical_reduced_formula": "LiNO3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3InCl6",
+      "canonical_reduced_formula": "Cl6InLi3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3ScCl6",
+      "canonical_reduced_formula": "Cl6Li3Sc",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3ErCl6",
+      "canonical_reduced_formula": "Cl6ErLi3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3LaCl6",
+      "canonical_reduced_formula": "Cl6LaLi3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2MgCl4",
+      "canonical_reduced_formula": "Cl4Li2Mg",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2ZnCl4",
+      "canonical_reduced_formula": "Cl4Li2Zn",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2ZrCl6",
+      "canonical_reduced_formula": "Cl6Li2Zr",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3AlF6",
+      "canonical_reduced_formula": "AlF6Li3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2SiF6",
+      "canonical_reduced_formula": "F6Li2Si",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li2TiF6",
+      "canonical_reduced_formula": "F6Li2Ti",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "YF3",
+      "canonical_reduced_formula": "F3Y",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "YCl3",
+      "canonical_reduced_formula": "Cl3Y",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LaCl3",
+      "canonical_reduced_formula": "Cl3La",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "CeF3",
+      "canonical_reduced_formula": "CeF3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "BaF2",
+      "canonical_reduced_formula": "BaF2",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "CsCl",
+      "canonical_reduced_formula": "ClCs",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "CsBr",
+      "canonical_reduced_formula": "BrCs",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "RbF",
+      "canonical_reduced_formula": "FRb",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "KF",
+      "canonical_reduced_formula": "FK",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3Sb",
+      "canonical_reduced_formula": "Li3Sb",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3As",
+      "canonical_reduced_formula": "AsLi3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "LiAg",
+      "canonical_reduced_formula": "AgLi",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li3Ag",
+      "canonical_reduced_formula": "AgLi3",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    },
+    {
+      "formula": "Li9Ag4",
+      "canonical_reduced_formula": "Ag4Li9",
+      "in_original_36": false,
+      "in_first_batch_41": false,
+      "priority_tier": "Wave5_Extended_Seed",
+      "family": "extended_chemical_space_and_open_hull_endpoints",
+      "reference_doi": "wave5_chemical_space_v3",
+      "validation_state": "unvalidated_seed",
+      "admission_class_hypothesis": "Pending_Open_Hull_Audit",
+      "scientific_note": "Wave 5 expanded seed / Li-open grand-potential competing phase endpoint"
+    }
+  ]
+}
