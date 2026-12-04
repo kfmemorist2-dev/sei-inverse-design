@@ -1,0 +1,27 @@
+data_LiYF4_mp3941
+_cell_length_a    5.288774
+_cell_length_b    4.999219
+_cell_length_c    5.286185
+_cell_angle_alpha 89.254198
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.755932 0.000000 0.750000
+ Li2 Li 0.244068 0.000000 0.250000
+ Y1 Y 0.749337 0.500000 0.250000
+ Y2 Y 0.250663 0.500000 0.750000
+ F1 F 0.433940 0.260909 0.069105
+ F2 F 0.433940 0.739091 0.430895
+ F3 F 0.935393 0.260084 0.938348
+ F4 F 0.935393 0.739916 0.561652
+ F5 F 0.064607 0.739916 0.061652
+ F6 F 0.064607 0.260084 0.438348
+ F7 F 0.566060 0.260909 0.569105
+ F8 F 0.566060 0.739091 0.930895

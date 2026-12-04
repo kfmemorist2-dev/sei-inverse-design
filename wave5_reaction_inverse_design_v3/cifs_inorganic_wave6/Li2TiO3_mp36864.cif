@@ -1,0 +1,27 @@
+data_Li2TiO3_mp36864
+_cell_length_a    4.993562
+_cell_length_b    4.993562
+_cell_length_c    5.034091
+_cell_angle_alpha 78.912541
+_cell_angle_beta  78.912541
+_cell_angle_gamma 118.022250
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.919412 0.080588 0.750000
+ Li2 Li 0.243726 0.756274 0.750000
+ Li3 Li 0.080588 0.919412 0.250000
+ Li4 Li 0.756274 0.243726 0.250000
+ Ti1 Ti 0.589602 0.410398 0.750000
+ Ti2 Ti 0.410398 0.589602 0.250000
+ O1 O 0.649385 0.798330 0.488807
+ O2 O 0.350615 0.201670 0.511193
+ O3 O 0.201670 0.350615 0.011193
+ O4 O 0.000000 0.500000 0.500000
+ O5 O 0.798330 0.649385 0.988807
+ O6 O 0.500000 0.000000 0.000000

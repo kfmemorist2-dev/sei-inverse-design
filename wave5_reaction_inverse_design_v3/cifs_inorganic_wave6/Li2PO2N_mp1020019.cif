@@ -1,0 +1,27 @@
+data_Li2PO2N_mp1020019
+_cell_length_a    5.330402
+_cell_length_b    5.330402
+_cell_length_c    4.748969
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 118.371994
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.325136 0.993793 0.501556
+ Li2 Li 0.993793 0.325136 0.501556
+ Li3 Li 0.674864 0.006207 0.001556
+ Li4 Li 0.006207 0.674864 0.001556
+ P1 P 0.653750 0.653750 0.498511
+ P2 P 0.346250 0.346250 0.998511
+ N1 N 0.387000 0.387000 0.341176
+ N2 N 0.613000 0.613000 0.841176
+ O1 O 0.944497 0.666403 0.419101
+ O2 O 0.666403 0.944497 0.419101
+ O3 O 0.055503 0.333597 0.919101
+ O4 O 0.333597 0.055503 0.919101

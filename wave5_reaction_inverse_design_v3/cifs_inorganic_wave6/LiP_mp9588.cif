@@ -1,0 +1,31 @@
+data_LiP_mp9588
+_cell_length_a    4.929832
+_cell_length_b    5.582049
+_cell_length_c    9.066078
+_cell_angle_alpha 95.023323
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.387328 0.112909 0.329450
+ Li2 Li 0.887328 0.387091 0.170550
+ Li3 Li 0.612672 0.887091 0.670550
+ Li4 Li 0.112672 0.612909 0.829450
+ Li5 Li 0.660145 0.801807 0.030625
+ Li6 Li 0.160145 0.698193 0.469375
+ Li7 Li 0.339855 0.198193 0.969375
+ Li8 Li 0.839855 0.301807 0.530625
+ P1 P 0.895212 0.975705 0.291993
+ P2 P 0.395212 0.524295 0.208007
+ P3 P 0.104788 0.024295 0.708007
+ P4 P 0.604788 0.475705 0.791993
+ P5 P 0.157803 0.806662 0.112950
+ P6 P 0.657803 0.693338 0.387050
+ P7 P 0.842197 0.193338 0.887050
+ P8 P 0.342197 0.306662 0.612950

@@ -1,0 +1,13 @@
+{
+  "updated_utc": "2026-12-04T08:52:37.832184+00:00",
+  "sqlite_path": "d:\\\u535a\u58eb\u8bfe\u9898\\SEI\\wave5_reaction_inverse_design_v3\\sei_master_crystalline_wave5.sqlite",
+  "unified_unique_inorganic_crystalline_formulas": 162,
+  "main_server_dec04_dft_records_total": 142,
+  "main_server_dec04_dft_converged_ok": 124,
+  "unique_formulas_with_dft_relax_and_static": 94,
+  "unique_formulas_with_dft_elastic_Cij": 26,
+  "unique_formulas_with_dft_NEB": 6,
+  "unique_formulas_with_mlip_Born_stable_Cij": 112,
+  "unique_formulas_with_mlip_NEB_Em": 81,
+  "total_mlip_polymorph_and_ordering_records": 137
+}

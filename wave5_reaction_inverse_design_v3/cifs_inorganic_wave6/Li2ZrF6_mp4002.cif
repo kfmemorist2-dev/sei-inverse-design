@@ -1,0 +1,24 @@
+data_Li2ZrF6_mp4002
+_cell_length_a    4.933402
+_cell_length_b    4.933402
+_cell_length_c    4.629480
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 119.999995
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.666667 0.333333 0.500000
+ Li2 Li 0.333333 0.666667 0.500000
+ Zr1 Zr 0.000000 0.000000 0.000000
+ F1 F 1.000000 0.331828 0.257804
+ F2 F 0.668172 0.668172 0.257804
+ F3 F 0.000000 0.668172 0.742196
+ F4 F 0.668172 0.000000 0.742196
+ F5 F 0.331828 0.331828 0.742196
+ F6 F 0.331828 0.000000 0.257804

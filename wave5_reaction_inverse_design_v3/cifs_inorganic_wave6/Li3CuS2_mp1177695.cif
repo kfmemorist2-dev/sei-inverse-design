@@ -1,0 +1,27 @@
+data_Li3CuS2_mp1177695
+_cell_length_a    6.958300
+_cell_length_b    6.958300
+_cell_length_c    6.958300
+_cell_angle_alpha 131.728692
+_cell_angle_beta  129.011379
+_cell_angle_gamma 72.837733
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.985569 0.235569 0.750000
+ Li2 Li 0.485569 0.235569 0.250000
+ Li3 Li 0.750000 0.500000 0.250000
+ Li4 Li 0.250000 0.500000 0.750000
+ Li5 Li 0.514431 0.764431 0.750000
+ Li6 Li 0.014431 0.764431 0.250000
+ Cu1 Cu 0.500000 0.000000 0.500000
+ Cu2 Cu 0.000000 0.000000 0.000000
+ S1 S 0.866867 0.138957 0.272089
+ S2 S 0.366867 0.594780 0.227911
+ S3 S 0.633133 0.405220 0.772089
+ S4 S 0.133133 0.861043 0.727911

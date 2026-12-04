@@ -1,0 +1,27 @@
+data_Li2SiO3_mp5012
+_cell_length_a    4.650235
+_cell_length_b    5.355967
+_cell_length_c    5.377145
+_cell_angle_alpha 119.869801
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.004482 0.830035 0.347790
+ Li2 Li 0.504482 0.169965 0.652210
+ Li3 Li 0.504482 0.517754 0.347790
+ Li4 Li 0.004482 0.482246 0.652210
+ Si1 Si 0.502072 0.827720 1.000000
+ Si2 Si 0.002072 0.172280 0.000000
+ O1 O 0.857441 0.883741 0.000000
+ O2 O 0.418162 0.543808 0.708704
+ O3 O 0.418162 0.835106 0.291296
+ O4 O 0.357441 0.116259 0.000000
+ O5 O 0.918162 0.164894 0.708704
+ O6 O 0.918162 0.456192 0.291296

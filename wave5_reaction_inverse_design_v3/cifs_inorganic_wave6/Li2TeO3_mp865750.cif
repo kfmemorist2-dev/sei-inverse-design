@@ -1,0 +1,27 @@
+data_Li2TeO3_mp865750
+_cell_length_a    5.113308
+_cell_length_b    5.367454
+_cell_length_c    7.622612
+_cell_angle_alpha 92.174314
+_cell_angle_beta  94.570818
+_cell_angle_gamma 61.540997
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.360757 0.684602 0.118186
+ Li2 Li 0.045118 0.315571 0.118259
+ Li3 Li 0.639249 0.315383 0.881820
+ Li4 Li 0.954880 0.684425 0.881738
+ Te1 Te 0.731422 0.000138 0.284955
+ Te2 Te 0.268559 0.999890 0.715059
+ O1 O 0.675075 0.300066 0.143486
+ O2 O 0.975229 0.699822 0.143669
+ O3 O 0.369918 0.000059 0.235415
+ O4 O 0.630081 0.999928 0.764548
+ O5 O 0.024772 0.300192 0.856344
+ O6 O 0.324943 0.699930 0.856517

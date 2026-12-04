@@ -1,0 +1,19 @@
+data_LiGaO2_mp1222306
+_cell_length_a    3.002469
+_cell_length_b    3.002469
+_cell_length_c    3.861162
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.500000 0.500000 0.000000
+ Ga1 Ga 0.000000 0.000000 0.500000
+ O1 O 0.000000 0.000000 0.000000
+ O2 O 0.500000 0.500000 0.500000

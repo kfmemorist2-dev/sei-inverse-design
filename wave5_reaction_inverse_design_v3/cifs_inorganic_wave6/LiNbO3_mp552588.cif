@@ -1,0 +1,25 @@
+data_LiNbO3_mp552588
+_cell_length_a    5.543736
+_cell_length_b    5.543736
+_cell_length_c    5.543736
+_cell_angle_alpha 56.752628
+_cell_angle_beta  56.752628
+_cell_angle_gamma 56.752631
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.250000 0.250000 0.250000
+ Li2 Li 0.750000 0.750000 0.750000
+ Nb1 Nb 0.500000 0.500000 0.500000
+ Nb2 Nb 0.000000 0.000000 0.000000
+ O1 O 0.129630 0.370370 0.750000
+ O2 O 0.370370 0.750000 0.129630
+ O3 O 0.870370 0.629630 0.250000
+ O4 O 0.250000 0.870370 0.629630
+ O5 O 0.629630 0.250000 0.870370
+ O6 O 0.750000 0.129630 0.370370

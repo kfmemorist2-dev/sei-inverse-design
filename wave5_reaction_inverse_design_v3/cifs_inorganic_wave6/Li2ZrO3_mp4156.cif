@@ -1,0 +1,27 @@
+data_Li2ZrO3_mp4156
+_cell_length_a    5.247199
+_cell_length_b    5.247200
+_cell_length_c    5.384959
+_cell_angle_alpha 100.902407
+_cell_angle_beta  100.902408
+_cell_angle_gamma 118.708681
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.740261 0.259739 0.250000
+ Li2 Li 0.259739 0.740261 0.750000
+ Li3 Li 0.424163 0.575837 0.250000
+ Li4 Li 0.575837 0.424163 0.750000
+ Zr1 Zr 0.091302 0.908698 0.250000
+ Zr2 Zr 0.908698 0.091302 0.750000
+ O1 O 0.000000 0.500000 0.000000
+ O2 O 0.692000 0.843755 0.988264
+ O3 O 0.843755 0.692000 0.488264
+ O4 O 0.308000 0.156245 0.011736
+ O5 O 0.156245 0.308000 0.511736
+ O6 O 0.500000 0.000000 0.500000

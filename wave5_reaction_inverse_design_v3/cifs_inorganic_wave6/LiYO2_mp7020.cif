@@ -1,0 +1,31 @@
+data_LiYO2_mp7020
+_cell_length_a    6.194309
+_cell_length_b    6.102815
+_cell_length_c    6.297453
+_cell_angle_alpha 90.000000
+_cell_angle_beta  119.627295
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.295059 0.658691 0.071133
+ Li2 Li 0.704941 0.158691 0.428867
+ Li3 Li 0.704941 0.341309 0.928867
+ Li4 Li 0.295059 0.841309 0.571133
+ Y1 Y 0.231528 0.131765 0.975726
+ Y2 Y 0.231528 0.368235 0.475726
+ Y3 Y 0.768472 0.868235 0.024274
+ Y4 Y 0.768472 0.631765 0.524274
+ O1 O 0.452337 0.393005 0.263330
+ O2 O 0.985079 0.176148 0.147884
+ O3 O 0.547663 0.893005 0.236670
+ O4 O 0.547663 0.606995 0.736670
+ O5 O 0.014921 0.823852 0.852116
+ O6 O 0.014921 0.676148 0.352116
+ O7 O 0.985079 0.323852 0.647884
+ O8 O 0.452337 0.106995 0.763330

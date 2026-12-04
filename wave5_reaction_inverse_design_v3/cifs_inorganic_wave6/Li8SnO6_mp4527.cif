@@ -1,0 +1,30 @@
+data_Li8SnO6_mp4527
+_cell_length_a    5.967082
+_cell_length_b    5.967081
+_cell_length_c    5.967081
+_cell_angle_alpha 54.221260
+_cell_angle_beta  54.221257
+_cell_angle_gamma 54.221258
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.495228 0.101179 0.765376
+ Li2 Li 0.765376 0.495228 0.101179
+ Li3 Li 0.101179 0.765376 0.495228
+ Li4 Li 0.504772 0.898821 0.234624
+ Li5 Li 0.234624 0.504772 0.898821
+ Li6 Li 0.898821 0.234624 0.504772
+ Li7 Li 0.344799 0.344799 0.344799
+ Li8 Li 0.655201 0.655201 0.655201
+ Sn1 Sn 0.000000 0.000000 0.000000
+ O1 O 0.235789 0.905905 0.614461
+ O2 O 0.385539 0.764211 0.094095
+ O3 O 0.094095 0.385539 0.764211
+ O4 O 0.764211 0.094095 0.385539
+ O5 O 0.614461 0.235789 0.905905
+ O6 O 0.905905 0.614461 0.235789

@@ -1,0 +1,25 @@
+data_LiIO3_mp1080052
+_cell_length_a    5.698765
+_cell_length_b    5.698765
+_cell_length_c    3.543238
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 120.000006
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.000000 0.000000 0.500000
+ Li2 Li 0.000000 0.000000 0.000000
+ I1 I 0.666667 0.333333 0.250000
+ I2 I 0.333333 0.666667 0.750000
+ O1 O 0.812460 0.624920 0.750000
+ O2 O 0.375080 0.187540 0.750000
+ O3 O 0.812460 0.187540 0.750000
+ O4 O 0.187540 0.375080 0.250000
+ O5 O 0.624920 0.812460 0.250000
+ O6 O 0.187540 0.812460 0.250000

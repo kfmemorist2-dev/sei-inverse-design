@@ -1,0 +1,630 @@
+{
+  "total_fetched": 48,
+  "structures": [
+    {
+      "formula": "Li2O2",
+      "label": "Li2O2_mp1097030",
+      "mp_id": "mp-1097030",
+      "nsites": 2,
+      "elements": [
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li2O2_mp1097030.cif"
+    },
+    {
+      "formula": "Li2NH",
+      "label": "Li2NH_mp35695",
+      "mp_id": "mp-35695",
+      "nsites": 4,
+      "elements": [
+        "H",
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2NH_mp35695.cif"
+    },
+    {
+      "formula": "LiAlO2",
+      "label": "LiAlO2_mp8001",
+      "mp_id": "mp-8001",
+      "nsites": 4,
+      "elements": [
+        "Al",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiAlO2_mp8001.cif"
+    },
+    {
+      "formula": "LiGaO2",
+      "label": "LiGaO2_mp1222306",
+      "mp_id": "mp-1222306",
+      "nsites": 4,
+      "elements": [
+        "Ga",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiGaO2_mp1222306.cif"
+    },
+    {
+      "formula": "LiBH4",
+      "label": "LiBH4_mp1222386",
+      "mp_id": "mp-1222386",
+      "nsites": 6,
+      "elements": [
+        "B",
+        "H",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiBH4_mp1222386.cif"
+    },
+    {
+      "formula": "LiCuS",
+      "label": "LiCuS_mp2724538",
+      "mp_id": "mp-2724538",
+      "nsites": 6,
+      "elements": [
+        "Cu",
+        "Li",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiCuS_mp2724538.cif"
+    },
+    {
+      "formula": "Li2CuP",
+      "label": "Li2CuP_mp12029",
+      "mp_id": "mp-12029",
+      "nsites": 8,
+      "elements": [
+        "Cu",
+        "Li",
+        "P"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2CuP_mp12029.cif"
+    },
+    {
+      "formula": "Li3NbO4",
+      "label": "Li3NbO4_mp36086",
+      "mp_id": "mp-36086",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "Nb",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3NbO4_mp36086.cif"
+    },
+    {
+      "formula": "Li3SbS4",
+      "label": "Li3SbS4_mp760415",
+      "mp_id": "mp-760415",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "S",
+        "Sb"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3SbS4_mp760415.cif"
+    },
+    {
+      "formula": "Li3TaO4",
+      "label": "Li3TaO4_mp35417",
+      "mp_id": "mp-35417",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "O",
+        "Ta"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3TaO4_mp35417.cif"
+    },
+    {
+      "formula": "LiInO2",
+      "label": "LiInO2_mp1222354",
+      "mp_id": "mp-1222354",
+      "nsites": 8,
+      "elements": [
+        "In",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiInO2_mp1222354.cif"
+    },
+    {
+      "formula": "LiNH2",
+      "label": "LiNH2_mp1087524",
+      "mp_id": "mp-1087524",
+      "nsites": 8,
+      "elements": [
+        "H",
+        "Li",
+        "N"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiNH2_mp1087524.cif"
+    },
+    {
+      "formula": "LiPN2",
+      "label": "LiPN2_mp3524",
+      "mp_id": "mp-3524",
+      "nsites": 8,
+      "elements": [
+        "Li",
+        "N",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "LiPN2_mp3524.cif"
+    },
+    {
+      "formula": "Li2SnF6",
+      "label": "Li2SnF6_mp1205739",
+      "mp_id": "mp-1205739",
+      "nsites": 9,
+      "elements": [
+        "F",
+        "Li",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2SnF6_mp1205739.cif"
+    },
+    {
+      "formula": "Li2ZrF6",
+      "label": "Li2ZrF6_mp4002",
+      "mp_id": "mp-4002",
+      "nsites": 9,
+      "elements": [
+        "F",
+        "Li",
+        "Zr"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2ZrF6_mp4002.cif"
+    },
+    {
+      "formula": "Li3GaF6",
+      "label": "Li3GaF6_mp1111076",
+      "mp_id": "mp-1111076",
+      "nsites": 10,
+      "elements": [
+        "F",
+        "Ga",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3GaF6_mp1111076.cif"
+    },
+    {
+      "formula": "Li3InF6",
+      "label": "Li3InF6_mp1110579",
+      "mp_id": "mp-1110579",
+      "nsites": 10,
+      "elements": [
+        "F",
+        "In",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3InF6_mp1110579.cif"
+    },
+    {
+      "formula": "Li3ScF6",
+      "label": "Li3ScF6_mp1111282",
+      "mp_id": "mp-1111282",
+      "nsites": 10,
+      "elements": [
+        "F",
+        "Li",
+        "Sc"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3ScF6_mp1111282.cif"
+    },
+    {
+      "formula": "LiAlSi2O6",
+      "label": "LiAlSi2O6_mp1222469",
+      "mp_id": "mp-1222469",
+      "nsites": 10,
+      "elements": [
+        "Al",
+        "Li",
+        "O",
+        "Si"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiAlSi2O6_mp1222469.cif"
+    },
+    {
+      "formula": "LiIO3",
+      "label": "LiIO3_mp1080052",
+      "mp_id": "mp-1080052",
+      "nsites": 10,
+      "elements": [
+        "I",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiIO3_mp1080052.cif"
+    },
+    {
+      "formula": "LiNbO3",
+      "label": "LiNbO3_mp552588",
+      "mp_id": "mp-552588",
+      "nsites": 10,
+      "elements": [
+        "Li",
+        "Nb",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiNbO3_mp552588.cif"
+    },
+    {
+      "formula": "LiTaO3",
+      "label": "LiTaO3_mp754345",
+      "mp_id": "mp-754345",
+      "nsites": 10,
+      "elements": [
+        "Li",
+        "O",
+        "Ta"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiTaO3_mp754345.cif"
+    },
+    {
+      "formula": "Li2GeO3",
+      "label": "Li2GeO3_mp15349",
+      "mp_id": "mp-15349",
+      "nsites": 12,
+      "elements": [
+        "Ge",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2GeO3_mp15349.cif"
+    },
+    {
+      "formula": "Li2PO2N",
+      "label": "Li2PO2N_mp1020019",
+      "mp_id": "mp-1020019",
+      "nsites": 12,
+      "elements": [
+        "Li",
+        "N",
+        "O",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "Li2PO2N_mp1020019.cif"
+    },
+    {
+      "formula": "Li2SiO3",
+      "label": "Li2SiO3_mp5012",
+      "mp_id": "mp-5012",
+      "nsites": 12,
+      "elements": [
+        "Li",
+        "O",
+        "Si"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2SiO3_mp5012.cif"
+    },
+    {
+      "formula": "Li2TeO3",
+      "label": "Li2TeO3_mp865750",
+      "mp_id": "mp-865750",
+      "nsites": 12,
+      "elements": [
+        "Li",
+        "O",
+        "Te"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2TeO3_mp865750.cif"
+    },
+    {
+      "formula": "Li2TiO3",
+      "label": "Li2TiO3_mp36864",
+      "mp_id": "mp-36864",
+      "nsites": 12,
+      "elements": [
+        "Li",
+        "O",
+        "Ti"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2TiO3_mp36864.cif"
+    },
+    {
+      "formula": "Li2ZrO3",
+      "label": "Li2ZrO3_mp4156",
+      "mp_id": "mp-4156",
+      "nsites": 12,
+      "elements": [
+        "Li",
+        "O",
+        "Zr"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2ZrO3_mp4156.cif"
+    },
+    {
+      "formula": "Li3CuS2",
+      "label": "Li3CuS2_mp1177695",
+      "mp_id": "mp-1177695",
+      "nsites": 12,
+      "elements": [
+        "Cu",
+        "Li",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3CuS2_mp1177695.cif"
+    },
+    {
+      "formula": "LiAlH4",
+      "label": "LiAlH4_mp1180547",
+      "mp_id": "mp-1180547",
+      "nsites": 12,
+      "elements": [
+        "Al",
+        "H",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiAlH4_mp1180547.cif"
+    },
+    {
+      "formula": "LiYF4",
+      "label": "LiYF4_mp3941",
+      "mp_id": "mp-3941",
+      "nsites": 12,
+      "elements": [
+        "F",
+        "Li",
+        "Y"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiYF4_mp3941.cif"
+    },
+    {
+      "formula": "Li8SnO6",
+      "label": "Li8SnO6_mp4527",
+      "mp_id": "mp-4527",
+      "nsites": 15,
+      "elements": [
+        "Li",
+        "O",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li8SnO6_mp4527.cif"
+    },
+    {
+      "formula": "LiLaO2",
+      "label": "LiLaO2_mp756544",
+      "mp_id": "mp-756544",
+      "nsites": 16,
+      "elements": [
+        "La",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiLaO2_mp756544.cif"
+    },
+    {
+      "formula": "LiP",
+      "label": "LiP_mp9588",
+      "mp_id": "mp-9588",
+      "nsites": 16,
+      "elements": [
+        "Li",
+        "P"
+      ],
+      "p40_paw_ready": true,
+      "cif_file": "LiP_mp9588.cif"
+    },
+    {
+      "formula": "LiYO2",
+      "label": "LiYO2_mp7020",
+      "mp_id": "mp-7020",
+      "nsites": 16,
+      "elements": [
+        "Li",
+        "O",
+        "Y"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiYO2_mp7020.cif"
+    },
+    {
+      "formula": "Li2GeF6",
+      "label": "Li2GeF6_mp7791",
+      "mp_id": "mp-7791",
+      "nsites": 18,
+      "elements": [
+        "F",
+        "Ge",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2GeF6_mp7791.cif"
+    },
+    {
+      "formula": "Li2Si2O5",
+      "label": "Li2Si2O5_mp4117",
+      "mp_id": "mp-4117",
+      "nsites": 18,
+      "elements": [
+        "Li",
+        "O",
+        "Si"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2Si2O5_mp4117.cif"
+    },
+    {
+      "formula": "Li4GeO4",
+      "label": "Li4GeO4_mp4558",
+      "mp_id": "mp-4558",
+      "nsites": 18,
+      "elements": [
+        "Ge",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li4GeO4_mp4558.cif"
+    },
+    {
+      "formula": "Li4SiO4",
+      "label": "Li4SiO4_mp11737",
+      "mp_id": "mp-11737",
+      "nsites": 18,
+      "elements": [
+        "Li",
+        "O",
+        "Si"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li4SiO4_mp11737.cif"
+    },
+    {
+      "formula": "Li3AlH6",
+      "label": "Li3AlH6_mp31096",
+      "mp_id": "mp-31096",
+      "nsites": 20,
+      "elements": [
+        "Al",
+        "H",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3AlH6_mp31096.cif"
+    },
+    {
+      "formula": "Li5AlO4",
+      "label": "Li5AlO4_mp7535",
+      "mp_id": "mp-7535",
+      "nsites": 20,
+      "elements": [
+        "Al",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li5AlO4_mp7535.cif"
+    },
+    {
+      "formula": "LiAlSiO4",
+      "label": "LiAlSiO4_mp1222444",
+      "mp_id": "mp-1222444",
+      "nsites": 21,
+      "elements": [
+        "Al",
+        "Li",
+        "O",
+        "Si"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiAlSiO4_mp1222444.cif"
+    },
+    {
+      "formula": "Li2SnO3",
+      "label": "Li2SnO3_mp3540",
+      "mp_id": "mp-3540",
+      "nsites": 24,
+      "elements": [
+        "Li",
+        "O",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2SnO3_mp3540.cif"
+    },
+    {
+      "formula": "Li2SnS3",
+      "label": "Li2SnS3_mp1190364",
+      "mp_id": "mp-1190364",
+      "nsites": 24,
+      "elements": [
+        "Li",
+        "S",
+        "Sn"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li2SnS3_mp1190364.cif"
+    },
+    {
+      "formula": "LiAlCl4",
+      "label": "LiAlCl4_mp22983",
+      "mp_id": "mp-22983",
+      "nsites": 24,
+      "elements": [
+        "Al",
+        "Cl",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiAlCl4_mp22983.cif"
+    },
+    {
+      "formula": "LiClO4",
+      "label": "LiClO4_mp30301",
+      "mp_id": "mp-30301",
+      "nsites": 24,
+      "elements": [
+        "Cl",
+        "Li",
+        "O"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiClO4_mp30301.cif"
+    },
+    {
+      "formula": "LiGaCl4",
+      "label": "LiGaCl4_mp28341",
+      "mp_id": "mp-28341",
+      "nsites": 24,
+      "elements": [
+        "Cl",
+        "Ga",
+        "Li"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "LiGaCl4_mp28341.cif"
+    },
+    {
+      "formula": "Li3BS3",
+      "label": "Li3BS3_mp5614",
+      "mp_id": "mp-5614",
+      "nsites": 28,
+      "elements": [
+        "B",
+        "Li",
+        "S"
+      ],
+      "p40_paw_ready": false,
+      "cif_file": "Li3BS3_mp5614.cif"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+data_Li2GeO3_mp15349
+_cell_length_a    4.843264
+_cell_length_b    5.437115
+_cell_length_c    5.499824
+_cell_angle_alpha 119.623534
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.011221 0.833792 0.350463
+ Li2 Li 0.511221 0.166208 0.649537
+ Li3 Li 0.511221 0.516671 0.350463
+ Li4 Li 0.011221 0.483329 0.649537
+ Ge1 Ge 0.503163 0.820492 1.000000
+ Ge2 Ge 0.003163 0.179508 0.000000
+ O1 O 0.875652 0.863881 1.000000
+ O2 O 0.408423 0.527073 0.692330
+ O3 O 0.408423 0.834742 0.307670
+ O4 O 0.375652 0.136119 1.000000
+ O5 O 0.908423 0.165258 0.692330
+ O6 O 0.908423 0.472927 0.307670

@@ -1,0 +1,31 @@
+data_LiLaO2_mp756544
+_cell_length_a    6.104158
+_cell_length_b    6.705195
+_cell_length_c    7.013404
+_cell_angle_alpha 58.544333
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.171383 0.679802 0.608003
+ Li2 Li 0.671383 0.320198 0.891997
+ Li3 Li 0.328617 0.679802 0.108003
+ Li4 Li 0.828617 0.320198 0.391997
+ La1 La 0.857455 0.779759 0.958156
+ La2 La 0.642545 0.779759 0.458156
+ La3 La 0.357455 0.220241 0.541844
+ La4 La 0.142545 0.220241 0.041844
+ O1 O 0.200619 0.962482 0.895970
+ O2 O 0.299381 0.962482 0.395970
+ O3 O 0.901709 0.554268 0.765803
+ O4 O 0.401709 0.445732 0.734197
+ O5 O 0.598291 0.554268 0.265803
+ O6 O 0.098291 0.445732 0.234197
+ O7 O 0.700619 0.037518 0.604030
+ O8 O 0.799381 0.037518 0.104030
