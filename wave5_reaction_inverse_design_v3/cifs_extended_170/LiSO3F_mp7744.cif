@@ -1,0 +1,27 @@
+data_LiSO3F_mp7744
+_cell_length_a    5.772507
+_cell_length_b    5.772507
+_cell_length_c    5.307695
+_cell_angle_alpha 88.779087
+_cell_angle_beta  88.779087
+_cell_angle_gamma 83.511512
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.192884 0.807116 0.000000
+ Li2 Li 0.807116 0.192884 0.000000
+ S1 S 0.708062 0.708062 0.255572
+ S2 S 0.291938 0.291938 0.744428
+ O1 O 0.534436 0.214320 0.789316
+ O2 O 0.785680 0.465564 0.210684
+ O3 O 0.130624 0.130624 0.841627
+ O4 O 0.869376 0.869376 0.158373
+ O5 O 0.214320 0.534436 0.789316
+ O6 O 0.465564 0.785680 0.210684
+ F1 F 0.728454 0.728454 0.554233
+ F2 F 0.271546 0.271546 0.445767

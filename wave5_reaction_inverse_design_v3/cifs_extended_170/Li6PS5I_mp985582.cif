@@ -1,0 +1,28 @@
+data_Li6PS5I_mp985582
+_cell_length_a    7.320712
+_cell_length_b    7.320712
+_cell_length_c    7.320712
+_cell_angle_alpha 60.000000
+_cell_angle_beta  60.000000
+_cell_angle_gamma 60.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.523287 0.976713 0.523287
+ Li2 Li 0.976713 0.523287 0.976713
+ Li3 Li 0.523287 0.523287 0.976713
+ Li4 Li 0.976713 0.976713 0.523287
+ Li5 Li 0.976713 0.523287 0.523287
+ Li6 Li 0.523287 0.976713 0.976713
+ P1 P 0.500000 0.500000 0.500000
+ S1 S 0.385194 0.844419 0.385194
+ S2 S 0.844419 0.385194 0.385194
+ S3 S 0.385194 0.385194 0.385194
+ S4 S 0.385194 0.385194 0.844419
+ S5 S 0.750000 0.750000 0.750000
+ I1 I 0.000000 0.000000 0.000000

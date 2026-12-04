@@ -1,0 +1,27 @@
+data_LiBaN_mp1247100
+_cell_length_a    9.945793
+_cell_length_b    3.878773
+_cell_length_c    6.025169
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Ba1 Ba 0.660930 0.250000 0.482635
+ Ba2 Ba 0.160930 0.250000 0.017365
+ Ba3 Ba 0.339070 0.750000 0.517365
+ Ba4 Ba 0.839070 0.750000 0.982635
+ Li1 Li 0.528469 0.250000 0.921368
+ Li2 Li 0.028469 0.250000 0.578632
+ Li3 Li 0.471531 0.750000 0.078632
+ Li4 Li 0.971531 0.750000 0.421368
+ N1 N 0.925314 0.250000 0.277694
+ N2 N 0.425314 0.250000 0.222306
+ N3 N 0.074686 0.750000 0.722306
+ N4 N 0.574686 0.750000 0.777694

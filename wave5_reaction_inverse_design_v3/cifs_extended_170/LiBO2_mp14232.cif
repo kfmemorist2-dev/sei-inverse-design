@@ -1,0 +1,23 @@
+data_LiBO2_mp14232
+_cell_length_a    4.177047
+_cell_length_b    4.177047
+_cell_length_c    4.401177
+_cell_angle_alpha 118.329241
+_cell_angle_beta  118.329245
+_cell_angle_gamma 89.999994
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.500000 0.500000 0.000000
+ Li2 Li 0.750000 0.250000 0.500000
+ B1 B 0.000000 0.000000 0.000000
+ B2 B 0.250000 0.750000 0.500000
+ O1 O 0.965592 0.875000 0.250000
+ O2 O 0.625000 0.034408 0.750000
+ O3 O 0.125000 0.715592 0.750000
+ O4 O 0.284408 0.375000 0.250000

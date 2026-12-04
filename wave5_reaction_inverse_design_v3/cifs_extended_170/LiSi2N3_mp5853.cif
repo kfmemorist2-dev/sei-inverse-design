@@ -1,0 +1,27 @@
+data_LiSi2N3_mp5853
+_cell_length_a    4.777718
+_cell_length_b    5.282616
+_cell_length_c    5.303917
+_cell_angle_alpha 119.867247
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.002483 0.657103 1.000000
+ Li2 Li 0.502483 0.342897 1.000000
+ Si1 Si 0.012904 0.997856 0.668421
+ Si2 Si 0.512904 0.002144 0.331579
+ Si3 Si 0.512904 0.670563 0.668421
+ Si4 Si 0.012904 0.329437 0.331579
+ N1 N 0.374355 0.941446 0.604128
+ N2 N 0.874355 0.058554 0.395872
+ N3 N 0.933281 0.274823 0.000000
+ N4 N 0.433281 0.725177 0.000000
+ N5 N 0.374355 0.337318 0.395872
+ N6 N 0.874355 0.662682 0.604128

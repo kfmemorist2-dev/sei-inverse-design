@@ -1,0 +1,17 @@
+data_BN_mp714851
+_cell_length_a    3.720791
+_cell_length_b    3.273757
+_cell_length_c    2.508041
+_cell_angle_alpha 78.892954
+_cell_angle_beta  59.697607
+_cell_angle_gamma 41.409438
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ B1 B 0.979643 0.022163 0.016501
+ N1 N 0.668506 0.316493 0.667615

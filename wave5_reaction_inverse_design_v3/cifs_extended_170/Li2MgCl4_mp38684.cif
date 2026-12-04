@@ -1,0 +1,29 @@
+data_Li2MgCl4_mp38684
+_cell_length_a    7.333479
+_cell_length_b    7.333481
+_cell_length_c    7.308744
+_cell_angle_alpha 60.111508
+_cell_angle_beta  60.111509
+_cell_angle_gamma 60.377201
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.114516 0.114516 0.135484
+ Li2 Li 0.500000 0.500000 1.000000
+ Li3 Li 0.500000 0.500000 0.500000
+ Li4 Li 0.885484 0.885484 0.864516
+ Mg1 Mg 1.000000 0.500000 0.500000
+ Mg2 Mg 0.500000 1.000000 0.500000
+ Cl1 Cl 0.252541 0.252541 0.261189
+ Cl2 Cl 0.252541 0.252541 0.733730
+ Cl3 Cl 0.251735 0.725307 0.261479
+ Cl4 Cl 0.725307 0.251735 0.261479
+ Cl5 Cl 0.274693 0.748265 0.738521
+ Cl6 Cl 0.748265 0.274693 0.738521
+ Cl7 Cl 0.747459 0.747459 0.266270
+ Cl8 Cl 0.747459 0.747459 0.738811

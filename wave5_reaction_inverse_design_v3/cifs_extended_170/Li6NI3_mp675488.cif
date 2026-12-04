@@ -1,0 +1,25 @@
+data_Li6NI3_mp675488
+_cell_length_a    6.718622
+_cell_length_b    6.718622
+_cell_length_c    6.687985
+_cell_angle_alpha 60.422025
+_cell_angle_beta  60.422025
+_cell_angle_gamma 90.931092
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.722804 0.722804 0.407126
+ Li2 Li 0.781635 0.182985 0.036760
+ Li3 Li 0.869273 0.869273 0.879886
+ Li4 Li 0.104047 0.104047 0.172912
+ Li5 Li 0.248973 0.248973 0.647217
+ Li6 Li 0.182985 0.781635 0.036760
+ I1 I 0.743876 0.243890 0.512425
+ I2 I 0.492989 0.492989 0.013635
+ I3 I 0.243890 0.743876 0.512425
+ N1 N 0.986727 0.986727 0.026457

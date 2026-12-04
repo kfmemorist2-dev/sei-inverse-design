@@ -1,0 +1,29 @@
+data_Li2ZnCl4_mp22961
+_cell_length_a    7.272439
+_cell_length_b    7.272427
+_cell_length_c    7.272430
+_cell_angle_alpha 60.001895
+_cell_angle_beta  60.001948
+_cell_angle_gamma 60.001880
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.125000 0.125000 0.625000
+ Li2 Li 0.124999 0.625001 0.125000
+ Li3 Li 0.124999 0.125000 0.125000
+ Li4 Li 0.625000 0.125000 0.125000
+ Zn1 Zn 0.499999 0.499999 0.499999
+ Zn2 Zn 0.750002 0.750000 0.750001
+ Cl1 Cl 0.365175 0.878274 0.878274
+ Cl2 Cl 0.371725 0.371722 0.371724
+ Cl3 Cl 0.878276 0.878278 0.878275
+ Cl4 Cl 0.884826 0.371726 0.371726
+ Cl5 Cl 0.371727 0.884826 0.371726
+ Cl6 Cl 0.371724 0.371727 0.884826
+ Cl7 Cl 0.878274 0.365174 0.878275
+ Cl8 Cl 0.878273 0.878275 0.365174

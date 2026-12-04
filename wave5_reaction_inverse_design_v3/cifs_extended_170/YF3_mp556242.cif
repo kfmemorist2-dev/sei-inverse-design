@@ -1,0 +1,27 @@
+data_YF3_mp556242
+_cell_length_a    5.385343
+_cell_length_b    5.385343
+_cell_length_c    5.385343
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Y1 Y 0.000000 0.500000 0.500000
+ Y2 Y 0.500000 0.500000 0.000000
+ Y3 Y 0.500000 0.000000 0.500000
+ F1 F 0.242479 0.757521 0.757521
+ F2 F 0.757521 0.757521 0.242479
+ F3 F 0.757521 0.242479 0.242479
+ F4 F 0.757521 0.242479 0.757521
+ F5 F 0.500000 0.500000 0.500000
+ F6 F 0.242479 0.757521 0.242479
+ F7 F 0.242479 0.242479 0.757521
+ F8 F 0.757521 0.757521 0.757521
+ F9 F 0.242479 0.242479 0.242479

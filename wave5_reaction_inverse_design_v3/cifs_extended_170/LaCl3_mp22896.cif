@@ -1,0 +1,23 @@
+data_LaCl3_mp22896
+_cell_length_a    7.544012
+_cell_length_b    7.544013
+_cell_length_c    4.371681
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 120.000001
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ La1 La 0.666667 0.333333 0.750000
+ La2 La 0.333333 0.666667 0.250000
+ Cl1 Cl 0.610334 0.696406 0.750000
+ Cl2 Cl 0.913926 0.610334 0.250000
+ Cl3 Cl 0.389665 0.303594 0.250000
+ Cl4 Cl 0.086074 0.389665 0.750000
+ Cl5 Cl 0.303594 0.913926 0.750000
+ Cl6 Cl 0.696406 0.086074 0.250000

@@ -1,0 +1,27 @@
+data_LiBeN_mp29463
+_cell_length_a    4.508970
+_cell_length_b    4.717035
+_cell_length_c    4.862395
+_cell_angle_alpha 90.000000
+_cell_angle_beta  103.813880
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.235833 0.457991 0.912984
+ Li2 Li 0.264167 0.957991 0.587016
+ Li3 Li 0.764167 0.542009 0.087016
+ Li4 Li 0.735833 0.042009 0.412984
+ Be1 Be 0.689291 0.605902 0.606000
+ Be2 Be 0.810709 0.105902 0.894000
+ Be3 Be 0.310709 0.394098 0.394000
+ Be4 Be 0.189291 0.894098 0.106000
+ N1 N 0.952863 0.803337 0.799760
+ N2 N 0.547137 0.303337 0.700240
+ N3 N 0.047137 0.196663 0.200240
+ N4 N 0.452863 0.696663 0.299760
