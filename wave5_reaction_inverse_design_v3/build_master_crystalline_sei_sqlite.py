@@ -158,6 +158,9 @@ def main():
 
     ingest_gp_atlas(w5 / "results" / "wave5_grand_potential_and_solid_solution_atlas.json", "Wave5_Core")
     ingest_gp_atlas(w5 / "results" / "extended_40" / "wave5_grand_potential_and_solid_solution_atlas.json", "Wave5_Ext40")
+    w6_atlas = w5 / "results" / "wave6_inorg_48" / "wave5_grand_potential_and_solid_solution_atlas.json"
+    if w6_atlas.exists():
+        ingest_gp_atlas(w6_atlas, "Wave6_Inorg48")
 
     # Also ingest remaining V4 68-formula entries not yet in seen_mlip_labels
     v4 = json.loads(Path(r"d:\博士课题\SEI\discovery_68formulas_v4\results\stageA_68formulas_complete_atlas.json").read_text(encoding="utf-8"))
