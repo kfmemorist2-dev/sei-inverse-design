@@ -1,0 +1,300 @@
+{
+  "updated_utc": "2026-12-04T23:23:19.151816+00:00",
+  "dft_elastic_count": 17,
+  "dft_elastic_table": [
+    {
+      "formula": "Li5NCl2",
+      "label": "Li5NCl2_mp29151_R3m",
+      "atoms": 8,
+      "E_per_atom_PBE_eV": -3.81017,
+      "E_gap_PBE_eV": 2.081,
+      "Born_stable": true,
+      "min_eig_GPa": 23.33,
+      "B_VRH_GPa": 37.94,
+      "G_VRH_GPa": 26.98,
+      "E_VRH_GPa": 65.43,
+      "Pugh_B_over_G": 1.406,
+      "A_U": 0.126
+    },
+    {
+      "formula": "LiCaN",
+      "label": "LiCaN_mp31468_Pnma",
+      "atoms": 12,
+      "E_per_atom_PBE_eV": -4.71835,
+      "E_gap_PBE_eV": 1.401,
+      "Born_stable": true,
+      "min_eig_GPa": 39.15,
+      "B_VRH_GPa": 70.23,
+      "G_VRH_GPa": 40.51,
+      "E_VRH_GPa": 101.93,
+      "Pugh_B_over_G": 1.734,
+      "A_U": 0.113
+    },
+    {
+      "formula": "SrF2",
+      "label": "SrF2_Fm3m",
+      "atoms": 3,
+      "E_per_atom_PBE_eV": -5.69147,
+      "E_gap_PBE_eV": 6.756,
+      "Born_stable": true,
+      "min_eig_GPa": 28.68,
+      "B_VRH_GPa": 65.37,
+      "G_VRH_GPa": 32.15,
+      "E_VRH_GPa": 82.86,
+      "Pugh_B_over_G": 2.034,
+      "A_U": 0.097
+    },
+    {
+      "formula": "CsF",
+      "label": "CsF_mp1784_Fm3m_ground",
+      "atoms": 2,
+      "E_per_atom_PBE_eV": -3.9735,
+      "E_gap_PBE_eV": 5.277,
+      "Born_stable": true,
+      "min_eig_GPa": 8.06,
+      "B_VRH_GPa": 21.17,
+      "G_VRH_GPa": 9.84,
+      "E_VRH_GPa": 25.56,
+      "Pugh_B_over_G": 2.151,
+      "A_U": 0.338
+    },
+    {
+      "formula": "Li4NCl",
+      "label": "Li4NCl_mp29149_R3m",
+      "atoms": 6,
+      "E_per_atom_PBE_eV": -3.85129,
+      "E_gap_PBE_eV": 1.955,
+      "Born_stable": true,
+      "min_eig_GPa": 26.61,
+      "B_VRH_GPa": 40.59,
+      "G_VRH_GPa": 30.38,
+      "E_VRH_GPa": 72.94,
+      "Pugh_B_over_G": 1.336,
+      "A_U": 0.124
+    },
+    {
+      "formula": "Li6NCl3",
+      "label": "Li6NCl3_mp34038",
+      "atoms": 10,
+      "E_per_atom_PBE_eV": -3.76508,
+      "E_gap_PBE_eV": 1.305,
+      "Born_stable": true,
+      "min_eig_GPa": 3.64,
+      "B_VRH_GPa": 30.75,
+      "G_VRH_GPa": 10.73,
+      "E_VRH_GPa": 28.83,
+      "Pugh_B_over_G": 2.867,
+      "A_U": 3.694
+    },
+    {
+      "formula": "Li9S3N",
+      "label": "Li9S3N_mp557964_Pm3m",
+      "atoms": 13,
+      "E_per_atom_PBE_eV": -3.9614,
+      "E_gap_PBE_eV": 2.472,
+      "Born_stable": true,
+      "min_eig_GPa": 45.36,
+      "B_VRH_GPa": 48.38,
+      "G_VRH_GPa": 40.3,
+      "E_VRH_GPa": 94.63,
+      "Pugh_B_over_G": 1.2,
+      "A_U": 0.106
+    },
+    {
+      "formula": "LiMgN",
+      "label": "LiMgN_F43m",
+      "atoms": 3,
+      "E_per_atom_PBE_eV": -4.57378,
+      "E_gap_PBE_eV": 2.342,
+      "Born_stable": true,
+      "min_eig_GPa": 63.52,
+      "B_VRH_GPa": 100.18,
+      "G_VRH_GPa": 82.98,
+      "E_VRH_GPa": 195.08,
+      "Pugh_B_over_G": 1.207,
+      "A_U": 0.54
+    },
+    {
+      "formula": "Li4SSe",
+      "label": "Li4SSe_AF_solid_solution",
+      "atoms": 12,
+      "E_per_atom_PBE_eV": -3.84779,
+      "E_gap_PBE_eV": 2.979,
+      "Born_stable": true,
+      "min_eig_GPa": 30.16,
+      "B_VRH_GPa": 37.03,
+      "G_VRH_GPa": 29.62,
+      "E_VRH_GPa": 70.16,
+      "Pugh_B_over_G": 1.25,
+      "A_U": 0.005
+    },
+    {
+      "formula": "LaF3",
+      "label": "LaF3_tysonite",
+      "atoms": 4,
+      "E_per_atom_PBE_eV": -6.57517,
+      "E_gap_PBE_eV": 6.505,
+      "Born_stable": false,
+      "min_eig_GPa": -20.19,
+      "B_VRH_GPa": 44.64,
+      "G_VRH_GPa": 32.91,
+      "E_VRH_GPa": 79.26,
+      "Pugh_B_over_G": 1.356,
+      "A_U": 0.0
+    },
+    {
+      "formula": "Li6NI3",
+      "label": "Li6NI3_mp675488",
+      "atoms": 10,
+      "E_per_atom_PBE_eV": -3.33293,
+      "E_gap_PBE_eV": 2.546,
+      "Born_stable": true,
+      "min_eig_GPa": 7.15,
+      "B_VRH_GPa": 20.33,
+      "G_VRH_GPa": 10.4,
+      "E_VRH_GPa": 26.65,
+      "Pugh_B_over_G": 1.955,
+      "A_U": 1.003
+    },
+    {
+      "formula": "LiBeN",
+      "label": "LiBeN_mp29463",
+      "atoms": 12,
+      "E_per_atom_PBE_eV": -5.5563,
+      "E_gap_PBE_eV": 2.723,
+      "Born_stable": true,
+      "min_eig_GPa": 46.03,
+      "B_VRH_GPa": 94.13,
+      "G_VRH_GPa": 65.68,
+      "E_VRH_GPa": 159.86,
+      "Pugh_B_over_G": 1.433,
+      "A_U": 1.771
+    },
+    {
+      "formula": "Li2ZrN2",
+      "label": "Li2ZrN2_mp3216",
+      "atoms": 5,
+      "E_per_atom_PBE_eV": -6.96081,
+      "E_gap_PBE_eV": 1.712,
+      "Born_stable": true,
+      "min_eig_GPa": 95.71,
+      "B_VRH_GPa": 135.78,
+      "G_VRH_GPa": 115.06,
+      "E_VRH_GPa": 269.15,
+      "Pugh_B_over_G": 1.18,
+      "A_U": 0.396
+    },
+    {
+      "formula": "LiSi2N3",
+      "label": "LiSi2N3_mp5853",
+      "atoms": 12,
+      "E_per_atom_PBE_eV": -7.44471,
+      "E_gap_PBE_eV": 5.06,
+      "Born_stable": true,
+      "min_eig_GPa": 103.56,
+      "B_VRH_GPa": 158.39,
+      "G_VRH_GPa": 121.51,
+      "E_VRH_GPa": 290.29,
+      "Pugh_B_over_G": 1.304,
+      "A_U": 0.092
+    },
+    {
+      "formula": "LiSrN",
+      "label": "LiSrN_mp29754",
+      "atoms": 6,
+      "E_per_atom_PBE_eV": -4.47173,
+      "E_gap_PBE_eV": 0.272,
+      "Born_stable": true,
+      "min_eig_GPa": 19.13,
+      "B_VRH_GPa": 54.85,
+      "G_VRH_GPa": 28.42,
+      "E_VRH_GPa": 72.7,
+      "Pugh_B_over_G": 1.93,
+      "A_U": 0.526
+    },
+    {
+      "formula": "BaF2",
+      "label": "BaF2_mp1029",
+      "atoms": 3,
+      "E_per_atom_PBE_eV": -5.71067,
+      "E_gap_PBE_eV": 6.595,
+      "Born_stable": true,
+      "min_eig_GPa": 23.68,
+      "B_VRH_GPa": 54.01,
+      "G_VRH_GPa": 24.17,
+      "E_VRH_GPa": 63.1,
+      "Pugh_B_over_G": 2.234,
+      "A_U": 0.002
+    },
+    {
+      "formula": "Li4B2O5",
+      "label": "Li4B2O5_mp768890",
+      "atoms": 22,
+      "E_per_atom_PBE_eV": -6.42771,
+      "E_gap_PBE_eV": 4.882,
+      "Born_stable": true,
+      "min_eig_GPa": 19.26,
+      "B_VRH_GPa": 86.15,
+      "G_VRH_GPa": 43.17,
+      "E_VRH_GPa": 110.98,
+      "Pugh_B_over_G": 1.996,
+      "A_U": 1.48
+    }
+  ],
+  "dft_reaction_enthalpies": [
+    {
+      "id": "R01_DFT",
+      "equation": "Li3N + 2LiCl -> Li5NCl2",
+      "dE_rxn_DFT_PBE_eV": -0.0844,
+      "dE_per_atom_eV": -0.0106
+    },
+    {
+      "id": "R02_DFT",
+      "equation": "2Li3N + 3LiCl -> Li9N2Cl3",
+      "dE_rxn_DFT_PBE_eV": -0.0524,
+      "dE_per_atom_eV": -0.0037
+    },
+    {
+      "id": "R03_DFT",
+      "equation": "Li3N + 3LiBr -> Li6NBr3",
+      "dE_rxn_DFT_PBE_eV": -0.0939,
+      "dE_per_atom_eV": -0.0094
+    },
+    {
+      "id": "R10_Ca_DFT",
+      "equation": "Ca3N2 + Li3N -> 3LiCaN",
+      "dE_rxn_DFT_PBE_eV": -0.8755,
+      "dE_per_atom_eV": -0.0973
+    },
+    {
+      "id": "R11_DFT",
+      "equation": "LaF3 + 3Li -> 3LiF + La",
+      "dE_rxn_DFT_PBE_eV": -1.7379,
+      "dE_per_atom_eV": -0.2483
+    },
+    {
+      "id": "R11_Sr_DFT",
+      "equation": "SrF2 + 2Li -> 2LiF + Sr",
+      "dE_rxn_DFT_PBE_eV": -0.0504,
+      "dE_per_atom_eV": -0.0101
+    },
+    {
+      "id": "R11_Ba_DFT",
+      "equation": "BaF2 + 2Li -> 2LiF + Ba",
+      "dE_rxn_DFT_PBE_eV": -0.259,
+      "dE_per_atom_eV": -0.0518
+    },
+    {
+      "id": "R11_Ca_DFT",
+      "equation": "CaF2 + 2Li -> 2LiF + Ca",
+      "dE_rxn_DFT_PBE_eV": -0.0733,
+      "dE_per_atom_eV": -0.0147
+    },
+    {
+      "id": "R11_Mg_DFT",
+      "equation": "MgF2 + 2Li -> 2LiF + Mg",
+      "dE_rxn_DFT_PBE_eV": -1.2157,
+      "dE_per_atom_eV": -0.2431
+    }
+  ]
+}
