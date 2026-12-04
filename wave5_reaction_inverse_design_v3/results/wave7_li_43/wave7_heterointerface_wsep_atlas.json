@@ -1,0 +1,149 @@
+{
+  "completed_utc": "2026-12-04T23:42:51.826586+00:00",
+  "interfaces": [
+    {
+      "pair": "SrF2|Li9S3N",
+      "natoms_interface": 35,
+      "lateral_mismatch_pct": 24.85,
+      "interface_area_A2": 22.83,
+      "E_slab_A_eV": -48.657,
+      "E_slab_B_eV": -89.8422,
+      "E_interface_eV": -143.7433,
+      "W_sep_J_m2": 3.68,
+      "elapsed_s": 27.2,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "BaF2|Li9S3N",
+      "natoms_interface": 35,
+      "lateral_mismatch_pct": 19.31,
+      "interface_area_A2": 24.3,
+      "E_slab_A_eV": -48.8751,
+      "E_slab_B_eV": -91.737,
+      "E_interface_eV": -145.1393,
+      "W_sep_J_m2": 2.986,
+      "elapsed_s": 24.9,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li9S3N",
+      "natoms_interface": 58,
+      "lateral_mismatch_pct": 5.03,
+      "interface_area_A2": 31.36,
+      "E_slab_A_eV": -153.6894,
+      "E_slab_B_eV": -95.8631,
+      "E_interface_eV": -249.644,
+      "W_sep_J_m2": 0.047,
+      "elapsed_s": 14.5,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "SrF2|Li4NCl",
+      "natoms_interface": 21,
+      "lateral_mismatch_pct": 15.59,
+      "interface_area_A2": 18.52,
+      "E_slab_A_eV": -49.6147,
+      "E_slab_B_eV": -35.3041,
+      "E_interface_eV": -93.3812,
+      "W_sep_J_m2": 7.323,
+      "elapsed_s": 27.7,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "SrF2|Li5NCl2",
+      "natoms_interface": 42,
+      "lateral_mismatch_pct": 13.69,
+      "interface_area_A2": 34.55,
+      "E_slab_A_eV": -98.1106,
+      "E_slab_B_eV": -86.9115,
+      "E_interface_eV": -188.739,
+      "W_sep_J_m2": 1.724,
+      "elapsed_s": 28.5,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li5NCl2",
+      "natoms_interface": 40,
+      "lateral_mismatch_pct": 30.7,
+      "interface_area_A2": 25.07,
+      "E_slab_A_eV": -75.4595,
+      "E_slab_B_eV": -86.8473,
+      "E_interface_eV": -163.7916,
+      "W_sep_J_m2": 0.949,
+      "elapsed_s": 25.4,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li6NI3",
+      "natoms_interface": 52,
+      "lateral_mismatch_pct": 14.5,
+      "interface_area_A2": 38.83,
+      "E_slab_A_eV": -151.6916,
+      "E_slab_B_eV": -63.6757,
+      "E_interface_eV": -216.4932,
+      "W_sep_J_m2": 0.465,
+      "elapsed_s": 21.7,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li4SSe",
+      "natoms_interface": 44,
+      "lateral_mismatch_pct": 14.92,
+      "interface_area_A2": 28.69,
+      "E_slab_A_eV": -151.2301,
+      "E_slab_B_eV": -33.7596,
+      "E_interface_eV": -193.7657,
+      "W_sep_J_m2": 4.901,
+      "elapsed_s": 22.9,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "SrF2|Li4SSe",
+      "natoms_interface": 30,
+      "lateral_mismatch_pct": 14.79,
+      "interface_area_A2": 28.98,
+      "E_slab_A_eV": -97.6529,
+      "E_slab_B_eV": -37.2745,
+      "E_interface_eV": -144.1567,
+      "W_sep_J_m2": 5.103,
+      "elapsed_s": 30.5,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li2PO2N",
+      "natoms_interface": 56,
+      "lateral_mismatch_pct": 7.21,
+      "interface_area_A2": 30.66,
+      "E_slab_A_eV": -153.6227,
+      "E_slab_B_eV": -144.5248,
+      "E_interface_eV": -300.1393,
+      "W_sep_J_m2": 1.041,
+      "elapsed_s": 28.4,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li3N_ctrl",
+      "natoms_interface": 16,
+      "lateral_mismatch_pct": 20.43,
+      "interface_area_A2": 10.5,
+      "E_slab_A_eV": -37.7383,
+      "E_slab_B_eV": -25.2469,
+      "E_interface_eV": -66.341,
+      "W_sep_J_m2": 5.118,
+      "elapsed_s": 27.5,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    },
+    {
+      "pair": "LiF|Li2O_ctrl",
+      "natoms_interface": 17,
+      "lateral_mismatch_pct": 12.18,
+      "interface_area_A2": 9.43,
+      "E_slab_A_eV": -38.0393,
+      "E_slab_B_eV": -40.0436,
+      "E_interface_eV": -78.9529,
+      "W_sep_J_m2": 1.477,
+      "elapsed_s": 21.3,
+      "provenance": "mlip_sevennet0_coherent_slab"
+    }
+  ]
+}

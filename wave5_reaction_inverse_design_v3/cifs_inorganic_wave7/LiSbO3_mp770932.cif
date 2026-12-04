@@ -1,0 +1,25 @@
+data_LiSbO3_mp770932
+_cell_length_a    6.622148
+_cell_length_b    5.234384
+_cell_length_c    9.702364
+_cell_angle_alpha 86.946459
+_cell_angle_beta  42.983492
+_cell_angle_gamma 51.171143
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.043014 0.456664 0.155576
+ Li2 Li 0.955117 0.543415 0.845235
+ Sb1 Sb 0.337559 0.499822 0.331262
+ Sb2 Sb 0.660785 0.500059 0.669486
+ O1 O 0.207246 0.291516 0.279269
+ O2 O 0.791030 0.708347 0.721519
+ O3 O 0.675808 0.179363 0.552821
+ O4 O 0.035740 0.820239 0.091383
+ O5 O 0.322436 0.820509 0.447979
+ O6 O 0.962487 0.179677 0.909443

@@ -1,0 +1,23 @@
+data_LiBiO2_mp1205315
+_cell_length_a    3.442762
+_cell_length_b    3.442762
+_cell_length_c    9.288967
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.010120
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.750000 0.750000 0.500000
+ Li2 Li 0.250000 0.250000 0.500000
+ Bi1 Bi 0.750000 0.250000 0.815921
+ Bi2 Bi 0.250000 0.750000 0.184079
+ O1 O 0.750000 0.250000 0.595328
+ O2 O 0.250000 0.750000 0.404672
+ O3 O 0.250000 0.750000 0.824959
+ O4 O 0.750000 0.250000 0.175041

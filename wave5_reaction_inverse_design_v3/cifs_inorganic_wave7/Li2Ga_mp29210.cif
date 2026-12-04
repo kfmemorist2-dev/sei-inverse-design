@@ -1,0 +1,21 @@
+data_Li2Ga_mp29210
+_cell_length_a    4.310019
+_cell_length_b    4.487499
+_cell_length_c    5.181443
+_cell_angle_alpha 115.660367
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.250000 0.581910 0.163817
+ Li2 Li 0.750000 0.418091 0.836183
+ Li3 Li 0.750000 0.759449 0.518899
+ Li4 Li 0.250000 0.240551 0.481101
+ Ga1 Ga 0.250000 0.922573 0.845146
+ Ga2 Ga 0.750000 0.077427 0.154854

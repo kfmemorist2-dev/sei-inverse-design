@@ -1,0 +1,31 @@
+data_Li3SbO4_mp5769
+_cell_length_a    5.105268
+_cell_length_b    5.098255
+_cell_length_c    6.066665
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 108.579280
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.750000 0.500000 0.571732
+ Li2 Li 0.250000 0.500000 0.428268
+ Li3 Li 0.750000 0.000000 0.389898
+ Li4 Li 0.250000 0.000000 0.610102
+ Li5 Li 0.250000 0.500000 0.851727
+ Li6 Li 0.750000 0.500000 0.148273
+ Sb1 Sb 0.750000 0.000000 0.855423
+ Sb2 Sb 0.250000 0.000000 0.144577
+ O1 O 0.493703 0.224552 0.897558
+ O2 O 0.478464 0.245562 0.362253
+ O3 O 0.978464 0.245562 0.637747
+ O4 O 0.521536 0.754438 0.637747
+ O5 O 0.506297 0.775448 0.102442
+ O6 O 0.993703 0.224552 0.102442
+ O7 O 0.021536 0.754438 0.362253
+ O8 O 0.006297 0.775448 0.897558

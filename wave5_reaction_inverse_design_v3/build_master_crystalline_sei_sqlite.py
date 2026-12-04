@@ -82,8 +82,9 @@ def main():
     );
     """)
 
-    # 1. Load harvested main_server Dec 04 PAW-PBE records
-    ms_path = w5 / "results" / "main_server_dec04_harvest.json"
+    # 1. Load harvested main_server PAW-PBE records (prefer latest Dec 05 full harvest)
+    ms_dec05 = w5 / "results" / "main_server_dec05_full_dft_harvest.json"
+    ms_path = ms_dec05 if ms_dec05.exists() else (w5 / "results" / "main_server_dec04_harvest.json")
     ms_recs = json.loads(ms_path.read_text(encoding="utf-8-sig"))
     dft_ok_formulas = set()
     dft_el_formulas = set()
@@ -161,6 +162,9 @@ def main():
     w6_atlas = w5 / "results" / "wave6_inorg_48" / "wave5_grand_potential_and_solid_solution_atlas.json"
     if w6_atlas.exists():
         ingest_gp_atlas(w6_atlas, "Wave6_Inorg48")
+    w7_atlas = w5 / "results" / "wave7_li_43" / "wave5_grand_potential_and_solid_solution_atlas.json"
+    if w7_atlas.exists():
+        ingest_gp_atlas(w7_atlas, "Wave7_Li43")
 
     # Also ingest remaining V4 68-formula entries not yet in seen_mlip_labels
     v4 = json.loads(Path(r"d:\博士课题\SEI\discovery_68formulas_v4\results\stageA_68formulas_complete_atlas.json").read_text(encoding="utf-8"))

@@ -1,0 +1,31 @@
+data_LiSCN_mp1188861
+_cell_length_a    3.858783
+_cell_length_b    5.345396
+_cell_length_c    12.343091
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.250000 0.438641 0.901234
+ Li2 Li 0.250000 0.061359 0.401234
+ Li3 Li 0.750000 0.561359 0.098766
+ Li4 Li 0.750000 0.938641 0.598766
+ C1 C 0.250000 0.389557 0.609468
+ C2 C 0.250000 0.110443 0.109468
+ C3 C 0.750000 0.610443 0.390532
+ C4 C 0.750000 0.889557 0.890532
+ S1 S 0.250000 0.637710 0.685827
+ S2 S 0.250000 0.862290 0.185827
+ S3 S 0.750000 0.362290 0.314173
+ S4 S 0.750000 0.137710 0.814173
+ N1 N 0.250000 0.205815 0.554715
+ N2 N 0.250000 0.294185 0.054715
+ N3 N 0.750000 0.794185 0.445285
+ N4 N 0.750000 0.705815 0.945285

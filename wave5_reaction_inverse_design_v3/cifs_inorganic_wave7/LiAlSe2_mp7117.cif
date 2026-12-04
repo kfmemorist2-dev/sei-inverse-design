@@ -1,0 +1,31 @@
+data_LiAlSe2_mp7117
+_cell_length_a    6.554716
+_cell_length_b    6.846820
+_cell_length_c    8.275287
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.003456 0.586768 0.878507
+ Li2 Li 0.503456 0.413232 0.121493
+ Li3 Li 0.503456 0.913232 0.378507
+ Li4 Li 0.003456 0.086768 0.621493
+ Al1 Al 0.999347 0.573720 0.373974
+ Al2 Al 0.499347 0.426280 0.626026
+ Al3 Al 0.499347 0.926280 0.873974
+ Al4 Al 0.999347 0.073720 0.126026
+ Se1 Se 0.113169 0.905898 0.363127
+ Se2 Se 0.613169 0.094102 0.636873
+ Se3 Se 0.613169 0.594102 0.863127
+ Se4 Se 0.113169 0.405898 0.136874
+ Se5 Se 0.633828 0.564224 0.383789
+ Se6 Se 0.133828 0.435776 0.616211
+ Se7 Se 0.133828 0.935776 0.883789
+ Se8 Se 0.633828 0.064224 0.116211

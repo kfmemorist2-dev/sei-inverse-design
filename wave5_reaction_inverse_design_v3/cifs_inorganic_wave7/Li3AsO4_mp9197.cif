@@ -1,0 +1,31 @@
+data_Li3AsO4_mp9197
+_cell_length_a    4.938265
+_cell_length_b    5.366141
+_cell_length_c    6.232303
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.004669 0.164850 0.500000
+ Li2 Li 0.504669 0.835150 0.000000
+ Li3 Li 0.004133 0.669088 0.752318
+ Li4 Li 0.504133 0.330912 0.747682
+ Li5 Li 0.504133 0.330912 0.252318
+ Li6 Li 0.004133 0.669088 0.247682
+ As1 As 0.497469 0.829797 0.500000
+ As2 As 0.997469 0.170203 0.000000
+ O1 O 0.652988 0.175305 0.000000
+ O2 O 0.152988 0.824695 0.500000
+ O3 O 0.110754 0.320058 0.776539
+ O4 O 0.610754 0.679942 0.723461
+ O5 O 0.610754 0.679942 0.276539
+ O6 O 0.110754 0.320058 0.223461
+ O7 O 0.108303 0.869937 0.000000
+ O8 O 0.608303 0.130063 0.500000

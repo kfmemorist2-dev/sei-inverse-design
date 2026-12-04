@@ -1,0 +1,31 @@
+data_LiInS2_mp1188392
+_cell_length_a    6.520432
+_cell_length_b    6.930471
+_cell_length_c    8.088598
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.566829 0.585323 0.122377
+ Li2 Li 0.066829 0.414677 0.877623
+ Li3 Li 0.066829 0.914677 0.622377
+ Li4 Li 0.566829 0.085323 0.377623
+ In1 In 0.064206 0.918701 0.125605
+ In2 In 0.564206 0.081299 0.874395
+ In3 In 0.564206 0.581299 0.625605
+ In4 In 0.064206 0.418701 0.374395
+ S1 S 0.192058 0.083016 0.376620
+ S2 S 0.692058 0.916984 0.623380
+ S3 S 0.692058 0.416984 0.876620
+ S4 S 0.192058 0.583016 0.123380
+ S5 S 0.684107 0.919489 0.128317
+ S6 S 0.184107 0.080511 0.871683
+ S7 S 0.184107 0.580511 0.628317
+ S8 S 0.684107 0.419489 0.371683

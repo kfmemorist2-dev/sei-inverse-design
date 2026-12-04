@@ -1,0 +1,31 @@
+data_Li3BiO4_mp774702
+_cell_length_a    5.195050
+_cell_length_b    6.247127
+_cell_length_c    5.288922
+_cell_angle_alpha 90.000000
+_cell_angle_beta  108.109023
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 1.000000 0.387641 0.750000
+ Li2 Li 1.000000 0.612359 0.250000
+ Li3 Li 0.500000 0.156854 0.750000
+ Li4 Li 0.500000 0.573394 0.750000
+ Li5 Li 0.500000 0.426606 0.250000
+ Li6 Li 0.500000 0.843146 0.250000
+ Bi1 Bi 1.000000 0.850511 0.750000
+ Bi2 Bi 1.000000 0.149489 0.250000
+ O1 O 0.251756 0.626105 0.987133
+ O2 O 0.236523 0.892112 0.487467
+ O3 O 0.251756 0.373896 0.487133
+ O4 O 0.236523 0.107888 0.987467
+ O5 O 0.748244 0.626105 0.512867
+ O6 O 0.763477 0.107888 0.512533
+ O7 O 0.748244 0.373896 0.012867
+ O8 O 0.763477 0.892112 0.012533

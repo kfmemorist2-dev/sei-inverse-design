@@ -1,0 +1,31 @@
+data_LiGaSe2_mp11582
+_cell_length_a    6.589574
+_cell_length_b    6.869532
+_cell_length_c    8.264280
+_cell_angle_alpha 90.000000
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.119609 0.913609 0.621586
+ Li2 Li 0.619609 0.086391 0.378414
+ Li3 Li 0.619609 0.586391 0.121586
+ Li4 Li 0.119609 0.413609 0.878414
+ Ga1 Ga 0.622731 0.573345 0.625804
+ Ga2 Ga 0.122731 0.426655 0.374196
+ Ga3 Ga 0.122731 0.926655 0.125804
+ Ga4 Ga 0.622731 0.073345 0.874196
+ Se1 Se 0.505834 0.906608 0.634440
+ Se2 Se 0.005834 0.093392 0.365560
+ Se3 Se 0.005834 0.593392 0.134440
+ Se4 Se 0.505834 0.406608 0.865560
+ Se5 Se 0.989825 0.066719 0.881192
+ Se6 Se 0.489826 0.933281 0.118808
+ Se7 Se 0.489826 0.433281 0.381192
+ Se8 Se 0.989825 0.566719 0.618808

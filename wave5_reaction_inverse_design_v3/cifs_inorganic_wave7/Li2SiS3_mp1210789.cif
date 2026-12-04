@@ -1,0 +1,27 @@
+data_Li2SiS3_mp1210789
+_cell_length_a    5.963901
+_cell_length_b    6.721996
+_cell_length_c    6.721996
+_cell_angle_alpha 119.781460
+_cell_angle_beta  90.000000
+_cell_angle_gamma 90.000000
+_space_group_name_H-M_alt 'P 1'
+_space_group_IT_number 1
+loop_
+ _atom_site_label
+ _atom_site_type_symbol
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ Li1 Li 0.008890 0.490629 0.823479
+ Li2 Li 0.508890 0.509371 0.176521
+ Li3 Li 0.508890 0.176521 0.509371
+ Li4 Li 0.008890 0.823479 0.490629
+ Si1 Si 0.997030 0.165195 0.165195
+ Si2 Si 0.497030 0.834805 0.834805
+ S1 S 0.410430 0.540076 0.842300
+ S2 S 0.910430 0.459924 0.157700
+ S3 S 0.910430 0.157700 0.459924
+ S4 S 0.410430 0.842300 0.540076
+ S5 S 0.369128 0.138645 0.138645
+ S6 S 0.869128 0.861355 0.861355
